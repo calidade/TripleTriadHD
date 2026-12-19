@@ -1,0 +1,261 @@
+<p align="center">
+  <img src="docs/capturas/portada.jpg" width="100%" alt="Triple Triad HD · Menú principal con Squall, los tres modos de juego y el editor de mazos">
+</p>
+
+<p align="center"><strong>Triple Triad HD · 1.2.0</strong><br>
+Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la vuelta a la partida.</p>
+
+<p align="center">
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0/Triple-Triad-HD-1.2.0-Android.apk"><img src="docs/botones/android.svg" width="260" alt="Descargar APK para Android · 14,4 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0/Triple-Triad-HD-1.2.0-Windows-x64.exe"><img src="docs/botones/windows.svg" width="260" alt="Descargar instalador para Windows x64 · 53 MB"></a>
+</p>
+
+<p align="center">
+  <a href="docs/manuales/Manual-Android.pdf">Manual de Android</a> ·
+  <a href="docs/manuales/Manual-Windows.pdf">Manual de Windows</a> ·
+  <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0">Ver descargas</a> ·
+  <a href="docs/SHA256SUMS.txt">SHA-256</a>
+</p>
+
+Juego de cartas en español inspirado en el minijuego de **Final Fantasy VIII**. Puedes practicar con las 110 cartas, empezar una colección desde cero en Historia o retar a otra persona desde el móvil o el PC. Los modos individuales funcionan sin conexión.
+
+**Proyecto fan de @Calidade_ESP** · Uso personal y sin ánimo de lucro · Sin vinculación con Square Enix.
+
+[Instalación](#instalación) · [Primera partida](#primera-partida) · [Reglas](#reglas) · [Historia](#historia) · [Versus](#versus) · [Guardado](#guardado) · [Ayuda](#ayuda)
+
+## Instalación
+
+| Plataforma | Necesitas | El paquete incluye |
+| --- | --- | --- |
+| **Android** | Android 8 o posterior y Android System WebView actualizado | Juego completo, música, efectos, lector QR y servidor para dos móviles. |
+| **Windows** | Windows x64, navegador actualizado como Edge o Chrome y el puerto local `8080` disponible | Asistente, lanzador y servidor local con Node.js incluido. |
+
+Descarga el archivo **APK** o **EXE** con los botones de arriba. Si GitHub muestra también archivos llamados *Source code*, son copias de la documentación del repositorio. Para jugar basta con el instalador de tu plataforma. Las descargas requieren una sesión de GitHub con acceso a este repositorio privado.
+
+### Android
+
+1. Abre el APK desde **Archivos**. Si Android lo pide, revisa el origen de la descarga antes de [autorizar la instalación desde esa aplicación](https://support.google.com/android/answer/9457058?hl=es). Puedes retirar el permiso después.
+2. Pulsa **Instalar** o **Actualizar**. Si ya juegas a Historia, **actualiza sobre la instalación anterior** para conservar el progreso.
+3. Abre **Triple Triad HD**. La cámara se utiliza al escanear un QR. Para Bluetooth, Android 12 o posterior puede pedir permiso de [Dispositivos cercanos](https://developer.android.com/develop/connectivity/bluetooth/bt-permissions?hl=es-419).
+
+### Windows
+
+1. Si el juego ya está abierto, pulsa **Cerrar servidor** antes de actualizar. Ejecuta el EXE. El asistente instala el juego para tu usuario y crea accesos en el escritorio y en Inicio.
+2. Abre **Triple Triad HD**. El lanzador inicia el servidor del PC y abre `http://127.0.0.1:8080/` en tu navegador. **Deja abierta la ventana del servidor** mientras juegas.
+3. Si cierras la pestaña, pulsa **Abrir el juego**. Cuando termines, pulsa **Cerrar servidor**. No hace falta instalar Node.js aparte.
+
+> [!IMPORTANT]
+> **¿Windows muestra «Windows protegió su PC» o «Editor desconocido»?** El instalador 1.2.0 carece de firma digital de editor. [Microsoft Defender SmartScreen](https://learn.microsoft.com/es-es/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/) puede avisar si una descarga tiene poca reputación. Comprueba el origen y la huella del archivo antes de decidir si continúas. Mantén activas las protecciones. Si el antivirus detecta una amenaza concreta o la huella difiere, detén la instalación.
+
+<details>
+<summary><strong>Cómo comprobar el instalador con PowerShell</strong></summary>
+
+Abre PowerShell en la carpeta de la descarga y ejecuta la línea correspondiente al archivo que quieras comprobar.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.0-Windows-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.0-Android.apk'
+```
+
+Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](docs/SHA256SUMS.txt). Mayúsculas y minúsculas son equivalentes. La coincidencia confirma que tienes los mismos bytes que la copia de referencia. [Ayuda de Get-FileHash](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-7.5).
+
+</details>
+
+## Primera partida
+
+Entra en **Jugar contra la CPU**, elige un mazo y prueba **Fácil** con **Abierto** activado. Así verás las dos manos. Para practicar sin modificadores, deja desactivadas las demás reglas.
+
+![Partida con dos manos a los lados del tablero y símbolos elementales sobre las casillas](docs/capturas/tablero.jpg)
+
+1. Elige una de tus cinco cartas azules y colócala en una casilla libre. Cada lado tiene un valor del **1 al 9** o una **A**, que vale **10**.
+2. Compara los lados que se tocan. Si colocas un **8** frente al **6** de una carta rosa, la capturas y pasa a ser azul. Puedes capturar en varias direcciones a la vez.
+3. Cuando se llenan las nueve casillas, cuenta también la décima carta que queda en la mano. Con seis o más cartas de tu color, ganas.
+
+**En el móvil** puedes tocar la carta y la casilla o arrastrar. **En el PC** también puedes elegir con las teclas **1–5**, mover el cursor con las flechas y confirmar con **Intro**. **Esc** cancela la selección o abre la pausa.
+
+### Tus cartas y tus mazos
+
+| [![Editor de mazos con cinco cartas seleccionadas y catálogo completo](docs/capturas/mazos.jpg)](docs/capturas/mazos.jpg) | [![Preparación de una partida con dificultad y reglas](docs/capturas/reglas.jpg)](docs/capturas/reglas.jpg) |
+| :---: | :---: |
+| **Mis mazos** · Busca por nombre, nivel o elemento. | **Preparar partida** · Elige dificultad y reglas. |
+
+En el modo libre y en Versus tienes las **110 cartas** desde el principio. Guarda **tres mazos** de cinco cartas distintas o prepara una mano para un solo duelo. En **Ajustes** puedes regular música y efectos por separado, acelerar las animaciones y alternar entre las ilustraciones HD y las originales de *Triple Triad Gold*.
+
+## Reglas
+
+| Regla | Cómo cambia la partida |
+| --- | --- |
+| **Abierto** | Los dos jugadores ven la mano del rival. |
+| **Igual** | Si al colocar una carta igualas dos o más lados enfrentados, capturas las rivales que coinciden. Una carta tuya puede completar la coincidencia. |
+| **Suma** | Si dos o más parejas de lados enfrentados suman lo mismo, giras las rivales de ese grupo. Por ejemplo, 3 + 4 y 2 + 5 suman 7. |
+| **Pared** | Los bordes exteriores valen A para completar una coincidencia de Igual. Al activar Pared se activa Igual. |
+| **Cadena** | Tras Igual o Suma, las cartas capturadas pueden girar otras por superioridad. Se aplica automáticamente. |
+| **Elemental** | Una carta del mismo elemento que la casilla suma 1 en los cuatro lados. Si difiere o carece de elemento, resta 1. Igual y Suma usan los valores impresos. |
+| **Mano mezclada** | Recibes cinco cartas al azar y tus mazos guardados se conservan. En Historia solo te pueden tocar cartas de tu colección. |
+| **Hasta la muerte** | Si empatas, cada jugador se queda con las cinco cartas de su color para la siguiente ronda. Se repite hasta que alguien gane. |
+
+## Historia
+
+Empiezas con **10 cartas básicas**, tres mazos y **0 giles**. Juega para conseguir cartas y reúne las 110 del álbum. Hay **14 hitos**, estadísticas de victorias y rachas, y un historial de compras e intercambios.
+
+| [![Pantalla de Historia con los primeros pasos de la aventura](docs/capturas/historia.jpg)](docs/capturas/historia.jpg) | [![Mog recomienda una carta del Bazar](docs/capturas/bazar.jpg)](docs/capturas/bazar.jpg) |
+| :---: | :---: |
+| **Tu trayectoria** · Colección, mazos e hitos. | **Bazar Moguri** · Compara cartas y consulta a Mog. |
+
+Elige **Fácil**, **Normal** o **Experta**. A medida que mejoras tu mano y tu colección, la CPU usa cartas más fuertes dentro de la dificultad elegida. Cambiar la dificultad o las reglas no modifica los giles de la recompensa.
+
+### Premios y Bazar Moguri
+
+| Resultado | Giles |
+| --- | ---: |
+| Victoria 6–4, 7–3 u 8–2 | **50** |
+| Victoria 9–1 o 10–0 | **100** |
+| Empate 5–5 | **25** |
+| Derrota | **0** |
+
+En una partida normal, **9–1 es el máximo**. Una carta queda en la mano y quien juega la última conserva esa carta. El premio de 10–0 está previsto, pero ese marcador y su hito no se alcanzan con el tablero estándar.
+
+| Tipo de carta | Niveles | Precio |
+| --- | :---: | ---: |
+| Básica | 1–3 | **100 giles** |
+| Media | 4–7 | **300 giles** |
+| Especial · Invocaciones y personajes | 8–10 | **600 giles** |
+
+Con dos victorias normales ya puedes comprar una básica. En el Bazar puedes consultar sus cuatro valores y su elemento, filtrar por precio o categoría y pedir consejo a Mog sobre los puntos débiles de tu mazo.
+
+### Qué cartas te llevas
+
+La regla de intercambio se elige antes del duelo. Perder cuesta **0 giles**, pero las cartas que arriesgas dependen de esa elección.
+
+| Intercambio | Resultado |
+| --- | --- |
+| **Sin intercambio** | Mantienes tu colección y cobras los giles del resultado. |
+| **Una** | El ganador elige una carta rival que le falte. |
+| **Diferencia** | El ganador elige tantas cartas como puntos de ventaja, hasta cinco y según las disponibles. Un 6–4 permite elegir dos. |
+| **Directa** | Te quedas con las cartas de tu color al final del duelo, incluso si hay empate. Puedes ganar y perder cartas a la vez. |
+| **Todas** | El ganador recibe las cinco cartas originales del rival, incluida la que pueda permanecer en su mano. Si pierdes, arriesgas tus cinco cartas. |
+
+La CPU puede llevar cartas que ya tengas en el álbum. **Cada carta se colecciona una sola vez.** En [este ejemplo de Todas](docs/capturas/todas.jpg), ganas 7–3 y recibes 50 giles. De las cinco cartas rivales, dos ya estaban en tu colección y tres se incorporan al álbum.
+
+| [![Victoria 9–1 y elección de una carta como recompensa](docs/capturas/victoria.jpg)](docs/capturas/victoria.jpg) | [![Resumen de giles, victorias, colección e historial](docs/capturas/estadisticas.jpg)](docs/capturas/estadisticas.jpg) |
+| :---: | :---: |
+| **Botín de batalla** · Elige tu recompensa. | **Estadísticas** · Sigue tus avances. |
+
+Si pierdes una carta, se retira de todos los mazos que la usaban. Cubre los huecos antes del próximo duelo. Si te quedan menos de cinco, Mog te entrega las básicas necesarias para seguir jugando.
+
+## Versus
+
+**Dos jugadores, dos pantallas.** El anfitrión elige las reglas. Cuando aparezcáis en línea, preparad vuestras manos y pulsad **Estoy listo** en ambos dispositivos. Cada jugador ve sus cartas en azul y las del rival en rosa. Al terminar podéis pedir una revancha.
+
+| Conexión | Dispositivos | Quién crea la sala |
+| --- | --- | --- |
+| [Red local](#red-local) | PC y móvil, dos PC o dos Android en la misma red | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
+| [Bluetooth](#bluetooth) | Dos Android vinculados y cercanos | Cualquiera de los dos móviles. |
+| [Tailscale](#tailscale) | Dos dispositivos con Internet y acceso mutuo a través de la VPN | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
+
+### Red local
+
+| [![Sala del ordenador con QR de ejemplo y reglas de partida](docs/capturas/sala.jpg)](docs/capturas/sala.jpg) | [![La misma partida de Bluetooth desde la perspectiva de cada jugador](docs/capturas/bluetooth.jpg)](docs/capturas/bluetooth.jpg) |
+| :---: | :---: |
+| **Sala de Windows** · El QR de la imagen es de ejemplo. | **Dos Android** · Cada jugador ve su mano en azul. |
+
+**Desde el PC.** Conecta ambos equipos al mismo router. El ordenador puede ir por cable. Abre **Versus local** desde el juego instalado. El invitado puede escanear el QR con la cámara del móvil para jugar en el navegador o elegir **Escanear QR** en la APK. También puede abrir la dirección de la sala e introducir las seis cifras.
+
+**Entre dos Android.** En el primero, entra en **Versus local → Crear sala**. En el segundo, usa **Escanear QR** dentro del juego o **Escribir dirección y código**. Mantened la aplicación abierta en ambos móviles.
+
+Las salas locales utilizan HTTP. Jugad en una red privada de confianza y compartid la invitación solo con vuestro rival. No hace falta abrir puertos en el router.
+
+### Bluetooth
+
+Funciona entre dos móviles con la APK, sin wifi ni datos.
+
+1. Activad Bluetooth y vinculad los dos dispositivos desde los ajustes de Android.
+2. En ambos móviles, entrad en **Versus local → Bluetooth · Sin wifi**. Conceded el permiso de **Dispositivos cercanos** si se solicita.
+3. En el primero, pulsad **Crear sala Bluetooth**. En el segundo, seleccionad al anfitrión y escribid el código de seis cifras de la sala. El código de vinculación de Android es distinto.
+4. Pulsad **Unirse a la sala** en el segundo móvil. Mantened los dispositivos cerca y el juego en primer plano.
+
+### Tailscale
+
+Para jugar desde redes distintas, [instalad Tailscale](https://tailscale.com/download) por separado. Ambos dispositivos deben estar conectados y tener permiso para comunicarse en la [red privada de Tailscale](https://tailscale.com/docs/how-to/connect-to-devices). Cada persona utiliza su propia sesión.
+
+1. **Conectad Tailscale antes de abrir el juego.** Comprobad que los dos dispositivos aparecen conectados.
+2. **Si el anfitrión usa Windows**, abrid **Versus local** y seleccionad **Tailscale** junto al QR. La dirección del juego empieza por `100.`. **Entre dos Android**, el primero abre [Versus local → A distancia · Tailscale](docs/capturas/tailscale.png) y pulsa **Crear sala por Tailscale**.
+3. **El anfitrión comparte en privado** la dirección con el puerto y las seis cifras de la sala.
+4. **El invitado en Android** pulsa **A distancia · Tailscale → Unirme con dirección y código**. Si la sala se creó en un PC, el invitado también puede abrir la dirección en su navegador y escribir el código.
+
+> [!TIP]
+> **¿Solo ves la IP de la wifi en Windows?** El selector junto al QR aparece cuando el servidor detecta varias direcciones. Pulsa **Cerrar servidor**, conecta Tailscale y vuelve a abrir el acceso directo. Si Tailscale es la única red detectada, la dirección se muestra directamente. Recargar la pestaña por sí sola no vuelve a detectar los adaptadores.
+
+La versión 1.2.0 usa la dirección IPv4 de Tailscale. En una prueba aislada con dos nodos se completaron los nueve turnos, la reconexión y la revancha. Sigue pendiente la prueba entre dos teléfonos físicos conectados desde redes distintas.
+
+## Guardado
+
+Historia guarda los cambios confirmados automáticamente. También puedes pulsar **Guardar** junto al punto de guardado y consultar la hora en **Configuración**. Si sales con una recompensa pendiente, al volver a Historia podrás recogerla. Los turnos a medio jugar y los cambios de mazo sin confirmar no se guardan.
+
+- **En Windows**, usa el mismo navegador y perfil y entra desde el acceso directo. La partida está asociada a `http://127.0.0.1:8080/`. El archivo HTML independiente y otros navegadores tienen sus propios datos.
+- **En Android**, actualiza la aplicación sin desinstalarla ni borrar sus datos. La primera vez que abras Historia tras actualizar a 1.2.0 se recalcularán los premios anteriores una sola vez. Se mantienen compras, colección y mazos.
+- **En ambos**, el progreso es local. No se sincroniza entre dispositivos. Evita la navegación privada y el borrado de datos si quieres conservarlo.
+
+**Para salir de un duelo**, elige **Pausa → Abandonar partida → Salir**. En Historia, abandonar no concede giles ni intercambia cartas.
+
+<details>
+<summary><strong>Reiniciar Historia desde cero</strong></summary>
+
+Recoge primero el botín pendiente. Entra en **Historia → Configuración → Reiniciar Historia → Continuar**. Escribe **BORRAR** en mayúsculas y confirma con **Borrar y empezar de cero**.
+
+**Es irreversible.** Se borran la colección de Historia, los giles, los mazos de la aventura, los hitos, las estadísticas y el historial. Vuelves a tener diez cartas básicas, tres mazos iniciales y cero giles. Los ajustes generales y los mazos del modo libre y de Versus se conservan.
+
+</details>
+
+## Ayuda
+
+<details>
+<summary><strong>Windows indica que el puerto 8080 está ocupado o no abre el juego</strong></summary>
+
+Comprueba si ya tienes una ventana de Triple Triad HD abierta. Pulsa **Abrir el juego** en esa ventana. Si quieres reiniciar, pulsa **Cerrar servidor** y abre un solo acceso directo. Si otra aplicación que conoces ocupa el puerto, ciérrala antes de iniciar el juego. Si el servidor sigue activo y falla el navegador, abre `http://127.0.0.1:8080/` en Edge o Chrome.
+
+Si aparece **«No se pudo iniciar el juego»**, cierra el lanzador y vuelve a ejecutar el instalador de Windows x64. El servidor viene incluido. Revisa también el [aviso de instalación](#windows).
+
+</details>
+
+<details>
+<summary><strong>El móvil no entra en la sala del PC o el QR no funciona</strong></summary>
+
+Comprueba que el servidor sigue abierto y que los dos dispositivos están en la misma red. Evita las redes de invitados que aíslan los equipos. Si Windows solicita permiso para la red, limita el acceso a tu red privada de confianza. Usa la dirección que aparece junto al QR y el código de la sala actual. En el móvil, la dirección `127.0.0.1` apunta al propio teléfono.
+
+Si cambiaste de red, cierra el servidor y abre el juego de nuevo. Si el anfitrión es otro Android, usa el lector QR de la APK.
+
+</details>
+
+<details>
+<summary><strong>Android muestra «Página web no disponible» o no permite actualizar</strong></summary>
+
+Si el error menciona `appassets.androidplatform.net/index.html`, instala la APK 1.2.0 sobre la versión antigua y comprueba que Android System WebView está actualizado. El juego incluye los recursos para jugar sin conexión. Si Android rechaza la actualización, comprueba el origen y la versión de la APK antes de borrar nada. Desinstalar puede eliminar tu aventura.
+
+</details>
+
+<details>
+<summary><strong>Falta el botón Bluetooth o está desactivado</strong></summary>
+
+Abre la aplicación instalada en los dos Android. El navegador y el programa de PC no ofrecen este modo. Comprueba que ambos móviles tienen la versión 1.2.0 y Bluetooth activo. Revisa **Ajustes → Aplicaciones → Triple Triad HD → Permisos → Dispositivos cercanos** si tu versión de Android lo solicita. Al volver al juego se actualiza el estado. Si falta el rival, verifica la vinculación y pulsa **Actualizar**.
+
+</details>
+
+<details>
+<summary><strong>Tailscale está activo y la invitación no conecta</strong></summary>
+
+Comprueba que la dirección y el puerto son los que muestra la sala, que ambos jugadores tienen acceso entre sí y que la VPN incluye el juego. En Android revisa que Triple Triad HD no esté excluido de Tailscale. Si cambió la dirección del anfitrión, crea otra sala y comparte los datos nuevos en privado.
+
+</details>
+
+---
+
+## Créditos y aviso legal
+
+**Triple Triad HD** es un proyecto independiente de aficionados creado por **@Calidade_ESP** para uso personal y sin fines comerciales. Está inspirado en *Triple Triad*, el juego de cartas de *Final Fantasy VIII*. Parte de las ilustraciones clásicas, la música y los efectos proceden de *Triple Triad Gold*.
+
+**Square Enix no ha desarrollado, publicado, patrocinado ni aprobado este proyecto.** No existe afiliación con Square Enix. *Final Fantasy VIII*, sus personajes, diseños, música, nombres y marcas pertenecen a sus respectivos titulares.
+
+Este repositorio es privado. Los archivos se comparten para uso personal de las personas autorizadas. El acceso al repositorio no concede derechos de redistribución sobre los recursos de terceros.
+
+<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0">Descargas 1.2.0</a> · <a href="#versus">Preparar un duelo</a></p>

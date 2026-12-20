@@ -1,0 +1,2 @@
+f8a205f3e7b9aa06f0a1e44243a0eac4c572ded6b1d678d13802fd1878a3ea8c  Invitado-Bluetooth-Android.apk
+30347ccb6a9541575ef60d681035321d6c77437bb8175db418e4e6839adc9bd9  Invitado-Bluetooth-Windows.html

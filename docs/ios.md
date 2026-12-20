@@ -2,7 +2,7 @@
 
 **Versión 1.2.0 · Beta 1**　|　iOS o iPadOS 16 en adelante　|　14,3 MB
 
-[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
+[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
 
 > [!IMPORTANT]
 > **Todavía no se ha confirmado que el juego arranque en un iPhone o iPad real.** La primera prueba que necesitamos es saber si consigues firmar el IPA, instalarlo y llegar al menú. Aunque te quedes a mitad de camino, indica en qué paso ocurrió.
@@ -62,7 +62,58 @@ Son pruebas propuestas. El funcionamiento de las conexiones en equipos Apple rea
 | **Tailscale** | Conecta ambos equipos a la misma red privada de [Tailscale](https://tailscale.com/download) antes de abrir el juego. Entra en **Versus local → A distancia · Tailscale**. Comparte en privado la dirección, el puerto y las seis cifras con tu rival. |
 | **Bluetooth LE** | Entre dos dispositivos Apple, el primero elige **Bluetooth · Sin wifi → Crear sala Bluetooth**. El otro pulsa **Buscar salas** y escribe las seis cifras. Mantened la app abierta y los equipos cerca. |
 
-Con Android o Windows, empieza por wifi o Tailscale con la [versión estable 1.2.0](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0). Los invitados Bluetooth LE para esas plataformas que se mencionan en la página 4 del manual son complementos experimentales aparte y no se incluyen en esta descarga. El modo Bluetooth clásico de la APK habitual es para dos Android.
+Para wifi y Tailscale usa la [versión estable de Android o Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0). Los dos complementos de la [pre-release de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1) sirven para jugar **por Bluetooth LE** contra un iPhone o iPad cercano.
+
+## Bluetooth con iPhone o iPad
+
+**El iPhone o iPad crea la sala.** El rival descarga solo el archivo de su plataforma. Para este duelo no hace falta compartir wifi, usar Tailscale ni escanear un QR.
+
+| Equipo | Descarga | Qué abrir |
+| --- | --- | --- |
+| iPhone o iPad con sistema 16 o posterior | [Beta 1 de iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
+| Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 14,4 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
+| Windows con Bluetooth LE | [Invitado para Windows · HTML · 19,3 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
+
+[Comprobar las huellas SHA-256 de los dos complementos](SHA256SUMS-Bluetooth.txt) · Las descargas requieren acceso a este repositorio privado.
+
+### 1. Crea la sala en el iPhone o iPad
+
+Activad Bluetooth en los dos equipos y mantenedlos cerca, con las pantallas encendidas. En la beta de iOS, entra en **Versus local → Bluetooth · Sin wifi → Crear sala Bluetooth**. Concede el permiso de Bluetooth cuando aparezca y mantén la sala abierta.
+
+Dile a tu rival el **nombre de la sala** y el **código de seis cifras**. El nombre tiene un formato como `TTHD-1234`. Los cuatro números del nombre solo sirven para reconocer la sala. El código de entrada se muestra aparte.
+
+### 2. Únete desde el equipo rival
+
+**Desde Android**
+
+1. Instala `Invitado-Bluetooth-Android.apk`. Aparece como **TTHD · iOS BLE** y guarda sus datos aparte. Puedes conservar la APK habitual y tu partida.
+2. En esa aplicación entra en **Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. Si Android lo pide, concede acceso a **Dispositivos cercanos**.
+3. Selecciona el nombre de la sala del iPhone o iPad. La opción **Bluetooth · Sin wifi** del menú de Android corresponde a partidas entre dos Android.
+
+**Desde Windows**
+
+1. Guarda `Invitado-Bluetooth-Windows.html` en el PC. Abre ese archivo local con **Google Chrome** o **Microsoft Edge**. El complemento funciona por separado del instalador de Windows.
+2. Elige **Versus local → Buscar salas**. El navegador mostrará un selector de dispositivos Bluetooth.
+3. Selecciona el nombre de la sala y confirma en el selector. Vuelve al juego para introducir el código.
+
+**Desde otro iPhone o iPad**, usa la misma beta en ambos. El invitado elige **Versus local → Bluetooth · Sin wifi → Buscar salas** y selecciona la sala del anfitrión.
+
+| iPhone o iPad | Invitado Android | Invitado Windows |
+| :---: | :---: | :---: |
+| ![Menú Bluetooth del anfitrión con el botón Crear sala Bluetooth](capturas/ios-ble-crear.png) | ![Menú Android con la opción Unirme a iOS · Bluetooth LE](capturas/ios-ble-android.png) | ![Sala de ejemplo en Windows con el campo para las seis cifras](capturas/ios-ble-windows.png) |
+
+*Capturas de laboratorio con Bluetooth simulado. El nombre de sala que aparece en Windows es un ejemplo.*
+
+### 3. Empieza la partida
+
+El invitado escribe el **código de seis cifras** del anfitrión y pulsa **Unirse a la sala**. Cuando los dos aparezcáis en línea, el anfitrión elige las reglas. Cada jugador prepara su mano y pulsa **Estoy listo**. Mantened la aplicación o la pestaña en primer plano hasta el final de la partida.
+
+### Si la sala no aparece
+
+- **Android**. Si falta **Unirme a iOS · Bluetooth LE**, comprueba que abriste **TTHD · iOS BLE** y revisa el permiso de dispositivos cercanos.
+- **Windows**. Si ves el QR del servidor, abre el archivo HTML de invitado. Si el navegador no ofrece ningún dispositivo, comprueba el adaptador Bluetooth LE y vuelve a pulsar **Buscar salas**.
+- **En ambos**. Mantén abierta la sala en el iPhone o iPad. Si la vuelves a crear, busca el nuevo nombre y usa el código nuevo.
+- **Si el fallo continúa**, [abre un reporte de la beta](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md). Indica los dos dispositivos, las versiones de sistema, el navegador si usaste Windows y el paso en que se detuvo la conexión. Omite códigos de sala y datos personales.
 
 ## Qué se ha probado
 
@@ -70,7 +121,7 @@ Con Android o Windows, empieza por wifi o Tailscale con la [versión estable 1.2
 | --- | --- |
 | WebKit en formato teléfono y tableta | Se probaron Historia, Bazar, premios y mazos. Se simuló el guardado nativo. |
 | Red de laboratorio | Se completaron duelos, reconexiones y revanchas. Se ensayó Tailscale con dos nodos de prueba. |
-| Bluetooth simulado | Se probaron los mensajes del juego. Falta validar la comunicación por radio con CoreBluetooth. |
+| Bluetooth simulado | Con cada complemento se completaron nueve turnos sincronizados y se probó la revancha. Falta verificar la conexión Bluetooth real con iPhone o iPad. |
 | iPhone o iPad físico | Pendientes la firma, instalación, apertura, renovación, conservación de partidas, audio, orientación, cámara, permisos y multijugador. |
 
 ## Compartir una prueba o un método alternativo

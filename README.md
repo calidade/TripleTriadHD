@@ -19,10 +19,13 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 </p>
 
 <p align="center">
-  <strong>iPhone y iPad · Beta 1</strong> · Pendiente de pruebas en dispositivos reales.<br>
+  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1">Pre-release de iOS y iPadOS · 1.2.0 Beta 1</a></strong> · Pendiente de pruebas en dispositivos reales.<br>
   Con una cuenta gratuita de Apple hay que renovar la firma cada <strong>7 días</strong>.<br>
   <a href="docs/ios.md">Cómo instalar y renovar</a> · <a href="https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md">Compartir una prueba o proponer otra forma de instalación</a>
 </p>
+
+> [!TIP]
+> **¿Vas a jugar por Bluetooth contra un iPhone o iPad?** El dispositivo Apple crea la sala. El rival usa el [complemento para Android 12+ (APK)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Android.apk) o el [complemento para Windows (HTML)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Windows.html). [Ver los pasos con capturas](docs/ios.md#bluetooth-con-iphone-o-ipad). Para wifi o Tailscale basta con el juego habitual.
 
 Juego de cartas en español inspirado en el minijuego de **Final Fantasy VIII**. Puedes practicar con las 110 cartas, empezar una colección desde cero en Historia o retar a otra persona desde el móvil o el PC. Los modos individuales funcionan sin conexión.
 
@@ -40,7 +43,7 @@ Juego de cartas en español inspirado en el minijuego de **Final Fantasy VIII**.
 
 Elige **APK** para Android, **EXE** para Windows o **IPA** para probar la beta de iOS. Los archivos *Source code* contienen la documentación del repositorio. Para descargar necesitas iniciar sesión en GitHub con acceso a este proyecto privado.
 
-Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt) o de [la beta de iOS](docs/SHA256SUMS-iOS.txt).
+Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt), de [la beta de iOS](docs/SHA256SUMS-iOS.txt) y de [los complementos Bluetooth](docs/SHA256SUMS-Bluetooth.txt).
 
 ### Android
 
@@ -163,14 +166,15 @@ Si pierdes una carta, se retira de todos los mazos que la usaban. Cubre los huec
 
 ## Versus
 
-Para probar el multijugador con un iPhone o iPad, consulta [Versus en la beta de iOS](docs/ios.md#versus). Las instrucciones de esta sección corresponden a **Android y Windows 1.2.0**.
+Para jugar con un iPhone o iPad, consulta [Versus en la beta de iOS](docs/ios.md#versus). La conexión con dispositivos Apple está en pruebas.
 
 **Dos jugadores, dos pantallas.** El anfitrión elige las reglas. Cuando aparezcáis en línea, preparad vuestras manos y pulsad **Estoy listo** en ambos dispositivos. Cada jugador ve sus cartas en azul y las del rival en rosa. Al terminar podéis pedir una revancha.
 
 | Conexión | Dispositivos | Quién crea la sala |
 | --- | --- | --- |
 | [Red local](#red-local) | PC y móvil, dos PC o dos Android en la misma red | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
-| [Bluetooth](#bluetooth) | Dos Android vinculados y cercanos | Cualquiera de los dos móviles. |
+| [Bluetooth clásico](#bluetooth) | Dos Android vinculados y cercanos con la APK habitual | Cualquiera de los dos móviles. |
+| [Bluetooth LE · Beta](docs/ios.md#bluetooth-con-iphone-o-ipad) | iPhone o iPad con otro equipo Apple, Android 12+ o Windows con Bluetooth LE | El iPhone o iPad. Para unirse desde Android o Windows hace falta el complemento. |
 | [Tailscale](#tailscale) | Dos dispositivos con Internet y acceso mutuo a través de la VPN | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
 
 ### Red local
@@ -187,7 +191,17 @@ Las salas locales utilizan HTTP. Jugad en una red privada de confianza y compart
 
 ### Bluetooth
 
-Funciona entre dos móviles con la APK, sin wifi ni datos.
+**Con un iPhone o iPad · Pre-release**
+
+1. En la beta de iOS, abre **Versus local → Bluetooth · Sin wifi → Crear sala Bluetooth**. Mantén la aplicación abierta.
+2. En Android 12 o posterior, instala la [APK de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Android.apk) y abre **TTHD · iOS BLE → Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. En Windows, descarga el [HTML de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Windows.html), ábrelo con Chrome o Edge en un PC con Bluetooth LE y elige **Versus local → Buscar salas**.
+3. Selecciona la sala del rival, introduce el código de seis cifras que muestra el dispositivo Apple y pulsa **Unirse a la sala**. Elegid vuestros mazos y pulsad **Estoy listo** en ambas pantallas.
+
+[Guía ilustrada y solución de problemas](docs/ios.md#bluetooth-con-iphone-o-ipad) · [Comunicar el resultado](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
+
+**Entre dos Android · Versión estable**
+
+Usad la APK habitual, sin wifi ni datos.
 
 1. Activad Bluetooth y vinculad los dos dispositivos desde los ajustes de Android.
 2. En ambos móviles, entrad en **Versus local → Bluetooth · Sin wifi**. Conceded el permiso de **Dispositivos cercanos** si se solicita.
@@ -260,7 +274,9 @@ Si el error menciona `appassets.androidplatform.net/index.html`, instala la APK 
 <details>
 <summary><strong>Falta el botón Bluetooth o está desactivado</strong></summary>
 
-Abre la aplicación instalada en los dos Android. El navegador y el programa de PC no ofrecen este modo. Comprueba que ambos móviles tienen la versión 1.2.0 y Bluetooth activo. Revisa **Ajustes → Aplicaciones → Triple Triad HD → Permisos → Dispositivos cercanos** si tu versión de Android lo solicita. Al volver al juego se actualiza el estado. Si falta el rival, verifica la vinculación y pulsa **Actualizar**.
+**Si el rival usa un iPhone o iPad**, descarga el [complemento Bluetooth LE](docs/ios.md#bluetooth-con-iphone-o-ipad) de tu plataforma. En Windows, abre el HTML descargado y entra en **Versus local**. En Android busca la app **TTHD · iOS BLE**.
+
+**Entre dos Android**, abre la aplicación habitual en ambos móviles. Comprueba que ambos móviles tienen la versión 1.2.0 y Bluetooth activo. Revisa **Ajustes → Aplicaciones → Triple Triad HD → Permisos → Dispositivos cercanos** si tu versión de Android lo solicita. Al volver al juego se actualiza el estado. Si falta el rival, verifica la vinculación y pulsa **Actualizar**.
 
 </details>
 
@@ -281,4 +297,4 @@ Comprueba que la dirección y el puerto son los que muestra la sala, que ambos j
 
 Este repositorio es privado. Los archivos se comparten para uso personal de las personas autorizadas. El acceso al repositorio no concede derechos de redistribución sobre los recursos de terceros.
 
-<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0">Android y Windows</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1">iOS · Beta 1</a> · <a href="#versus">Preparar un duelo</a></p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0">Android y Windows</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1">Pre-release de iOS</a> · <a href="docs/ios.md#bluetooth-con-iphone-o-ipad">Complementos Bluetooth</a> · <a href="#versus">Preparar un duelo</a></p>

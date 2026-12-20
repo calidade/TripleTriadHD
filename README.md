@@ -8,20 +8,27 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 <p align="center">
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0/Triple-Triad-HD-1.2.0-Android.apk"><img src="docs/botones/android.svg" width="260" alt="Descargar APK para Android · 14,4 MB"></a>
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0/Triple-Triad-HD-1.2.0-Windows-x64.exe"><img src="docs/botones/windows.svg" width="260" alt="Descargar instalador para Windows x64 · 53 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa"><img src="docs/botones/ios.svg" width="260" alt="Descargar IPA para iPhone y iPad · Beta 1 · 14,3 MB · Requiere firma"></a>
 </p>
 
 <p align="center">
   <a href="docs/manuales/Manual-Android.pdf">Manual de Android</a> ·
   <a href="docs/manuales/Manual-Windows.pdf">Manual de Windows</a> ·
-  <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0">Ver descargas</a> ·
-  <a href="docs/SHA256SUMS.txt">SHA-256</a>
+  <a href="docs/manuales/Manual-iOS.pdf">Manual de iOS</a> ·
+  <a href="https://github.com/calidade/TripleTriadHD/releases">Todas las descargas</a>
+</p>
+
+<p align="center">
+  <strong>iPhone y iPad · Beta 1</strong> · Pendiente de pruebas en dispositivos reales.<br>
+  Con una cuenta gratuita de Apple hay que renovar la firma cada <strong>7 días</strong>.<br>
+  <a href="docs/ios.md">Cómo instalar y renovar</a> · <a href="https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md">Compartir una prueba o proponer otra forma de instalación</a>
 </p>
 
 Juego de cartas en español inspirado en el minijuego de **Final Fantasy VIII**. Puedes practicar con las 110 cartas, empezar una colección desde cero en Historia o retar a otra persona desde el móvil o el PC. Los modos individuales funcionan sin conexión.
 
 **Proyecto fan de @Calidade_ESP** · Uso personal y sin ánimo de lucro · Sin vinculación con Square Enix.
 
-[Instalación](#instalación) · [Primera partida](#primera-partida) · [Reglas](#reglas) · [Historia](#historia) · [Versus](#versus) · [Guardado](#guardado) · [Ayuda](#ayuda)
+[Instalación](#instalación) · [Beta de iOS](#ios-y-ipados) · [Primera partida](#primera-partida) · [Reglas](#reglas) · [Historia](#historia) · [Versus](#versus) · [Guardado](#guardado) · [Ayuda](#ayuda)
 
 ## Instalación
 
@@ -29,8 +36,11 @@ Juego de cartas en español inspirado en el minijuego de **Final Fantasy VIII**.
 | --- | --- | --- |
 | **Android** | Android 8 o posterior y Android System WebView actualizado | Juego completo, música, efectos, lector QR y servidor para dos móviles. |
 | **Windows** | Windows x64, navegador actualizado como Edge o Chrome y el puerto local `8080` disponible | Asistente, lanzador y servidor local con Node.js incluido. |
+| **[iPhone y iPad · Beta 1](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | IPA 1.2.0 para pruebas. Instalación, arranque y funcionamiento pendientes de validar en un dispositivo Apple. |
 
-Descarga el archivo **APK** o **EXE** con los botones de arriba. Si GitHub muestra también archivos llamados *Source code*, son copias de la documentación del repositorio. Para jugar basta con el instalador de tu plataforma. Las descargas requieren una sesión de GitHub con acceso a este repositorio privado.
+Elige **APK** para Android, **EXE** para Windows o **IPA** para probar la beta de iOS. Los archivos *Source code* contienen la documentación del repositorio. Para descargar necesitas iniciar sesión en GitHub con acceso a este proyecto privado.
+
+Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt) o de [la beta de iOS](docs/SHA256SUMS-iOS.txt).
 
 ### Android
 
@@ -60,6 +70,14 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.0-Android.apk
 Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](docs/SHA256SUMS.txt). Mayúsculas y minúsculas son equivalentes. La coincidencia confirma que tienes los mismos bytes que la copia de referencia. [Ayuda de Get-FileHash](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-7.5).
 
 </details>
+
+### iOS y iPadOS
+
+**[Triple Triad HD 1.2.0 · Beta 1](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1)** está disponible para pruebas fuera de la App Store. Se han probado partidas en WebKit y en entornos de laboratorio. Aún falta confirmar que se puede instalar, abrir y jugar en un iPhone o iPad real.
+
+1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
+2. Con una [cuenta gratuita de Apple](https://developer.apple.com/help/account/basics/about-your-developer-account) el perfil caduca a los **7 días**. Renueva con la misma cuenta y el mismo identificador de aplicación. Desinstalar puede borrar tu partida.
+3. Si consigues jugar, encuentras un error o conoces otra forma de instalar el juego, [cuéntalo en GitHub Issues](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md). Indica el modelo, la versión del sistema y los pasos que has probado.
 
 ## Primera partida
 
@@ -145,6 +163,8 @@ Si pierdes una carta, se retira de todos los mazos que la usaban. Cubre los huec
 
 ## Versus
 
+Para probar el multijugador con un iPhone o iPad, consulta [Versus en la beta de iOS](docs/ios.md#versus). Las instrucciones de esta sección corresponden a **Android y Windows 1.2.0**.
+
 **Dos jugadores, dos pantallas.** El anfitrión elige las reglas. Cuando aparezcáis en línea, preparad vuestras manos y pulsad **Estoy listo** en ambos dispositivos. Cada jugador ve sus cartas en azul y las del rival en rosa. Al terminar podéis pedir una revancha.
 
 | Conexión | Dispositivos | Quién crea la sala |
@@ -194,7 +214,8 @@ Historia guarda los cambios confirmados automáticamente. También puedes pulsar
 
 - **En Windows**, usa el mismo navegador y perfil y entra desde el acceso directo. La partida está asociada a `http://127.0.0.1:8080/`. El archivo HTML independiente y otros navegadores tienen sus propios datos.
 - **En Android**, actualiza la aplicación sin desinstalarla ni borrar sus datos. La primera vez que abras Historia tras actualizar a 1.2.0 se recalcularán los premios anteriores una sola vez. Se mantienen compras, colección y mazos.
-- **En ambos**, el progreso es local. No se sincroniza entre dispositivos. Evita la navegación privada y el borrado de datos si quieres conservarlo.
+- **En iPhone y iPad**, el guardado nativo está pendiente de validación. Evita desinstalar la beta cuando renueves la firma.
+- **En todas las plataformas**, el progreso es local. No se sincroniza entre dispositivos. Evita la navegación privada y el borrado de datos si quieres conservarlo.
 
 **Para salir de un duelo**, elige **Pausa → Abandonar partida → Salir**. En Historia, abandonar no concede giles ni intercambia cartas.
 
@@ -208,6 +229,8 @@ Recoge primero el botín pendiente. Entra en **Historia → Configuración → R
 </details>
 
 ## Ayuda
+
+**¿Estás probando la beta de iOS?** Consulta la [guía de firma y renovación](docs/ios.md#renovar-la-firma) o [abre una incidencia sobre iOS](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md).
 
 <details>
 <summary><strong>Windows indica que el puerto 8080 está ocupado o no abre el juego</strong></summary>
@@ -258,4 +281,4 @@ Comprueba que la dirección y el puerto son los que muestra la sala, que ambos j
 
 Este repositorio es privado. Los archivos se comparten para uso personal de las personas autorizadas. El acceso al repositorio no concede derechos de redistribución sobre los recursos de terceros.
 
-<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0">Descargas 1.2.0</a> · <a href="#versus">Preparar un duelo</a></p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0">Android y Windows</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1">iOS · Beta 1</a> · <a href="#versus">Preparar un duelo</a></p>

@@ -5,7 +5,9 @@
 [Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Triple-Triad-HD-1.2.1-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
 
 > [!IMPORTANT]
-> **Todavía no se ha confirmado que el juego arranque en un iPhone o iPad real.** La primera prueba que necesitamos es saber si consigues firmar el IPA, instalarlo y llegar al menú. Aunque te quedes a mitad de camino, indica en qué paso ocurrió.
+> **IPA corregido el 21 de diciembre de 2026.** Si la aplicación se cerraba al abrirla, descarga otra vez el IPA y fírmalo de nuevo. La versión sigue siendo 1.2.1 Beta 2. Usa la misma cuenta y el mismo identificador para instalarlo sobre la aplicación anterior. Evita desinstalarla si quieres conservar tus datos.
+>
+> La corrección del inicio y de la memoria del servidor Bluetooth se comprobó en el ejecutable ARM64. Sigue pendiente confirmar el arranque en un dispositivo real. [Indica si llegas al menú y puedes completar una partida](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md).
 
 **Cambios de la Beta 2**. Las 110 cartas HD separan la ilustración del fondo al cambiar de dueño. La corrección de Viento y Trueno también está incluida en los invitados Bluetooth LE de Android y Windows. [Ver la comparación de las cartas](../CAMBIOS.md).
 
@@ -29,7 +31,7 @@ En PowerShell, desde la carpeta de la descarga, ejecuta la siguiente orden antes
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.1-iOS.ipa'
 ```
 
-Compara el resultado con [las huellas de esta beta](SHA256SUMS-iOS.txt). El IPA cambia al firmarlo. Si la huella de la descarga original difiere, detente y vuelve a descargarla desde esta versión.
+La huella SHA-256 del IPA corregido antes de firmarlo es `bcfd623bca765ddc0d497f5d90d49b347efa5641e243160353499b7c4d2aeeb6`. La copia anterior empieza por `b494fb25910a`. Compara el resultado con [las huellas de esta beta](SHA256SUMS-iOS.txt). El IPA cambia al firmarlo. Si la huella de la descarga original difiere, detente y vuelve a descargarla desde esta versión.
 
 </details>
 

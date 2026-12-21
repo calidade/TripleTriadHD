@@ -19,7 +19,7 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2">Pre-release de iOS y iPadOS · 1.2.1 Beta 2</a></strong> · Pendiente de pruebas en dispositivos reales.<br>
+  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2">Pre-release de iOS y iPadOS · 1.2.1 Beta 2</a></strong> · IPA corregido el 21 de diciembre de 2026. Si descargaste el anterior, vuelve a descargarlo y firmarlo.<br>
   Con una cuenta gratuita de Apple hay que renovar la firma cada <strong>7 días</strong>.<br>
   <a href="docs/ios.md">Cómo instalar y renovar</a> · <a href="https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md">Compartir una prueba o proponer otra forma de instalación</a>
 </p>
@@ -86,7 +86,7 @@ Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](
 
 ### iOS y iPadOS
 
-**[Triple Triad HD 1.2.1 · Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2)** está disponible para pruebas fuera de la App Store. Se han probado partidas en WebKit y en entornos de laboratorio. Aún falta confirmar que se puede instalar, abrir y jugar en un iPhone o iPad real.
+**[Triple Triad HD 1.2.1 · Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2)** está disponible para pruebas fuera de la App Store. Se corrigió un fallo que provocaba el cierre de la aplicación al abrir la ventana del juego. Aún falta probar este IPA en un iPhone o iPad físico.
 
 1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Triple-Triad-HD-1.2.1-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
 2. Con una [cuenta gratuita de Apple](https://developer.apple.com/help/account/basics/about-your-developer-account) el perfil caduca a los **7 días**. Renueva con la misma cuenta y el mismo identificador de aplicación. Desinstalar puede borrar tu partida.

@@ -1,5 +1,13 @@
 # Triple Triad HD · Cambios de la versión 1.2.1
 
+## Corrección de arranque en iOS y iPadOS · 21 de diciembre de 2026
+
+Se ha sustituido el [IPA de la 1.2.1 Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2) sin cambiar la versión ni el identificador. Si ya tenías una copia anterior, descarga el archivo de nuevo y vuelve a firmarlo. [Guía de instalación y verificación](docs/ios.md).
+
+La declaración de `NSObject` usada al compilar desde Windows omitía los ocho bytes iniciales de la cabecera del objeto. La ventana y el servidor Bluetooth podían escribir sobre esa cabecera. La compilación comprueba ahora la distribución de los campos en el ejecutable antes de empaquetar el IPA.
+
+Solo se ha sustituido el ejecutable nativo del IPA. Se mantienen los recursos del juego y los complementos. Queda pendiente comprobar el inicio y las conexiones en dispositivos Apple físicos.
+
 ## Colores al capturar cartas
 
 El filtro que convertía el azul en rosa también afectaba a los azules de algunas criaturas. En las **110 cartas HD** la figura y el fondo se dibujan ahora por separado. Ambos jugadores ven la misma ilustración. Se mantienen las dos caras originales del modo clásico.

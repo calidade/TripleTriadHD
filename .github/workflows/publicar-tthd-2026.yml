@@ -1,0 +1,88 @@
+name: Apertura de Triple Triad HD · 24 de diciembre de 2026
+'on':
+  schedule:
+    # El corredor se prepara a las 23:43 en Madrid. El cambio espera a las 00:00.
+    - cron: '43 22 23 12 *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: apertura-tthd-20261224
+  cancel-in-progress: false
+
+jobs:
+  apertura:
+    if: github.repository_id == '1503717285' && github.repository == 'calidade/TripleTriadHD' && github.ref == 'refs/heads/main' && github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - name: Comprobar la ventana de apertura y esperar a medianoche
+        id: reloj
+        shell: python
+        run: |
+          import datetime as dt, os, time
+          utc = dt.timezone.utc
+          inicio = dt.datetime(2026, 12, 23, 23, 0, tzinfo=utc)
+          ahora = dt.datetime.now(utc)
+          if inicio - dt.timedelta(minutes=18) <= ahora < inicio + dt.timedelta(hours=1):
+              while (faltan := (inicio - dt.datetime.now(utc)).total_seconds()) > 0:
+                  time.sleep(faltan)
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  print("abrir=true", file=out)
+          else:
+              print("Fuera de la ventana del 24/12/2026. La visibilidad no cambia.")
+
+      - name: Comprobar la configuración antes del lanzamiento
+        if: github.event_name == 'workflow_dispatch' && steps.reloj.outputs.abrir != 'true'
+        env:
+          CONFIGURADO: ${{ secrets.TTHD_PUBLICAR_2026 != '' }}
+        run: |
+          if [ "$CONFIGURADO" != "true" ]; then
+            echo "::error::Falta el secreto de Actions TTHD_PUBLICAR_2026."
+            exit 1
+          fi
+          echo "El secreto está configurado. No se han comprobado sus permisos ni cambiado la visibilidad."
+
+      - name: Abrir solo calidade/TripleTriadHD y comprobar la respuesta
+        if: steps.reloj.outputs.abrir == 'true'
+        shell: python
+        env:
+          TTHD_TOKEN: ${{ secrets.TTHD_PUBLICAR_2026 }}
+        run: |
+          import datetime as dt, json, os, urllib.request as web
+          from urllib.error import HTTPError
+          def en_plazo():
+              inicio = dt.datetime(2026, 12, 23, 23, tzinfo=dt.timezone.utc)
+              return inicio <= dt.datetime.now(dt.timezone.utc) < inicio + dt.timedelta(hours=1)
+          if not en_plazo():
+              raise SystemExit("Fuera del plazo previsto.")
+          token = os.environ.get("TTHD_TOKEN")
+          if not token:
+              raise SystemExit("Falta el secreto de Actions TTHD_PUBLICAR_2026.")
+          class SinRedireccion(web.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          cliente = web.build_opener(SinRedireccion())
+          url = "https://api.github.com/repos/calidade/TripleTriadHD"
+          def repo(cambiar=False):
+              headers = {"Accept":"application/vnd.github+json","Authorization":"Bearer " + token,
+                         "Content-Type":"application/json","User-Agent":"TTHD-publicacion"}
+              if cambiar and not en_plazo():
+                  raise SystemExit("Fuera del plazo previsto.")
+              peticion = web.Request(url, data=b'{"visibility":"public"}' if cambiar else None,
+                                     headers=headers, method="PATCH" if cambiar else "GET")
+              try:
+                  with cliente.open(peticion,timeout=20) as r:
+                      datos = json.load(r)
+              except HTTPError as err:
+                  raise SystemExit(f"GitHub respondió HTTP {err.code}. Comprueba los permisos del repositorio.")
+              if datos.get("id") != 1503717285 or datos.get("full_name") != "calidade/TripleTriadHD":
+                  raise SystemExit("La identidad del repositorio no coincide.")
+              return datos
+          estado = repo()
+          if estado.get("visibility") == "private" and estado.get("private") is True:
+              estado = repo(True)
+          if estado.get("visibility") != "public" or estado.get("private") is not False:
+              raise SystemExit("GitHub no ha confirmado la apertura.")
+          print("GitHub ha confirmado la visibilidad pública de calidade/TripleTriadHD.")

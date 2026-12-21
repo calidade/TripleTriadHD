@@ -19,7 +19,7 @@ assignees: ""
 ### Dispositivo y versión
 
 - Modelo de iPhone o iPad y versión de iOS o iPadOS
-- Versión del juego (por ejemplo, 1.2.0 beta 1)
+- Versión del juego (por ejemplo, 1.2.1 beta 2)
 - Método de instalación, versión de la herramienta y sistema del ordenador, si lo usaste
 - Tipo de cuenta de Apple, gratuita o de pago, sin indicar el correo
 

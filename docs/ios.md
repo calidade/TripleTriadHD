@@ -1,17 +1,19 @@
 # Triple Triad HD para iPhone y iPad
 
-**Versión 1.2.0 · Beta 1**　|　iOS o iPadOS 16 en adelante　|　14,3 MB
+**Versión 1.2.1 · Beta 2**　|　iOS o iPadOS 16 en adelante　|　14,8 MB
 
-[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
+[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Triple-Triad-HD-1.2.1-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
 
 > [!IMPORTANT]
 > **Todavía no se ha confirmado que el juego arranque en un iPhone o iPad real.** La primera prueba que necesitamos es saber si consigues firmar el IPA, instalarlo y llegar al menú. Aunque te quedes a mitad de camino, indica en qué paso ocurrió.
+
+**Cambios de la Beta 2**. Las 110 cartas HD separan la ilustración del fondo al cambiar de dueño. La corrección de Viento y Trueno también está incluida en los invitados Bluetooth LE de Android y Windows. [Ver la comparación de las cartas](../CAMBIOS.md).
 
 ## Instalar desde Windows
 
 El IPA contiene el juego y sus recursos. Se distribuye fuera de la App Store y **necesita una firma personal**. La descarga por sí sola no instala la aplicación.
 
-1. Descarga el [IPA de la beta](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa) en el PC. El nombre es `Triple-Triad-HD-1.2.0-iOS.ipa`. Si GitHub muestra un error 404, comprueba que has iniciado sesión con una cuenta que tenga acceso a este repositorio privado.
+1. Descarga el [IPA de la beta](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Triple-Triad-HD-1.2.1-iOS.ipa) en el PC. El nombre es `Triple-Triad-HD-1.2.1-iOS.ipa`. Si GitHub muestra un error 404, comprueba que has iniciado sesión con una cuenta que tenga acceso a este repositorio privado.
 2. Descarga [Sideloadly](https://sideloadly.io/) desde su sitio oficial. Es una herramienta de terceros. Revisa allí los requisitos de iTunes e iCloud para Windows.
 3. Conecta el iPhone o iPad al PC por USB y desbloquéalo. Si aparece el aviso de confianza, comprueba que reconoces el equipo.
 4. Abre Sideloadly, selecciona tu dispositivo y arrastra el IPA a la ventana. Usa tu propia cuenta de Apple y pulsa **Start** para firmar e instalar.
@@ -24,7 +26,7 @@ El IPA contiene el juego y sus recursos. Se distribuye fuera de la App Store y *
 En PowerShell, desde la carpeta de la descarga, ejecuta la siguiente orden antes de firmar el archivo.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.0-iOS.ipa'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.1-iOS.ipa'
 ```
 
 Compara el resultado con [las huellas de esta beta](SHA256SUMS-iOS.txt). El IPA cambia al firmarlo. Si la huella de la descarga original difiere, detente y vuelve a descargarla desde esta versión.
@@ -62,7 +64,7 @@ Son pruebas propuestas. El funcionamiento de las conexiones en equipos Apple rea
 | **Tailscale** | Conecta ambos equipos a la misma red privada de [Tailscale](https://tailscale.com/download) antes de abrir el juego. Entra en **Versus local → A distancia · Tailscale**. Comparte en privado la dirección, el puerto y las seis cifras con tu rival. |
 | **Bluetooth LE** | Entre dos dispositivos Apple, el primero elige **Bluetooth · Sin wifi → Crear sala Bluetooth**. El otro pulsa **Buscar salas** y escribe las seis cifras. Mantened la app abierta y los equipos cerca. |
 
-Para wifi y Tailscale usa la [versión estable de Android o Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0). Los dos complementos de la [pre-release de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1) sirven para jugar **por Bluetooth LE** contra un iPhone o iPad cercano.
+Para wifi y Tailscale usa la [versión estable de Android o Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1). Los dos complementos de la [pre-release de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2) sirven para jugar **por Bluetooth LE** contra un iPhone o iPad cercano.
 
 ## Bluetooth con iPhone o iPad
 
@@ -70,9 +72,9 @@ Para wifi y Tailscale usa la [versión estable de Android o Windows](https://git
 
 | Equipo | Descarga | Qué abrir |
 | --- | --- | --- |
-| iPhone o iPad con sistema 16 o posterior | [Beta 1 de iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
-| Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 14,4 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
-| Windows con Bluetooth LE | [Invitado para Windows · HTML · 19,3 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
+| iPhone o iPad con sistema 16 o posterior | [Beta 2 de iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Triple-Triad-HD-1.2.1-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
+| Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 14,9 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
+| Windows con Bluetooth LE | [Invitado para Windows · HTML · 19,9 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
 
 [Comprobar las huellas SHA-256 de los dos complementos](SHA256SUMS-Bluetooth.txt) · Las descargas requieren acceso a este repositorio privado.
 

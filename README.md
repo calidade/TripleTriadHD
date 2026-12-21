@@ -2,13 +2,13 @@
   <img src="docs/capturas/portada.jpg" width="100%" alt="Triple Triad HD · Menú principal con Squall, los tres modos de juego y el editor de mazos">
 </p>
 
-<p align="center"><strong>Triple Triad HD · 1.2.0</strong><br>
+<p align="center"><strong>Triple Triad HD · 1.2.1</strong><br>
 Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la vuelta a la partida.</p>
 
 <p align="center">
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0/Triple-Triad-HD-1.2.0-Android.apk"><img src="docs/botones/android.svg" width="260" alt="Descargar APK para Android · 14,4 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0/Triple-Triad-HD-1.2.0-Windows-x64.exe"><img src="docs/botones/windows.svg" width="260" alt="Descargar instalador para Windows x64 · 53 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa"><img src="docs/botones/ios.svg" width="260" alt="Descargar IPA para iPhone y iPad · Beta 1 · 14,3 MB · Requiere firma"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1/Triple-Triad-HD-1.2.1-Android.apk"><img src="docs/botones/android.svg" width="260" alt="Descargar APK para Android · 14,9 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1/Triple-Triad-HD-1.2.1-Windows-x64.exe"><img src="docs/botones/windows.svg" width="260" alt="Descargar instalador para Windows x64 · 53,5 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Triple-Triad-HD-1.2.1-iOS.ipa"><img src="docs/botones/ios.svg" width="260" alt="Descargar IPA para iPhone y iPad · Beta 2 · 14,8 MB · Requiere firma"></a>
 </p>
 
 <p align="center">
@@ -19,13 +19,13 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1">Pre-release de iOS y iPadOS · 1.2.0 Beta 1</a></strong> · Pendiente de pruebas en dispositivos reales.<br>
+  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2">Pre-release de iOS y iPadOS · 1.2.1 Beta 2</a></strong> · Pendiente de pruebas en dispositivos reales.<br>
   Con una cuenta gratuita de Apple hay que renovar la firma cada <strong>7 días</strong>.<br>
   <a href="docs/ios.md">Cómo instalar y renovar</a> · <a href="https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md">Compartir una prueba o proponer otra forma de instalación</a>
 </p>
 
 > [!TIP]
-> **¿Vas a jugar por Bluetooth contra un iPhone o iPad?** El dispositivo Apple crea la sala. El rival usa el [complemento para Android 12+ (APK)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Android.apk) o el [complemento para Windows (HTML)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Windows.html). [Ver los pasos con capturas](docs/ios.md#bluetooth-con-iphone-o-ipad). Para wifi o Tailscale basta con el juego habitual.
+> **¿Vas a jugar por Bluetooth contra un iPhone o iPad?** El dispositivo Apple crea la sala. El rival usa el [complemento para Android 12+ (APK)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Invitado-Bluetooth-Android.apk) o el [complemento para Windows (HTML)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Invitado-Bluetooth-Windows.html). [Ver los pasos con capturas](docs/ios.md#bluetooth-con-iphone-o-ipad). Para wifi o Tailscale basta con el juego habitual.
 
 Juego de cartas en español inspirado en el minijuego de **Final Fantasy VIII**. Puedes practicar con las 110 cartas, empezar una colección desde cero en Historia o retar a otra persona desde el móvil o el PC. Los modos individuales funcionan sin conexión.
 
@@ -33,13 +33,23 @@ Juego de cartas en español inspirado en el minijuego de **Final Fantasy VIII**.
 
 [Instalación](#instalación) · [Beta de iOS](#ios-y-ipados) · [Primera partida](#primera-partida) · [Reglas](#reglas) · [Historia](#historia) · [Versus](#versus) · [Guardado](#guardado) · [Ayuda](#ayuda)
 
+## Novedades de la 1.2.1
+
+Al capturar una carta HD, el fondo cambia de azul a rosa o de rosa a azul. La ilustración conserva sus colores. **Blinura**, por ejemplo, sigue siendo azul incluso en la mano del rival.
+
+![Diez cartas con los dos fondos. En cada pareja se ve la misma ilustración sobre azul y sobre rosa.](docs/capturas/colores-121.png)
+
+También hemos corregido la oreja de Viento en **Viento y Trueno**. Se mantienen los valores y elementos de las cartas, las reglas y el formato de guardado.
+
+[Ver todos los cambios](CAMBIOS.md) · [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1) · [iPhone y iPad · Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2)
+
 ## Instalación
 
 | Plataforma | Necesitas | El paquete incluye |
 | --- | --- | --- |
 | **Android** | Android 8 o posterior y Android System WebView actualizado | Juego completo, música, efectos, lector QR y servidor para dos móviles. |
 | **Windows** | Windows x64, navegador actualizado como Edge o Chrome y el puerto local `8080` disponible | Asistente, lanzador y servidor local con Node.js incluido. |
-| **[iPhone y iPad · Beta 1](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | IPA 1.2.0 para pruebas. Instalación, arranque y funcionamiento pendientes de validar en un dispositivo Apple. |
+| **[iPhone y iPad · Beta 2](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | IPA 1.2.1 para pruebas. Instalación, arranque y funcionamiento pendientes de validar en un dispositivo Apple. |
 
 Elige **APK** para Android, **EXE** para Windows o **IPA** para probar la beta de iOS. Los archivos *Source code* contienen la documentación del repositorio. Para descargar necesitas iniciar sesión en GitHub con acceso a este proyecto privado.
 
@@ -58,7 +68,7 @@ Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt)
 3. Si cierras la pestaña, pulsa **Abrir el juego**. Cuando termines, pulsa **Cerrar servidor**. No hace falta instalar Node.js aparte.
 
 > [!IMPORTANT]
-> **¿Windows muestra «Windows protegió su PC» o «Editor desconocido»?** El instalador 1.2.0 carece de firma digital de editor. [Microsoft Defender SmartScreen](https://learn.microsoft.com/es-es/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/) puede avisar si una descarga tiene poca reputación. Comprueba el origen y la huella del archivo antes de decidir si continúas. Mantén activas las protecciones. Si el antivirus detecta una amenaza concreta o la huella difiere, detén la instalación.
+> **¿Windows muestra «Windows protegió su PC» o «Editor desconocido»?** El instalador 1.2.1 carece de firma digital de editor. [Microsoft Defender SmartScreen](https://learn.microsoft.com/es-es/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/) puede avisar si una descarga tiene poca reputación. Comprueba el origen y la huella del archivo antes de decidir si continúas. Mantén activas las protecciones. Si el antivirus detecta una amenaza concreta o la huella difiere, detén la instalación.
 
 <details>
 <summary><strong>Cómo comprobar el instalador con PowerShell</strong></summary>
@@ -66,8 +76,8 @@ Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt)
 Abre PowerShell en la carpeta de la descarga y ejecuta la línea correspondiente al archivo que quieras comprobar.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.0-Windows-x64.exe'
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.0-Android.apk'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.1-Windows-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.1-Android.apk'
 ```
 
 Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](docs/SHA256SUMS.txt). Mayúsculas y minúsculas son equivalentes. La coincidencia confirma que tienes los mismos bytes que la copia de referencia. [Ayuda de Get-FileHash](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-7.5).
@@ -76,9 +86,9 @@ Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](
 
 ### iOS y iPadOS
 
-**[Triple Triad HD 1.2.0 · Beta 1](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1)** está disponible para pruebas fuera de la App Store. Se han probado partidas en WebKit y en entornos de laboratorio. Aún falta confirmar que se puede instalar, abrir y jugar en un iPhone o iPad real.
+**[Triple Triad HD 1.2.1 · Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2)** está disponible para pruebas fuera de la App Store. Se han probado partidas en WebKit y en entornos de laboratorio. Aún falta confirmar que se puede instalar, abrir y jugar en un iPhone o iPad real.
 
-1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Triple-Triad-HD-1.2.0-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
+1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Triple-Triad-HD-1.2.1-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
 2. Con una [cuenta gratuita de Apple](https://developer.apple.com/help/account/basics/about-your-developer-account) el perfil caduca a los **7 días**. Renueva con la misma cuenta y el mismo identificador de aplicación. Desinstalar puede borrar tu partida.
 3. Si consigues jugar, encuentras un error o conoces otra forma de instalar el juego, [cuéntalo en GitHub Issues](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md). Indica el modelo, la versión del sistema y los pasos que has probado.
 
@@ -194,7 +204,7 @@ Las salas locales utilizan HTTP. Jugad en una red privada de confianza y compart
 **Con un iPhone o iPad · Pre-release**
 
 1. En la beta de iOS, abre **Versus local → Bluetooth · Sin wifi → Crear sala Bluetooth**. Mantén la aplicación abierta.
-2. En Android 12 o posterior, instala la [APK de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Android.apk) y abre **TTHD · iOS BLE → Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. En Windows, descarga el [HTML de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.0-ios-beta.1/Invitado-Bluetooth-Windows.html), ábrelo con Chrome o Edge en un PC con Bluetooth LE y elige **Versus local → Buscar salas**.
+2. En Android 12 o posterior, instala la [APK de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Invitado-Bluetooth-Android.apk) y abre **TTHD · iOS BLE → Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. En Windows, descarga el [HTML de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.1-ios-beta.2/Invitado-Bluetooth-Windows.html), ábrelo con Chrome o Edge en un PC con Bluetooth LE y elige **Versus local → Buscar salas**.
 3. Selecciona la sala del rival, introduce el código de seis cifras que muestra el dispositivo Apple y pulsa **Unirse a la sala**. Elegid vuestros mazos y pulsad **Estoy listo** en ambas pantallas.
 
 [Guía ilustrada y solución de problemas](docs/ios.md#bluetooth-con-iphone-o-ipad) · [Comunicar el resultado](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
@@ -220,14 +230,14 @@ Para jugar desde redes distintas, [instalad Tailscale](https://tailscale.com/dow
 > [!TIP]
 > **¿Solo ves la IP de la wifi en Windows?** El selector junto al QR aparece cuando el servidor detecta varias direcciones. Pulsa **Cerrar servidor**, conecta Tailscale y vuelve a abrir el acceso directo. Si Tailscale es la única red detectada, la dirección se muestra directamente. Recargar la pestaña por sí sola no vuelve a detectar los adaptadores.
 
-La versión 1.2.0 usa la dirección IPv4 de Tailscale. En una prueba aislada con dos nodos se completaron los nueve turnos, la reconexión y la revancha. Sigue pendiente la prueba entre dos teléfonos físicos conectados desde redes distintas.
+La versión 1.2.1 usa la dirección IPv4 de Tailscale. En una prueba aislada con dos nodos se completaron los nueve turnos, la reconexión y la revancha. Sigue pendiente la prueba entre dos teléfonos físicos conectados desde redes distintas.
 
 ## Guardado
 
 Historia guarda los cambios confirmados automáticamente. También puedes pulsar **Guardar** junto al punto de guardado y consultar la hora en **Configuración**. Si sales con una recompensa pendiente, al volver a Historia podrás recogerla. Los turnos a medio jugar y los cambios de mazo sin confirmar no se guardan.
 
 - **En Windows**, usa el mismo navegador y perfil y entra desde el acceso directo. La partida está asociada a `http://127.0.0.1:8080/`. El archivo HTML independiente y otros navegadores tienen sus propios datos.
-- **En Android**, actualiza la aplicación sin desinstalarla ni borrar sus datos. La primera vez que abras Historia tras actualizar a 1.2.0 se recalcularán los premios anteriores una sola vez. Se mantienen compras, colección y mazos.
+- **En Android**, actualiza la aplicación sin desinstalarla ni borrar sus datos. La actualización conserva las compras, la colección y los mazos.
 - **En iPhone y iPad**, el guardado nativo está pendiente de validación. Evita desinstalar la beta cuando renueves la firma.
 - **En todas las plataformas**, el progreso es local. No se sincroniza entre dispositivos. Evita la navegación privada y el borrado de datos si quieres conservarlo.
 
@@ -267,7 +277,7 @@ Si cambiaste de red, cierra el servidor y abre el juego de nuevo. Si el anfitri�
 <details>
 <summary><strong>Android muestra «Página web no disponible» o no permite actualizar</strong></summary>
 
-Si el error menciona `appassets.androidplatform.net/index.html`, instala la APK 1.2.0 sobre la versión antigua y comprueba que Android System WebView está actualizado. El juego incluye los recursos para jugar sin conexión. Si Android rechaza la actualización, comprueba el origen y la versión de la APK antes de borrar nada. Desinstalar puede eliminar tu aventura.
+Si el error menciona `appassets.androidplatform.net/index.html`, instala la APK 1.2.1 sobre la versión antigua y comprueba que Android System WebView está actualizado. El juego incluye los recursos para jugar sin conexión. Si Android rechaza la actualización, comprueba el origen y la versión de la APK antes de borrar nada. Desinstalar puede eliminar tu aventura.
 
 </details>
 
@@ -276,7 +286,7 @@ Si el error menciona `appassets.androidplatform.net/index.html`, instala la APK 
 
 **Si el rival usa un iPhone o iPad**, descarga el [complemento Bluetooth LE](docs/ios.md#bluetooth-con-iphone-o-ipad) de tu plataforma. En Windows, abre el HTML descargado y entra en **Versus local**. En Android busca la app **TTHD · iOS BLE**.
 
-**Entre dos Android**, abre la aplicación habitual en ambos móviles. Comprueba que ambos móviles tienen la versión 1.2.0 y Bluetooth activo. Revisa **Ajustes → Aplicaciones → Triple Triad HD → Permisos → Dispositivos cercanos** si tu versión de Android lo solicita. Al volver al juego se actualiza el estado. Si falta el rival, verifica la vinculación y pulsa **Actualizar**.
+**Entre dos Android**, abre la aplicación habitual en ambos móviles. Comprueba que ambos móviles tienen la versión 1.2.1 y Bluetooth activo. Revisa **Ajustes → Aplicaciones → Triple Triad HD → Permisos → Dispositivos cercanos** si tu versión de Android lo solicita. Al volver al juego se actualiza el estado. Si falta el rival, verifica la vinculación y pulsa **Actualizar**.
 
 </details>
 
@@ -297,4 +307,4 @@ Comprueba que la dirección y el puerto son los que muestra la sala, que ambos j
 
 Este repositorio es privado. Los archivos se comparten para uso personal de las personas autorizadas. El acceso al repositorio no concede derechos de redistribución sobre los recursos de terceros.
 
-<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0">Android y Windows</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.0-ios-beta.1">Pre-release de iOS</a> · <a href="docs/ios.md#bluetooth-con-iphone-o-ipad">Complementos Bluetooth</a> · <a href="#versus">Preparar un duelo</a></p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1">Android y Windows</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2">Pre-release de iOS</a> · <a href="docs/ios.md#bluetooth-con-iphone-o-ipad">Complementos Bluetooth</a> · <a href="#versus">Preparar un duelo</a></p>

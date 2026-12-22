@@ -21,7 +21,7 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1">Pre-release de iOS y iPadOS · 1.2.2 Beta 1</a></strong> · Incluye la corrección del cierre al iniciar y los complementos Bluetooth LE bilingües.<br>
+  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1">Pre-release de iOS y iPadOS · 1.2.2 Beta 2</a></strong> · Incluye la corrección del cierre al iniciar y los complementos Bluetooth LE bilingües.<br>
   Con una cuenta gratuita de Apple hay que renovar la firma cada <strong>7 días</strong>.<br>
   <a href="docs/ios.md">Cómo instalar y renovar</a> · <a href="https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md">Compartir una prueba o proponer otra forma de instalación</a>
 </p>

@@ -1,6 +1,21 @@
-# Triple Triad HD · Cambios de la versión 1.2.1
+# Triple Triad HD · Cambios
 
-## Corrección de arranque en iOS y iPadOS · 21 de diciembre de 2026
+[English](CHANGELOG.md) · [Inicio](README.md)
+
+## 1.2.2 · Español e inglés
+
+[Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2) · [iOS y complementos Bluetooth LE](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)
+
+- Selector instantáneo en **Ajustes → Idioma** y en **Historia → Configuración**. La preferencia se guarda por dispositivo o perfil del navegador. Se mantiene la partida al cambiar y cada jugador de Versus puede elegir su idioma.
+- Traducción de los modos de juego, reglas, ayuda, estadísticas, avisos de red, Bazar y consejos de Mog. Las 110 cartas admiten búsquedas en ambos idiomas.
+- El reinicio de Historia pide **BORRAR** o **DELETE** según el idioma activo. El selector mantiene el progreso, la economía, las reglas y los nombres personalizados.
+- Android incorpora los textos en inglés del escáner QR. El asistente y lanzador de Windows y las descripciones de permisos de iOS se adaptan al idioma del sistema.
+- La beta de iOS conserva la corrección del cierre al iniciar. Se actualizan el IPA y ambos complementos. Pendiente de validar en un iPhone o iPad físico.
+- Los tres manuales incluyen español e inglés. Se han verificado las 43 pruebas generales y el cambio de idioma en los paquetes, con los servicios móviles simulados.
+
+## 1.2.1
+
+### Corrección de arranque en iOS y iPadOS · 21 de diciembre de 2026
 
 Se ha sustituido el [IPA de la 1.2.1 Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2) sin cambiar la versión ni el identificador. Si ya tenías una copia anterior, descarga el archivo de nuevo y vuelve a firmarlo. [Guía de instalación y verificación](docs/ios.md).
 
@@ -8,7 +23,7 @@ La declaración de `NSObject` usada al compilar desde Windows omitía los ocho b
 
 Solo se ha sustituido el ejecutable nativo del IPA. Se mantienen los recursos del juego y los complementos. Queda pendiente comprobar el inicio y las conexiones en dispositivos Apple físicos.
 
-## Colores al capturar cartas
+### Colores al capturar cartas
 
 El filtro que convertía el azul en rosa también afectaba a los azules de algunas criaturas. En las **110 cartas HD** la figura y el fondo se dibujan ahora por separado. Ambos jugadores ven la misma ilustración. Se mantienen las dos caras originales del modo clásico.
 
@@ -19,12 +34,12 @@ El filtro que convertía el azul en rosa también afectaba a los azules de algun
 
 Las puntuaciones, los elementos, los intercambios, las recompensas y las partidas guardadas mantienen el formato de la versión 1.2.0.
 
-## Descargas y actualización
+### Descargas y actualización
 
 - **[Android y Windows x64](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1)**. Actualiza Android sobre la instalación que tienes. En Windows, sigue usando el mismo perfil del navegador. Consulta las [instrucciones de instalación](README.md#instalación).
 - **[iOS y iPadOS · Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2)**. El IPA requiere firma personal. Esta versión incluye también los dos invitados Bluetooth LE actualizados para Android y Windows. [Guía de la beta](docs/ios.md).
 
-## Comprobaciones
+### Comprobaciones
 
 Se compararon las 110 cartas en Chrome y WebKit, con ambos fondos y en los modos HD y clásico. Pasaron las 43 pruebas automáticas de juego. Se verificaron también una partida con invitación por QR, la reconexión y la revancha. Las pruebas de iOS y Bluetooth LE se hicieron en entornos simulados. Falta validar la beta en un iPhone o iPad físico.
 

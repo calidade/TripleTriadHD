@@ -1,4 +1,4 @@
-c6ca5a1f556822cfcf963cda6f81d161329a7b3da0418ba1d9bd7bfdf470b517  Manual-Android.pdf
-88bc4472efcc0ca8111529a2a19394144c7d8dfe75d3e0958302cc1dbfb3a8bf  Manual-Windows.pdf
-91669fa9b60ad1915db8c633495cba4113bc437309d6d2fc8b2b0a22ff784231  Triple-Triad-HD-1.2.1-Android.apk
-6f8e906a3a209893e9363085f9f8ac73de199ae9fadb460aacaa9cab6221d071  Triple-Triad-HD-1.2.1-Windows-x64.exe
+40a03a13a87fca4a288e67d39b5112d64503d289522a9d3c4716250ddd9c674e  Manual-Android.pdf
+b045cea1e1529799fc862ff779ab01ae53a8774d535857f35bc413ebd45e9583  Manual-Windows.pdf
+ae59b0088a669c1b1e5a49e054c3e435c7c920dfe1aaf5640627d76f4dbd1da9  Triple-Triad-HD-1.2.2-Android.apk
+d7992528fc94be2fb36e4ab847dc2cb2bb8874281bb1dc0ff96e230ab27035da  Triple-Triad-HD-1.2.2-Windows-x64.exe

@@ -2,6 +2,14 @@
 
 [English](CHANGELOG.md) · [Inicio](README.md)
 
+## 1.2.3 · Hitos de Historia y avisos de actualización
+
+[Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3) · [iOS y complementos Bluetooth LE](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1)
+
+- Se ha corregido un error detectado por el usuario de pruebas en el hito «Dominio absoluto». Se ha eliminado porque exigía ganar 10–0, un marcador imposible con las reglas del tablero. Los **13 hitos** restantes se pueden completar sin reiniciar la aventura. Se conservan las cartas, los mazos y los giles.
+- El menú avisa cuando GitHub publica una versión más reciente para tu plataforma. En **Ajustes → Buscar actualizaciones** puedes consultar la versión instalada y abrir la publicación para descargar el archivo manualmente.
+- Se han actualizado las capturas, los manuales bilingües y los dos complementos de Bluetooth LE.
+
 ## 1.2.2 · Español e inglés
 
 [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2) · [iOS y complementos Bluetooth LE](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)

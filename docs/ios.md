@@ -2,22 +2,26 @@
 
 # Triple Triad HD para iPhone y iPad
 
-**Versión 1.2.2 · Beta 2**　|　iOS o iPadOS 16 en adelante　|　14,8 MB
+**Versión 1.2.3 · Beta 1**　|　iOS o iPadOS 16 en adelante　|　14,8 MB
 
-[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
+[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Triple-Triad-HD-1.2.3-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
 
 > [!IMPORTANT]
 > **Antes de actualizar**, firma la nueva versión con tu misma cuenta e identificador. No desinstales la aplicación si quieres conservar el progreso. La beta mantiene la corrección del cierre al iniciar. Falta validar la apertura y la conservación del guardado en un dispositivo Apple físico.
 >
 > La corrección del inicio y de la memoria del servidor Bluetooth se comprobó en el ejecutable ARM64. Sigue pendiente confirmar el arranque en un dispositivo real. [Indica si llegas al menú y puedes completar una partida](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md).
 
-**Nuevo en la 1.2.2** · Puedes cambiar entre español e inglés en **Ajustes → Idioma**. La selección se aplica al instante en el juego. Cada participante puede utilizar un idioma distinto. Los avisos de permisos de iOS siguen el idioma del sistema. [Ver cambios](../CAMBIOS.md).
+**Español e inglés** · Puedes cambiar entre español e inglés en **Ajustes → Idioma**. La selección se aplica al instante en el juego. Cada participante puede utilizar un idioma distinto. Los avisos de permisos de iOS siguen el idioma del sistema. [Ver cambios](../CAMBIOS.md).
+
+**Actualizaciones desde la 1.2.3** · Al abrir el menú, el juego compara tu versión con las publicaciones públicas de GitHub. Si hay una más reciente para tu plataforma, pulsa **Actualización disponible**. También puedes ir a **Ajustes → Buscar actualizaciones**. Si estás al día, verás «No hay actualizaciones disponibles». Si falla la consulta, puedes volver a intentarlo y seguir jugando sin conexión.
+
+En GitHub elige el archivo en **Assets** y descárgalo manualmente. El juego no pide credenciales ni instala nada. La consulta solo solicita la lista de versiones, sin enviar partidas ni mazos. Elige el IPA y fírmalo antes de instalarlo.
 
 ## Instalar desde Windows
 
 El IPA contiene el juego y sus recursos. Se distribuye fuera de la App Store y **necesita una firma personal**. La descarga por sí sola no instala la aplicación.
 
-1. Descarga el [IPA de la beta](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa) en el PC. El nombre es `Triple-Triad-HD-1.2.2-iOS.ipa`. Si GitHub muestra un error 404, comprueba que has iniciado sesión con una cuenta que tenga acceso al repositorio.
+1. Descarga el [IPA de la beta](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Triple-Triad-HD-1.2.3-iOS.ipa) en el PC. El nombre es `Triple-Triad-HD-1.2.3-iOS.ipa`. Si GitHub muestra un error 404, comprueba que has iniciado sesión con una cuenta que tenga acceso al repositorio.
 2. Descarga [Sideloadly](https://sideloadly.io/) desde su sitio oficial. Es una herramienta de terceros. Revisa allí los requisitos de iTunes e iCloud para Windows.
 3. Conecta el iPhone o iPad al PC por USB y desbloquéalo. Si aparece el aviso de confianza, comprueba que reconoces el equipo.
 4. Abre Sideloadly, selecciona tu dispositivo y arrastra el IPA a la ventana. Usa tu propia cuenta de Apple y pulsa **Start** para firmar e instalar.
@@ -30,7 +34,7 @@ El IPA contiene el juego y sus recursos. Se distribuye fuera de la App Store y *
 En PowerShell, desde la carpeta de la descarga, ejecuta la siguiente orden antes de firmar el archivo.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.2-iOS.ipa'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.3-iOS.ipa'
 ```
 
 La huella SHA-256 del IPA antes de firmarlo es `2091bfb8cb16274132f665c5698d4725c7a26a6039c9ac4b5808120b2afdc213`. Compara el resultado con [las huellas de esta beta](SHA256SUMS-iOS.txt). El IPA cambia al firmarlo. Si la huella de la descarga original difiere, detente y vuelve a descargarla desde esta versión.
@@ -68,7 +72,7 @@ Son pruebas propuestas. El funcionamiento de las conexiones en equipos Apple rea
 | **Tailscale** | Conecta ambos equipos a la misma red privada de [Tailscale](https://tailscale.com/download) antes de abrir el juego. Entra en **Versus local → A distancia · Tailscale**. Comparte en privado la dirección, el puerto y las seis cifras con tu rival. |
 | **Bluetooth LE** | Entre dos dispositivos Apple, el primero elige **Bluetooth · Sin wifi → Crear sala Bluetooth**. El otro pulsa **Buscar salas** y escribe las seis cifras. Mantened la app abierta y los equipos cerca. |
 
-Para wifi y Tailscale usa la [versión estable de Android o Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2). Los dos complementos de la [pre-release de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1) sirven para jugar **por Bluetooth LE** contra un iPhone o iPad cercano.
+Para wifi y Tailscale usa la [versión estable de Android o Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3). Los dos complementos de la [pre-release de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1) sirven para jugar **por Bluetooth LE** contra un iPhone o iPad cercano.
 
 ## Bluetooth con iPhone o iPad
 
@@ -76,9 +80,9 @@ Para wifi y Tailscale usa la [versión estable de Android o Windows](https://git
 
 | Equipo | Descarga | Qué abrir |
 | --- | --- | --- |
-| iPhone o iPad con sistema 16 o posterior | [Beta 2 de iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
-| Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 14,9 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
-| Windows con Bluetooth LE | [Invitado para Windows · HTML · 20,0 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
+| iPhone o iPad con sistema 16 o posterior | [Beta 1 de iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Triple-Triad-HD-1.2.3-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
+| Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 14,9 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
+| Windows con Bluetooth LE | [Invitado para Windows · HTML · 20,0 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
 
 [Comprobar las huellas SHA-256 de los dos complementos](SHA256SUMS-Bluetooth.txt).
 
@@ -123,7 +127,7 @@ El invitado escribe el **código de seis cifras** del anfitrión y pulsa **Unirs
 
 ## Qué se ha probado
 
-En la 1.2.2 se ha comprobado el contenido del IPA, la estructura del ejecutable ARM64 y la interfaz en WebKit con los servicios nativos simulados. Las pruebas de laboratorio del proyecto se resumen a continuación.
+En la 1.2.3 se ha comprobado el contenido del IPA, la estructura del ejecutable ARM64 y la interfaz en WebKit con los servicios nativos simulados. Las pruebas de laboratorio del proyecto se resumen a continuación.
 
 | Entorno | Resultado y límites |
 | --- | --- |

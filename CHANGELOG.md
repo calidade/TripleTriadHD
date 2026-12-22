@@ -2,6 +2,14 @@
 
 [Español](CAMBIOS.md) · [Home](README.en.md)
 
+## 1.2.3 · Story milestones and update notifications
+
+[Android and Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3) · [iOS and Bluetooth LE guests](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1)
+
+- A tester reported an error in the “Total domination” milestone. We removed it because it required a 10–0 win, which is impossible on the standard board. You can earn all **13 remaining milestones** without resetting Story. Your cards, decks and gil carry over.
+- The menu now flags newer GitHub releases for your platform. Use **Settings → Check for updates** to check your installed version and open the release page for a manual download.
+- Updated screenshots, bilingual manuals and both Bluetooth LE add-ons.
+
 ## 1.2.2 · English and Spanish
 
 [Android and Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2) · [iOS and Bluetooth LE guests](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)

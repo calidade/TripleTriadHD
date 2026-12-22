@@ -48,7 +48,7 @@ Juego de cartas en español e inglés inspirado en el minijuego de **Final Fanta
 - Busca cualquiera de las 110 cartas por su nombre en ambos idiomas. Por ejemplo, **Rubí** y **Carbuncle** encuentran la misma carta.
 - Se traducen las reglas, Historia, las recomendaciones de Mog, los mensajes de conexión y los complementos. Tus mazos personalizados conservan sus nombres.
 
-[Ver todos los cambios](CAMBIOS.md) · [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2) · [iPhone y iPad · Beta 1](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)
+[Ver todos los cambios](CAMBIOS.md) · [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2) · [iPhone y iPad · Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)
 
 ## Instalación
 
@@ -56,7 +56,7 @@ Juego de cartas en español e inglés inspirado en el minijuego de **Final Fanta
 | --- | --- | --- |
 | **Android** | Android 8 o posterior y Android System WebView actualizado | Juego completo, música, efectos, lector QR y servidor para dos móviles. |
 | **Windows** | Windows x64, navegador actualizado como Edge o Chrome y el puerto local `8080` disponible | Asistente, lanzador y servidor local con Node.js incluido. |
-| **[iPhone y iPad · Beta 1](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | IPA 1.2.2 para pruebas. Instalación, arranque y funcionamiento pendientes de validar en un dispositivo Apple. |
+| **[iPhone y iPad · Beta 2](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | IPA 1.2.2 para pruebas. Instalación, arranque y funcionamiento pendientes de validar en un dispositivo Apple. |
 
 Elige **APK** para Android, **EXE** para Windows o **IPA** para probar la beta de iOS. Los archivos *Source code* contienen la documentación del repositorio. Si ves un error 404 mientras el repositorio sea privado, inicia sesión con una cuenta autorizada.
 
@@ -93,7 +93,7 @@ Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](
 
 ### iOS y iPadOS
 
-**[Triple Triad HD 1.2.2 · Beta 1](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)** está disponible para pruebas fuera de la App Store. Se corrigió un fallo que provocaba el cierre de la aplicación al abrir la ventana del juego. Aún falta probar este IPA en un iPhone o iPad físico.
+**[Triple Triad HD 1.2.2 · Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)** está disponible para pruebas fuera de la App Store. Se corrigió un fallo que provocaba el cierre de la aplicación al abrir la ventana del juego. Aún falta probar este IPA en un iPhone o iPad físico.
 
 1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
 2. Con una [cuenta gratuita de Apple](https://developer.apple.com/help/account/basics/about-your-developer-account) el perfil caduca a los **7 días**. Renueva con la misma cuenta y el mismo identificador de aplicación. Desinstalar puede borrar tu partida.

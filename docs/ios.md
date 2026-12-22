@@ -2,7 +2,7 @@
 
 # Triple Triad HD para iPhone y iPad
 
-**Versión 1.2.2 · Beta 1**　|　iOS o iPadOS 16 en adelante　|　14,8 MB
+**Versión 1.2.2 · Beta 2**　|　iOS o iPadOS 16 en adelante　|　14,8 MB
 
 [Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
 
@@ -76,7 +76,7 @@ Para wifi y Tailscale usa la [versión estable de Android o Windows](https://git
 
 | Equipo | Descarga | Qué abrir |
 | --- | --- | --- |
-| iPhone o iPad con sistema 16 o posterior | [Beta 1 de iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
+| iPhone o iPad con sistema 16 o posterior | [Beta 2 de iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
 | Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 14,9 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
 | Windows con Bluetooth LE | [Invitado para Windows · HTML · 20,0 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
 

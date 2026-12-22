@@ -2,7 +2,7 @@
 
 # Triple Triad HD for iPhone and iPad
 
-**1.2.2 · Beta 1**　|　iOS or iPadOS 16+　|　14.8 MB
+**1.2.2 · Beta 2**　|　iOS or iPadOS 16+　|　14.8 MB
 
 [Download IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa) · [Bilingual manual](manuales/Manual-iOS.pdf) · [Report a test](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta-en.md)
 

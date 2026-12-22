@@ -10,7 +10,7 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 <p align="center">
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2/Triple-Triad-HD-1.2.2-Android.apk"><img src="docs/botones/android.svg" width="260" alt="Descargar APK para Android · 14,9 MB"></a>
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2/Triple-Triad-HD-1.2.2-Windows-x64.exe"><img src="docs/botones/windows.svg" width="260" alt="Descargar instalador para Windows x64 · 53,5 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa"><img src="docs/botones/ios.svg" width="260" alt="Descargar IPA para iPhone y iPad · Beta 1 · 14,8 MB · Requiere firma"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.2-ios-beta.1/Triple-Triad-HD-1.2.2-iOS.ipa"><img src="docs/botones/ios.svg" width="260" alt="Descargar IPA para iPhone y iPad · Beta 2 · 14,8 MB · Requiere firma"></a>
 </p>
 
 <p align="center">

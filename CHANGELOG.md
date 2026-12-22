@@ -10,9 +10,9 @@
 - The menu now flags newer GitHub releases for your platform. Use **Settings → Check for updates** to check your installed version and open the release page for a manual download.
 - Updated screenshots, bilingual manuals and both Bluetooth LE add-ons.
 
-## 1.2.2 · English and Spanish
+> Versions before 1.2.3 are listed here for reference. To install the game, see the [current downloads](README.en.md).
 
-[Android and Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2) · [iOS and Bluetooth LE guests](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)
+## 1.2.2 · English and Spanish
 
 - Switch languages instantly in Settings or Story settings. The current turn, hand, card selection, saves and custom deck names are preserved. Each Versus player can use a separate language.
 - English is available throughout the game, including Mog’s tips, network notices, rules and help. Search all 110 cards by either name.
@@ -26,3 +26,11 @@
 The HD artwork now keeps its original colors when the background changes ownership. The ear on the Fujin, Raijin card was corrected. [See the comparison](docs/capturas/colores-121.png).
 
 The corrected iOS Beta 2 fixed a native object layout error affecting startup and Bluetooth. Packaging now checks the ARM64 layout before creating the IPA.
+
+## 1.2.0 · Story and network play
+
+- In Story, opponents’ cards adapt to your hand and collection within the selected difficulty.
+- Bazaar cards cost 100, 300 or 600 gil. A win earns 50 gil, a 9–1 win earns 100, and a draw earns 25. Losing costs nothing. The update recalculated previous rewards once.
+- The **All** trade rule shows all five opposing cards and marks which ones are new to your collection.
+- Versus added Tailscale for remote matches while keeping local network play and Android-to-Android Bluetooth.
+- The first iOS and iPadOS beta included Bluetooth LE add-ons for Android and Windows players joining a room hosted on iOS.

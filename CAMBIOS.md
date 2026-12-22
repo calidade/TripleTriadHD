@@ -10,9 +10,9 @@
 - El menú avisa cuando GitHub publica una versión más reciente para tu plataforma. En **Ajustes → Buscar actualizaciones** puedes consultar la versión instalada y abrir la publicación para descargar el archivo manualmente.
 - Se han actualizado las capturas, los manuales bilingües y los dos complementos de Bluetooth LE.
 
-## 1.2.2 · Español e inglés
+> Las versiones anteriores a la 1.2.3 se conservan aquí como historial. Para instalar el juego, consulta las [descargas actuales](README.md).
 
-[Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2) · [iOS y complementos Bluetooth LE](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.2-ios-beta.1)
+## 1.2.2 · Español e inglés
 
 - Selector instantáneo en **Ajustes → Idioma** y en **Historia → Configuración**. La preferencia se guarda por dispositivo o perfil del navegador. Se mantiene la partida al cambiar y cada jugador de Versus puede elegir su idioma.
 - Traducción de los modos de juego, reglas, ayuda, estadísticas, avisos de red, Bazar y consejos de Mog. Las 110 cartas admiten búsquedas en ambos idiomas.
@@ -25,7 +25,7 @@
 
 ### Corrección de arranque en iOS y iPadOS · 21 de diciembre de 2026
 
-Se ha sustituido el [IPA de la 1.2.1 Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2) sin cambiar la versión ni el identificador. Si ya tenías una copia anterior, descarga el archivo de nuevo y vuelve a firmarlo. [Guía de instalación y verificación](docs/ios.md).
+Se corrigió el IPA de la 1.2.1 Beta 2 sin cambiar la versión ni el identificador de la aplicación. La corrección se mantiene en las versiones posteriores. [Guía de instalación y verificación](docs/ios.md).
 
 La declaración de `NSObject` usada al compilar desde Windows omitía los ocho bytes iniciales de la cabecera del objeto. La ventana y el servidor Bluetooth podían escribir sobre esa cabecera. La compilación comprueba ahora la distribución de los campos en el ejecutable antes de empaquetar el IPA.
 
@@ -42,13 +42,21 @@ El filtro que convertía el azul en rosa también afectaba a los azules de algun
 
 Las puntuaciones, los elementos, los intercambios, las recompensas y las partidas guardadas mantienen el formato de la versión 1.2.0.
 
-### Descargas y actualización
+### Compatibilidad al actualizar
 
-- **[Android y Windows x64](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1)**. Actualiza Android sobre la instalación que tienes. En Windows, sigue usando el mismo perfil del navegador. Consulta las [instrucciones de instalación](README.md#instalación).
-- **[iOS y iPadOS · Beta 2](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.1-ios-beta.2)**. El IPA requiere firma personal. Esta versión incluye también los dos invitados Bluetooth LE actualizados para Android y Windows. [Guía de la beta](docs/ios.md).
+- **Android y Windows x64**. Actualiza Android sobre la instalación que tienes. En Windows, sigue usando el mismo perfil del navegador. Consulta las [instrucciones de instalación](README.md#instalación).
+- **iOS y iPadOS · Beta 2**. El IPA requería firma personal. Esta versión incluyó los dos complementos de Bluetooth LE actualizados para Android y Windows. [Guía de la beta actual](docs/ios.md).
 
 ### Comprobaciones
 
 Se compararon las 110 cartas en Chrome y WebKit, con ambos fondos y en los modos HD y clásico. Pasaron las 43 pruebas automáticas de juego. Se verificaron también una partida con invitación por QR, la reconexión y la revancha. Las pruebas de iOS y Bluetooth LE se hicieron en entornos simulados. Falta validar la beta en un iPhone o iPad físico.
 
 Si ves otro cambio de color, [abre una incidencia](https://github.com/calidade/TripleTriadHD/issues/new) con el nombre de la carta, el dispositivo, el modo gráfico y, si puedes, una imagen antes y otra después de la captura.
+
+## 1.2.0 · Historia y juego en red
+
+- En Historia, las cartas de los rivales se adaptan a tu mano y a tu colección dentro de la dificultad elegida.
+- El Bazar ofrece cartas por 100, 300 y 600 giles. Las victorias dan 50 giles y el 9–1 da 100. Empatar aporta 25 giles y perder no resta nada. La actualización recalculó las recompensas anteriores una sola vez.
+- La regla **Todas** muestra las cinco cartas del rival y distingue las nuevas de las que ya tenías.
+- Versus añadió Tailscale para jugar desde redes distintas y mantuvo la red local y el Bluetooth entre dispositivos Android.
+- La primera beta de iOS y iPadOS incorporó los complementos de Bluetooth LE para que jugadores de Android y Windows pudieran unirse a una sala de iOS.

@@ -196,7 +196,7 @@ Para jugar con un iPhone o iPad, consulta [Versus en la beta de iOS](docs/ios.md
 | [Red local](#red-local) | PC y móvil, dos PC o dos Android en la misma red | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
 | [Bluetooth clásico](#bluetooth) | Dos Android vinculados y cercanos con la APK habitual | Cualquiera de los dos móviles. |
 | [Bluetooth LE · Beta](docs/ios.md#bluetooth-con-iphone-o-ipad) | iPhone o iPad con otro equipo Apple, Android 12+ o Windows con Bluetooth LE | El iPhone o iPad. Para unirse desde Android o Windows hace falta el complemento. |
-| [Tailscale](#tailscale) | Dos dispositivos con Internet y acceso mutuo a través de la VPN | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
+| [Tailscale](#tailscale) | Dos dispositivos con Internet, conectados a la misma red Tailscale (tailnet) y con acceso mutuo | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
 
 ### Red local
 
@@ -231,9 +231,16 @@ Usad la APK habitual, sin wifi ni datos.
 
 ### Tailscale
 
-Para jugar desde redes distintas, [instalad Tailscale](https://tailscale.com/download) por separado. Ambos dispositivos deben estar conectados y tener permiso para comunicarse en la [red privada de Tailscale](https://tailscale.com/docs/how-to/connect-to-devices). Cada persona utiliza su propia sesión.
+Para jugar desde redes distintas, [instalad Tailscale](https://tailscale.com/download) en todos los dispositivos que vayan a participar.
 
-1. **Conectad Tailscale antes de abrir el juego.** Comprobad que los dos dispositivos aparecen conectados.
+> [!IMPORTANT]
+> **Todos los jugadores deben estar conectados a la misma red privada de Tailscale (tailnet)** y tener permiso para comunicarse. No basta con que cada uno tenga la VPN conectada si pertenece a una red distinta.
+>
+> Si estás usando varios dispositivos propios, puedes iniciar sesión con la misma cuenta en todos ellos. Si vais a jugar entre amigos, uno crea la red e [invita al resto desde Users → Invite external users](https://tailscale.com/docs/features/sharing/how-to/invite-any-user). Cada persona acepta la invitación e inicia sesión con su propia cuenta en esa misma red. No compartáis contraseñas; limitad el acceso a los dispositivos necesarios para jugar.
+
+Antes de crear una sala, comprobad que el anfitrión y el invitado aparecen en la misma red y que sus dispositivos pueden comunicarse mediante su dirección IP de Tailscale.
+
+1. **Conectad Tailscale antes de abrir el juego.** Comprobad que los dos dispositivos aparecen conectados a la misma tailnet.
 2. **Si el anfitrión usa Windows**, abrid **Versus local** y seleccionad **Tailscale** junto al QR. La dirección del juego empieza por `100.`. **Entre dos Android**, el primero abre [Versus local → A distancia · Tailscale](docs/capturas/tailscale.png) y pulsa **Crear sala por Tailscale**.
 3. **El anfitrión comparte en privado** la dirección con el puerto y las seis cifras de la sala.
 4. **El invitado en Android** pulsa **A distancia · Tailscale → Unirme con dirección y código**. Si la sala se creó en un PC, el invitado también puede abrir la dirección en su navegador y escribir el código.
@@ -304,7 +311,7 @@ Si el error menciona `appassets.androidplatform.net/index.html`, instala la APK 
 <details>
 <summary><strong>Tailscale está activo y la invitación no conecta</strong></summary>
 
-Comprueba que la dirección y el puerto son los que muestra la sala, que ambos jugadores tienen acceso entre sí y que la VPN incluye el juego. En Android revisa que Triple Triad HD no esté excluido de Tailscale. Si cambió la dirección del anfitrión, crea otra sala y comparte los datos nuevos en privado.
+Comprueba que la dirección y el puerto son los que muestra la sala, que ambos jugadores han seleccionado la misma tailnet y tienen acceso entre sí, y que la VPN incluye el juego. En Android revisa que Triple Triad HD no esté excluido de Tailscale. Si cambió la dirección del anfitrión, crea otra sala y comparte los datos nuevos en privado.
 
 </details>
 

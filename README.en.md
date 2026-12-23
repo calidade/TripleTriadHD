@@ -125,7 +125,14 @@ On Windows open **Local Versus**. Between phones, one player chooses **Create ro
 
 ### Tailscale
 
-Install [Tailscale](https://tailscale.com/download) separately. Connect both devices to the same [private network](https://tailscale.com/docs/how-to/connect-to-devices) with permission to communicate. Use separate accounts.
+Install [Tailscale](https://tailscale.com/download) on every participating device.
+
+> [!IMPORTANT]
+> **All players must connect to the same private Tailscale network (tailnet)** and have permission to communicate. Simply connecting to the VPN is not enough if each player is on a different tailnet.
+>
+> If you are using several devices of your own, you can sign in to them with the same account. When playing with friends, one person creates the network and [invites the others from Users → Invite external users](https://tailscale.com/docs/features/sharing/how-to/invite-any-user). Each player accepts the invitation and signs in with their own account on that same network. Do not share passwords; restrict access to the devices needed for playing.
+
+Connect Tailscale before opening the game. Check that the host and guest are on the same tailnet and that their devices can communicate using their Tailscale IP addresses.
 
 1. With Windows, host on the PC and select its Tailscale address in the room. Between phones choose **Remote play → Create Tailscale room**.
 2. Privately share the host’s 100.x IPv4 address, port and six digits.
@@ -150,7 +157,7 @@ This erases your Story cards, decks, gil, milestones, statistics and history. Yo
 
 - **Port 8080 busy** · Close the previous server and reopen the Windows shortcut. If the tab was closed, use **Open game**.
 - **Android cannot load the game** · Update the APK in place and check Android System WebView. Do not clear storage if you want to keep your save.
-- **No connection** · Confirm the host is still running, use the current code and avoid guest Wi-Fi isolation. For remote matches verify the Tailscale address and network permissions.
+- **No connection** · Confirm the host is still running, use the current code and avoid guest Wi-Fi isolation. For remote matches verify that both players are on the same tailnet, then check the Tailscale address and network permissions.
 - **Apple device problems** · [Report a test or suggest another installation method](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta-en.md). Never post account details, room codes or private addresses.
 
 ## Credits and legal notice

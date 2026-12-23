@@ -142,7 +142,22 @@ Connect Tailscale before opening the game. Check that the host and guest are on 
 
 Story automatically saves confirmed changes. Use **Save** between matches and check the timestamp in Settings. Pending rewards return when you reopen Story. Unfinished turns and unconfirmed edits are not saved. **Pause → Quit match → Exit** gives no gil or trade.
 
-On Windows keep the same browser and profile at `http://127.0.0.1:8080/`. A standalone HTML file has separate data. On phones update in place. Progress is local and does not sync across devices.
+On Windows keep the same browser and profile at `http://127.0.0.1:8080/`. A standalone HTML file has separate data. On phones update in place. Progress is local.
+
+### Can I transfer my save to another device?
+
+> [!IMPORTANT]
+> Version **1.2.3** has no documented supported procedure for exporting and importing saves between Android, Windows and iOS/iPadOS. Progress does not sync across devices, even on the same network or when using Tailscale.
+
+| Platform | Where progress is kept | How to protect it |
+| --- | --- | --- |
+| Android | Local app data; there is no documented external save-file path for exchanging saves. | Update over your existing APK installation. Do not uninstall or clear app data. |
+| Windows | Local browser storage, tied to the browser profile and `http://127.0.0.1:8080/`. | Use the same browser, profile and address. Do not clear site data. |
+| iOS/iPadOS (beta) | Local app save; validation on physical Apple devices is pending. | Keep the installation and renew signing with the same account and app identifier. |
+
+**Android ↔ Windows, Android ↔ iOS/iPadOS and Windows ↔ iOS/iPadOS:** none of these transfers has been validated, and no common portable save file is documented. Moving to a new device, even on the same platform, does not guarantee save restoration. Do not copy internal storage databases or delete your original save expecting to restore it elsewhere.
+
+Cross-platform multiplayer lets you play against other devices, but does not transfer your collection, gil, decks or Story progress.
 
 <details>
 <summary>Reset Story permanently</summary>

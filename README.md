@@ -257,7 +257,22 @@ Historia guarda los cambios confirmados automáticamente. También puedes pulsar
 - **En Windows**, usa el mismo navegador y perfil y entra desde el acceso directo. La partida está asociada a `http://127.0.0.1:8080/`. El archivo HTML independiente y otros navegadores tienen sus propios datos.
 - **En Android**, actualiza la aplicación sin desinstalarla ni borrar sus datos. La actualización conserva las compras, la colección y los mazos.
 - **En iPhone y iPad**, el guardado nativo está pendiente de validación. Evita desinstalar la beta cuando renueves la firma.
-- **En todas las plataformas**, el progreso es local. No se sincroniza entre dispositivos. Evita la navegación privada y el borrado de datos si quieres conservarlo.
+- **En todas las plataformas**, el progreso es local. Evita la navegación privada y el borrado de datos si quieres conservarlo.
+
+### ¿Puedo trasladar mi partida a otro dispositivo?
+
+> [!IMPORTANT]
+> En la versión **1.2.3** no hay un procedimiento compatible documentado para exportar e importar una partida entre Android, Windows y iOS/iPadOS. El progreso no se sincroniza entre dispositivos, aunque estén en la misma red o conectados por Tailscale.
+
+| Plataforma | Dónde se conserva el progreso | Cómo protegerlo |
+| --- | --- | --- |
+| Android | Datos locales de la aplicación; no hay una ruta externa de guardado documentada para intercambiar partidas. | Actualiza sobre la APK instalada, sin desinstalar ni borrar datos. |
+| Windows | Almacenamiento local del navegador, vinculado al perfil y a `http://127.0.0.1:8080/`. | Usa el mismo navegador, perfil y dirección. No borres los datos del sitio. |
+| iOS/iPadOS (beta) | Guardado local de la aplicación; pendiente de validar en un dispositivo real. | Conserva la instalación y renueva la firma con la misma cuenta e identificador. |
+
+**Android ↔ Windows, Android ↔ iOS/iPadOS y Windows ↔ iOS/iPadOS:** ninguna de estas transferencias está validada ni existe un archivo de partida común documentado que pueda copiarse de una plataforma a otra. Cambiar de dispositivo, incluso dentro de la misma plataforma, no garantiza recuperar la partida. No copies bases de datos del almacenamiento interno ni borres la partida original esperando restaurarla en otro equipo.
+
+El multijugador permite enfrentarse entre plataformas, pero no traslada tu colección, giles, mazos ni progreso de Historia.
 
 **Para salir de un duelo**, elige **Pausa → Abandonar partida → Salir**. En Historia, abandonar no concede giles ni intercambia cartas.
 

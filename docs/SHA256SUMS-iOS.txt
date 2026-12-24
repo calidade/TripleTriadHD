@@ -1,2 +1,2 @@
-98aa135d0197dd588477f7e59f168a0ad2fa9e97e6d831753ddb71b9331601cc  Manual-iOS.pdf
-2091bfb8cb16274132f665c5698d4725c7a26a6039c9ac4b5808120b2afdc213  Triple-Triad-HD-1.2.2-iOS.ipa
+119160a7effccea9cd46b153e355bfb6c8b5120f8e08a6e2de171f3eed3e72ec  Triple-Triad-HD-1.2.4-iOS.ipa
+c705d9b19d170e5e622b9d0bff7b5fa49f3dee049d5a291bac4a4d8d52b0670b  Manual-iOS.pdf

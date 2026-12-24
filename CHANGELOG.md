@@ -2,6 +2,13 @@
 
 [Español](CAMBIOS.md) · [Home](README.en.md)
 
+## What’s new in 1.2.4
+
+- **Portable saves** · Export and import your progress in Settings.
+- **Versus** · The host can enable One, Diff, Direct or All. Both players use Story decks and the guest must accept again after rule changes. Trades permanently affect both collections. No duplicates or gil rewards. In One and Diff, the winner has 30 seconds to pick before the strongest cards are selected automatically.
+- **Rematch** · Return to the same room with the same code, rules and scoreboard. Change decks or replace lost cards. Unfinished games do not trade cards. After a match, wait until both devices finish saving before leaving.
+- **Music** · Blue Fields plays in menus. Shuffle or Boogie continues after losses and draws. The Winner plays once on victory, then Boogie returns if the board is still open. Audio recovery after screen lock has been revised.
+
 ## 1.2.3 · Story milestones and update notifications
 
 [Android and Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3) · [iOS and Bluetooth LE guests](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1)

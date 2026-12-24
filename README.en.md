@@ -4,13 +4,13 @@
   <img src="docs/capturas/home-en.jpg" width="100%" alt="Triple Triad HD in English, with Squall beside the main menu">
 </p>
 
-<p align="center"><strong>Triple Triad HD · 1.2.3</strong><br>
+<p align="center"><strong>Triple Triad HD · 1.2.4</strong><br>
 Five cards, nine spaces and one last move that can turn the match around.</p>
 
 <p align="center">
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3/Triple-Triad-HD-1.2.3-Android.apk"><img src="docs/botones/android-en.svg" width="260" alt="Android APK · 14.9 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3/Triple-Triad-HD-1.2.3-Windows-x64.exe"><img src="docs/botones/windows-en.svg" width="260" alt="Windows x64 installer · 53.5 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Triple-Triad-HD-1.2.3-iOS.ipa"><img src="docs/botones/ios-en.svg" width="260" alt="iPhone and iPad IPA · Beta 1 · 14.8 MB · Signing required"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Android.apk"><img src="docs/botones/android-en.svg" width="260" alt="Android APK · 39.6 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Windows-x64.exe"><img src="docs/botones/windows-en.svg" width="260" alt="Windows x64 installer · 78.2 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa"><img src="docs/botones/ios-en.svg" width="260" alt="iPhone and iPad IPA · Beta 1 · 39.5 MB · Signing required"></a>
 </p>
 
 <p align="center"><a href="docs/manuales/Manual-Android.pdf">Android manual</a> · <a href="docs/manuales/Manual-Windows.pdf">Windows manual</a> · <a href="docs/manuales/Manual-iOS.pdf">iOS manual</a> · <a href="https://github.com/calidade/TripleTriadHD/releases">All releases</a><br>English starts on page 4 of each PDF.</p>
@@ -18,6 +18,13 @@ Five cards, nine spaces and one last move that can turn the match around.</p>
 An independent, noncommercial fan project by **@Calidade_ESP** inspired by the card game in *Final Fantasy VIII*. Play offline against the CPU, collect cards in Story or challenge a friend on another device.
 
 [Installation](#installation) · [First match](#first-match) · [Rules](#rules) · [Story](#story) · [Versus](#versus) · [Saves](#saves) · [Troubleshooting](#troubleshooting) · [Changelog](CHANGELOG.md)
+
+## What’s new in 1.2.4
+
+- **Portable saves** · Export and import your progress in Settings.
+- **Versus** · The host can enable One, Diff, Direct or All. Both players use Story decks and the guest must accept again after rule changes. Trades permanently affect both collections. No duplicates or gil rewards. In One and Diff, the winner has 30 seconds to pick before the strongest cards are selected automatically.
+- **Rematch** · Return to the same room with the same code, rules and scoreboard. Change decks or replace lost cards. Unfinished games do not trade cards. After a match, wait until both devices finish saving before leaving.
+- **Music** · Blue Fields plays in menus. Shuffle or Boogie continues after losses and draws. The Winner plays once on victory, then Boogie returns if the board is still open. Audio recovery after screen lock has been revised.
 
 **Updates from 1.2.3 onward** · When you open the menu, the game compares your version with public GitHub releases. Select **Update available** to open the release for your platform, or choose **Settings → Check for updates**. If you’re up to date, you’ll see “No updates available.” If the check fails, you can retry and keep playing offline.
 
@@ -37,9 +44,9 @@ Change languages during a match from **Pause → Settings** or **Menu → Settin
 
 | Platform | Requirements | Getting started |
 | --- | --- | --- |
-| [Android](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3/Triple-Triad-HD-1.2.3-Android.apk) | Android 8+ and an up-to-date Android System WebView | Open the APK in Files. Check the source before [allowing installation](https://support.google.com/android/answer/9457058?hl=en). Choose **Update** to keep your data. |
-| [Windows](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3/Triple-Triad-HD-1.2.3-Windows-x64.exe) | 64-bit Windows, Edge or Chrome and a free port 8080 | Stop the old server. Run the EXE, open the desktop shortcut and leave the server window open. The installer includes Node.js. |
-| [iPhone and iPad · Beta 1](docs/ios.en.md) | iOS or iPadOS 16+ and personal signing | Sign the [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Triple-Triad-HD-1.2.3-iOS.ipa) for your device. Free Apple accounts need [renewal every 7 days](https://developer.apple.com/help/account/basics/about-your-developer-account). Physical device testing is pending. |
+| [Android](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Android.apk) | Android 8+ and an up-to-date Android System WebView | Open the APK in Files. Check the source before [allowing installation](https://support.google.com/android/answer/9457058?hl=en). Choose **Update** to keep your data. |
+| [Windows](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Windows-x64.exe) | 64-bit Windows, Edge or Chrome and a free port 8080 | Stop the old server. Run the EXE, open the desktop shortcut and leave the server window open. The installer includes Node.js. |
+| [iPhone and iPad · Beta 1](docs/ios.en.md) | iOS or iPadOS 16+ and personal signing | Sign the [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) for your device. Free Apple accounts need [renewal every 7 days](https://developer.apple.com/help/account/basics/about-your-developer-account). Physical device testing is pending. |
 
 Download the installer for your platform. GitHub’s automatic *Source code* archives contain the repository documentation. While the repository is private, sign in with an authorized account to download.
 
@@ -52,8 +59,8 @@ Download the installer for your platform. GitHub’s automatic *Source code* arc
 Open PowerShell in the download folder and run the command for your file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.3-Windows-x64.exe'
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.3-Android.apk'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-Windows-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-Android.apk'
 ```
 
 Compare the hash against [Android and Windows](docs/SHA256SUMS.txt), [iOS](docs/SHA256SUMS-iOS.txt) or the [Bluetooth add-ons](docs/SHA256SUMS-Bluetooth.txt). Check the original IPA before signing it.
@@ -109,7 +116,7 @@ On the standard board **9–1 is the highest possible score**. The second player
 
 ## Versus
 
-Each player selects a hand and taps **I’m ready**. Player 1 sets the rules. Versus and free play use all 110 cards and never change Story ownership.
+Each player selects a hand and taps **I’m ready**. Player 1 sets the rules. Free play and Versus without trades use all 110 cards and leave Story unchanged.
 
 ### Wi-Fi or Ethernet
 
@@ -121,7 +128,7 @@ On Windows open **Local Versus**. Between phones, one player chooses **Create ro
 
 **Two Android devices** · Pair in system Settings first. Choose **Local Versus → Bluetooth** on both. Allow Nearby devices if prompted. One player creates the Bluetooth room. The other chooses the paired phone and enters the code.
 
-**An iPhone or iPad is playing** · The Apple device hosts. Another Apple device can search directly. For Android 12+ install the [BLE guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Invitado-Bluetooth-Android.apk). For Windows open the [guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Invitado-Bluetooth-Windows.html) in Chrome or Edge with Bluetooth LE. [Full instructions](docs/ios.en.md#bluetooth-le). This path is experimental.
+**An iPhone or iPad is playing** · The Apple device hosts. Another Apple device can search directly. For Android 12+ install the [BLE guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Android.apk). For Windows open the [guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Windows.html) in Chrome or Edge with Bluetooth LE. [Full instructions](docs/ios.en.md#bluetooth-le). This path is experimental.
 
 ### Tailscale
 
@@ -146,18 +153,9 @@ On Windows keep the same browser and profile at `http://127.0.0.1:8080/`. A stan
 
 ### Can I transfer my save to another device?
 
-> [!IMPORTANT]
-> Version **1.2.3** has no documented supported procedure for exporting and importing saves between Android, Windows and iOS/iPadOS. Progress does not sync across devices, even on the same network or when using Tailscale.
+Yes. Open **Settings → Export save** from the main menu. Transfer the JSON file to your other device. Back up the destination first, then choose **Import save**, check the summary and confirm. Import replaces progress without merging it. Invalid files are rejected.
 
-| Platform | Where progress is kept | How to protect it |
-| --- | --- | --- |
-| Android | Local app data; there is no documented external save-file path for exchanging saves. | Update over your existing APK installation. Do not uninstall or clear app data. |
-| Windows | Local browser storage, tied to the browser profile and `http://127.0.0.1:8080/`. | Use the same browser, profile and address. Do not clear site data. |
-| iOS/iPadOS (beta) | Local app save; validation on physical Apple devices is pending. | Keep the installation and renew signing with the same account and app identifier. |
-
-**Android ↔ Windows, Android ↔ iOS/iPadOS and Windows ↔ iOS/iPadOS:** none of these transfers has been validated, and no common portable save file is documented. Moving to a new device, even on the same platform, does not guarantee save restoration. Do not copy internal storage databases or delete your original save expecting to restore it elsewhere.
-
-Cross-platform multiplayer lets you play against other devices, but does not transfer your collection, gil, decks or Story progress.
+Android, Windows and iOS share the same save format for cards, gil, decks, stats, history, milestones and Story progress. Transfers are manual. The BLE add-ons have separate storage.
 
 <details>
 <summary>Reset Story permanently</summary>
@@ -181,4 +179,4 @@ This erases your Story cards, decks, gil, milestones, statistics and history. Yo
 
 **Square Enix did not develop, publish, sponsor or endorse this project.** Final Fantasy VIII, its characters, artwork, music and trademarks belong to their respective owners. Access to these files does not grant redistribution rights over third-party assets.
 
-[Español](README.md) · [Stable release](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3) · [iOS beta and add-ons](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1) · [Launch poster](docs/capturas/lanzamiento-122.png)
+[Español](README.md) · [Stable release](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [iOS beta and add-ons](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4-ios-beta.1) · [Launch poster](docs/capturas/lanzamiento-122.png)

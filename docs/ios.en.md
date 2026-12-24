@@ -2,9 +2,9 @@
 
 # Triple Triad HD for iPhone and iPad
 
-**1.2.3 · Beta 1**　|　iOS or iPadOS 16+　|　14.8 MB
+**1.2.4 · Beta 1**　|　iOS or iPadOS 16+　|　39.5 MB
 
-[Download IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Triple-Triad-HD-1.2.3-iOS.ipa) · [Bilingual manual](manuales/Manual-iOS.pdf) · [Report a test](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta-en.md)
+[Download IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) · [Bilingual manual](manuales/Manual-iOS.pdf) · [Report a test](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta-en.md)
 
 This build includes the startup correction from 1.2.1 and the new English interface. **Physical iPhone and iPad validation is still pending.** Keep your existing installation until you are ready to update. Signing, renewal and save retention on real devices still need confirmation.
 
@@ -14,7 +14,7 @@ Download your file manually from **Assets** on GitHub. The game never asks for c
 
 ## Install from Windows
 
-1. Download the IPA to the PC. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.3-iOS.ipa'` in the download folder. Compare with [the original download hash](SHA256SUMS-iOS.txt) **before signing**. Signing changes the file.
+1. Download the IPA to the PC. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-iOS.ipa'` in the download folder. Compare with [the original download hash](SHA256SUMS-iOS.txt) **before signing**. Signing changes the file.
 2. Get [Sideloadly](https://sideloadly.io/) from its official site. Review the current iTunes and iCloud requirements for Windows. This is a third-party tool.
 3. Connect and unlock your Apple device. Only trust a computer you recognize. Select the device in Sideloadly, drop in the IPA, use your own Apple Account and select **Start**.
 4. If prompted, check your own profile under **Settings → General → VPN & Device Management**. If required, follow [Apple’s Developer Mode instructions](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device).
@@ -27,16 +27,16 @@ A [free Apple Account](https://developer.apple.com/help/account/basics/about-you
 ## Versus
 
 - **Wi-Fi** · Allow Local Network access. Create a room or join a host on the same router. When playing a PC, host on Windows. Scan the QR code, use a photo or enter the room address, port and six digits.
-- **Tailscale** · Connect both devices to the same permitted private network before opening the game. Choose **Remote play** and share the 100.x address, port and room code privately. Use the regular [Android or Windows version](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3) for Wi-Fi and Tailscale.
+- **Tailscale** · Connect both devices to the same permitted private network before opening the game. Choose **Remote play** and share the 100.x address, port and room code privately. Use the regular [Android or Windows version](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) for Wi-Fi and Tailscale.
 - **Bluetooth LE** · Keep the apps in the foreground and nearby. The Apple device hosts when playing Android or Windows.
 
 ## Bluetooth LE
 
 | Device | Download | Role |
 | --- | --- | --- |
-| iPhone or iPad | [Signed by you after download](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Triple-Triad-HD-1.2.3-iOS.ipa) | Create the room, or join another Apple device |
-| Android 12+ with BLE | [Guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Invitado-Bluetooth-Android.apk) | Join an Apple room with **TTHD · iOS BLE** |
-| Windows with BLE | [Guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.3-ios-beta.1/Invitado-Bluetooth-Windows.html) | Open the local file in Chrome or Edge |
+| iPhone or iPad | [Signed by you after download](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) | Create the room, or join another Apple device |
+| Android 12+ with BLE | [Guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Android.apk) | Join an Apple room with **TTHD · iOS BLE** |
+| Windows with BLE | [Guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Windows.html) | Open the local file in Chrome or Edge |
 
 [Verify both add-ons](SHA256SUMS-Bluetooth.txt). The add-ons are separate from the main game and use their own local data.
 
@@ -52,6 +52,6 @@ If the room is missing, verify Bluetooth permissions, keep the host screen open 
 
 ## Test status and feedback
 
-The 1.2.3 package passed the ARM64 object layout check. WebKit exercised the bundled interface with simulated native services. Earlier bilingual browser tests included nine moves, reconnection and a rematch. Native launch, physical Bluetooth, audio, camera, orientation and signing renewal still need testing on Apple devices.
+The 1.2.4 package passed the ARM64 object layout check. WebKit exercised the bundled interface with simulated native services. Earlier bilingual browser tests included nine moves, reconnection and a rematch. Native launch, physical Bluetooth, audio, camera, orientation and signing renewal still need testing on Apple devices.
 
 [Open an iOS report](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta-en.md) with the model, OS, app version, connection method, steps and result. Alternative installation or renewal methods are welcome. Remove account data, certificates, codes and network details before attaching screenshots.

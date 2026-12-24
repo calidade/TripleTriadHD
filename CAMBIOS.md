@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.md) · [Inicio](README.md)
 
+## Novedades de la 1.2.4
+
+- **Partidas portátiles** · Exporta e importa tu progreso desde Ajustes.
+- **Versus** · El anfitrión puede elegir Una, Diferencia, Directa o Todas. Ambos usan mazos de Historia y el invitado vuelve a aceptar si cambian las reglas. Las ganancias y pérdidas son permanentes, sin duplicados ni giles. En Una y Diferencia tienes 30 segundos para elegir antes de que se asignen las cartas más potentes.
+- **Revancha** · Conserva sala, código, reglas y marcador. Cambia de mazo o repón las cartas perdidas. Si la partida queda sin terminar, no hay intercambio. Al finalizar, espera a que ambos dispositivos guarden antes de salir.
+- **Música** · Blue Fields en menús y Shuffle or Boogie en el tablero, incluso tras perder o empatar. The Winner suena una vez al ganar y luego vuelve Boogie si sigues en el tablero. Se ha revisado la recuperación del audio tras el bloqueo.
+
 ## 1.2.3 · Hitos de Historia y avisos de actualización
 
 [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3) · [iOS y complementos Bluetooth LE](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1)

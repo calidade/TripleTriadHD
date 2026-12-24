@@ -2,14 +2,14 @@
 
 # Triple Triad HD para iPhone y iPad
 
-**Versión 1.2.4 · Beta 1**　|　iOS o iPadOS 16 en adelante　|　39,5 MB
+**Versión 1.2.4**　|　iOS o iPadOS 16 en adelante　|　39,5 MB
 
-[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de la beta](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4-ios-beta.1) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
+[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
 
 > [!IMPORTANT]
-> **Antes de actualizar**, firma la nueva versión con tu misma cuenta e identificador. No desinstales la aplicación si quieres conservar el progreso. La beta mantiene la corrección del cierre al iniciar. Falta validar la apertura y la conservación del guardado en un dispositivo Apple físico.
+> **Antes de actualizar**, exporta una copia y firma la nueva versión con tu misma cuenta e identificador. No desinstales la aplicación si quieres conservar el progreso.
 >
-> La corrección del inicio y de la memoria del servidor Bluetooth se comprobó en el ejecutable ARM64. Sigue pendiente confirmar el arranque en un dispositivo real. [Indica si llegas al menú y puedes completar una partida](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md).
+> Desde la 1.2.4, iOS es estable. El IPA que superó las pruebas se conserva sin cambios. Si Ajustes muestra β1, es la etiqueta interna del mismo archivo. No necesitas reinstalarlo.
 
 **Español e inglés** · Puedes cambiar entre español e inglés en **Ajustes → Idioma**. La selección se aplica al instante en el juego. Cada participante puede utilizar un idioma distinto. Los avisos de permisos de iOS siguen el idioma del sistema. [Ver cambios](../CAMBIOS.md).
 
@@ -21,7 +21,7 @@ En GitHub elige el archivo en **Assets** y descárgalo manualmente. El juego no 
 
 El IPA contiene el juego y sus recursos. Se distribuye fuera de la App Store y **necesita una firma personal**. La descarga por sí sola no instala la aplicación.
 
-1. Descarga el [IPA de la beta](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) en el PC. El nombre es `Triple-Triad-HD-1.2.4-iOS.ipa`. Si GitHub muestra un error 404, comprueba que has iniciado sesión con una cuenta que tenga acceso al repositorio.
+1. Descarga el [IPA de iOS](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) en el PC. El nombre es `Triple-Triad-HD-1.2.4-iOS.ipa`. Si GitHub muestra un error 404, comprueba que has iniciado sesión con una cuenta que tenga acceso al repositorio.
 2. Descarga [Sideloadly](https://sideloadly.io/) desde su sitio oficial. Es una herramienta de terceros. Revisa allí los requisitos de iTunes e iCloud para Windows.
 3. Conecta el iPhone o iPad al PC por USB y desbloquéalo. Si aparece el aviso de confianza, comprueba que reconoces el equipo.
 4. Abre Sideloadly, selecciona tu dispositivo y arrastra el IPA a la ventana. Usa tu propia cuenta de Apple y pulsa **Start** para firmar e instalar.
@@ -37,7 +37,7 @@ En PowerShell, desde la carpeta de la descarga, ejecuta la siguiente orden antes
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-iOS.ipa'
 ```
 
-La huella SHA-256 del IPA antes de firmarlo es `119160a7effccea9cd46b153e355bfb6c8b5120f8e08a6e2de171f3eed3e72ec`. Compara el resultado con [las huellas de esta beta](SHA256SUMS-iOS.txt). El IPA cambia al firmarlo. Si la huella de la descarga original difiere, detente y vuelve a descargarla desde esta versión.
+La huella SHA-256 del IPA antes de firmarlo es `119160a7effccea9cd46b153e355bfb6c8b5120f8e08a6e2de171f3eed3e72ec`. Compara el resultado con [las huellas de esta versión](SHA256SUMS-iOS.txt). El IPA cambia al firmarlo. Si la huella de la descarga original difiere, detente y vuelve a descargarla desde esta versión.
 
 </details>
 
@@ -64,7 +64,7 @@ Si quieres empezar de cero, consulta [cómo reiniciar Historia](../README.md#gua
 
 ## Versus
 
-Son pruebas propuestas. El funcionamiento de las conexiones en equipos Apple reales sigue pendiente.
+Si una conexión falla, indica los dispositivos y el tipo de red en el reporte.
 
 | Conexión | Cómo probarla |
 | --- | --- |
@@ -72,7 +72,7 @@ Son pruebas propuestas. El funcionamiento de las conexiones en equipos Apple rea
 | **Tailscale** | Conecta ambos equipos a la misma red privada de [Tailscale](https://tailscale.com/download) antes de abrir el juego. Entra en **Versus local → A distancia · Tailscale**. Comparte en privado la dirección, el puerto y las seis cifras con tu rival. |
 | **Bluetooth LE** | Entre dos dispositivos Apple, el primero elige **Bluetooth · Sin wifi → Crear sala Bluetooth**. El otro pulsa **Buscar salas** y escribe las seis cifras. Mantened la app abierta y los equipos cerca. |
 
-Para wifi y Tailscale usa la [versión estable de Android o Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4). Los dos complementos de la [pre-release de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4-ios-beta.1) sirven para jugar **por Bluetooth LE** contra un iPhone o iPad cercano.
+Para wifi y Tailscale usa la [versión estable de Android o Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4). Los dos complementos de la [versión estable de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) sirven para jugar **por Bluetooth LE** contra un iPhone o iPad cercano.
 
 ## Bluetooth con iPhone o iPad
 
@@ -80,15 +80,15 @@ Para wifi y Tailscale usa la [versión estable de Android o Windows](https://git
 
 | Equipo | Descarga | Qué abrir |
 | --- | --- | --- |
-| iPhone o iPad con sistema 16 o posterior | [Beta 1 de iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
-| Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 39,6 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
-| Windows con Bluetooth LE | [Invitado para Windows · HTML · 52,9 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
+| iPhone o iPad con sistema 16 o posterior | [iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
+| Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 39,6 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
+| Windows con Bluetooth LE | [Invitado para Windows · HTML · 52,9 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
 
 [Comprobar las huellas SHA-256 de los dos complementos](SHA256SUMS-Bluetooth.txt).
 
 ### 1. Crea la sala en el iPhone o iPad
 
-Activad Bluetooth en los dos equipos y mantenedlos cerca, con las pantallas encendidas. En la beta de iOS, entra en **Versus local → Bluetooth · Sin wifi → Crear sala Bluetooth**. Concede el permiso de Bluetooth cuando aparezca y mantén la sala abierta.
+Activad Bluetooth en los dos equipos y mantenedlos cerca, con las pantallas encendidas. En iOS, entra en **Versus local → Bluetooth · Sin wifi → Crear sala Bluetooth**. Concede el permiso de Bluetooth cuando aparezca y mantén la sala abierta.
 
 Dile a tu rival el **nombre de la sala** y el **código de seis cifras**. El nombre tiene un formato como `TTHD-1234`. Los cuatro números del nombre solo sirven para reconocer la sala. El código de entrada se muestra aparte.
 
@@ -106,7 +106,7 @@ Dile a tu rival el **nombre de la sala** y el **código de seis cifras**. El nom
 2. Elige **Versus local → Buscar salas**. El navegador mostrará un selector de dispositivos Bluetooth.
 3. Selecciona el nombre de la sala y confirma en el selector. Vuelve al juego para introducir el código.
 
-**Desde otro iPhone o iPad**, usa la misma beta en ambos. El invitado elige **Versus local → Bluetooth · Sin wifi → Buscar salas** y selecciona la sala del anfitrión.
+**Desde otro iPhone o iPad**, usa la misma versión en ambos. El invitado elige **Versus local → Bluetooth · Sin wifi → Buscar salas** y selecciona la sala del anfitrión.
 
 | iPhone o iPad | Invitado Android | Invitado Windows |
 | :---: | :---: | :---: |
@@ -123,7 +123,7 @@ El invitado escribe el **código de seis cifras** del anfitrión y pulsa **Unirs
 - **Android**. Si falta **Unirme a iOS · Bluetooth LE**, comprueba que abriste **TTHD · iOS BLE** y revisa el permiso de dispositivos cercanos.
 - **Windows**. Si ves el QR del servidor, abre el archivo HTML de invitado. Si el navegador no ofrece ningún dispositivo, comprueba el adaptador Bluetooth LE y vuelve a pulsar **Buscar salas**.
 - **En ambos**. Mantén abierta la sala en el iPhone o iPad. Si la vuelves a crear, busca el nuevo nombre y usa el código nuevo.
-- **Si el fallo continúa**, [abre un reporte de la beta](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md). Indica los dos dispositivos, las versiones de sistema, el navegador si usaste Windows y el paso en que se detuvo la conexión. Omite códigos de sala y datos personales.
+- **Si el fallo continúa**, [abre un reporte de iOS](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md). Indica los dos dispositivos, las versiones de sistema, el navegador si usaste Windows y el paso en que se detuvo la conexión. Omite códigos de sala y datos personales.
 
 ## Qué se ha probado
 
@@ -134,7 +134,7 @@ En la 1.2.4 se ha comprobado el contenido del IPA, la estructura del ejecutable 
 | WebKit en formato teléfono y tableta | Se probaron Historia, Bazar, premios y mazos. Se simuló el guardado nativo. |
 | Red de laboratorio | Se completaron duelos, reconexiones y revanchas. Se ensayó Tailscale con dos nodos de prueba. |
 | Bluetooth simulado | Con cada complemento se completaron nueve turnos sincronizados y se probó la revancha. Falta verificar la conexión Bluetooth real con iPhone o iPad. |
-| iPhone o iPad físico | Pendientes la firma, instalación, apertura, renovación, conservación de partidas, audio, orientación, cámara, permisos y multijugador. |
+| Dispositivo Apple | Instalación, arranque y juego confirmados para la 1.2.4. |
 
 ## Compartir una prueba o un método alternativo
 

@@ -1,5 +1,5 @@
 ---
-name: "iOS y iPadOS · Pruebas de la beta"
+name: "iOS y iPadOS · Soporte"
 about: "Comparte un resultado, comunica un fallo o propone otra forma de instalar o renovar el IPA."
 title: "[iOS] "
 labels: ""
@@ -19,7 +19,7 @@ assignees: ""
 ### Dispositivo y versión
 
 - Modelo de iPhone o iPad y versión de iOS o iPadOS
-- Versión del juego (por ejemplo, 1.2.3 beta 1)
+- Versión del juego (por ejemplo, 1.2.4)
 - Método de instalación, versión de la herramienta y sistema del ordenador, si lo usaste
 - Tipo de cuenta de Apple, gratuita o de pago, sin indicar el correo
 

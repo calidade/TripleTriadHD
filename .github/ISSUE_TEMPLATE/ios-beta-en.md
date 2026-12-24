@@ -1,5 +1,5 @@
 ---
-name: "iOS and iPadOS · Beta test"
+name: "iOS and iPadOS · Support"
 about: "Report a test, a problem or another way to install or renew the app."
 title: "[iOS] "
 labels: ""

@@ -2,11 +2,11 @@
 
 # Triple Triad HD for iPhone and iPad
 
-**1.2.4 · Beta 1**　|　iOS or iPadOS 16+　|　39.5 MB
+**1.2.4**　|　iOS or iPadOS 16+　|　39.5 MB
 
-[Download IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) · [Bilingual manual](manuales/Manual-iOS.pdf) · [Report a test](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta-en.md)
+[Download IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) · [Bilingual manual](manuales/Manual-iOS.pdf) · [Report a test](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta-en.md)
 
-This build includes the startup correction from 1.2.1 and the new English interface. **Physical iPhone and iPad validation is still pending.** Keep your existing installation until you are ready to update. Signing, renewal and save retention on real devices still need confirmation.
+**Stable since 1.2.4.** The IPA passed gameplay tests. The original file is unchanged, so Settings may still show β1. If you already have this IPA, you do not need to reinstall it. Personal signing is still required.
 
 **Updates from 1.2.3 onward** · When you open the menu, the game compares your version with public GitHub releases. Select **Update available** to open the release for your platform, or choose **Settings → Check for updates**. If you’re up to date, you’ll see “No updates available.” If the check fails, you can retry and keep playing offline.
 
@@ -34,9 +34,9 @@ A [free Apple Account](https://developer.apple.com/help/account/basics/about-you
 
 | Device | Download | Role |
 | --- | --- | --- |
-| iPhone or iPad | [Signed by you after download](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) | Create the room, or join another Apple device |
-| Android 12+ with BLE | [Guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Android.apk) | Join an Apple room with **TTHD · iOS BLE** |
-| Windows with BLE | [Guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Windows.html) | Open the local file in Chrome or Edge |
+| iPhone or iPad | [Signed by you after download](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) | Create the room, or join another Apple device |
+| Android 12+ with BLE | [Guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk) | Join an Apple room with **TTHD · iOS BLE** |
+| Windows with BLE | [Guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html) | Open the local file in Chrome or Edge |
 
 [Verify both add-ons](SHA256SUMS-Bluetooth.txt). The add-ons are separate from the main game and use their own local data.
 
@@ -52,6 +52,6 @@ If the room is missing, verify Bluetooth permissions, keep the host screen open 
 
 ## Test status and feedback
 
-The 1.2.4 package passed the ARM64 object layout check. WebKit exercised the bundled interface with simulated native services. Earlier bilingual browser tests included nine moves, reconnection and a rematch. Native launch, physical Bluetooth, audio, camera, orientation and signing renewal still need testing on Apple devices.
+The 1.2.4 package passed the ARM64 object layout check. WebKit exercised the bundled interface with simulated native services. Earlier bilingual browser tests included nine moves, reconnection and a rematch. Launch and gameplay were also confirmed on an Apple device.
 
 [Open an iOS report](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta-en.md) with the model, OS, app version, connection method, steps and result. Alternative installation or renewal methods are welcome. Remove account data, certificates, codes and network details before attaching screenshots.

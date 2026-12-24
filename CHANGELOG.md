@@ -4,6 +4,8 @@
 
 ## What’s new in 1.2.4
 
+- iOS and iPadOS are stable following successful gameplay tests. The same IPA and Bluetooth add-ons are now distributed alongside Android and Windows. Personal signing is still required.
+
 - **Portable saves** · Export and import your progress in Settings.
 - **Versus** · The host can enable One, Diff, Direct or All. Both players use Story decks and the guest must accept again after rule changes. Trades permanently affect both collections. No duplicates or gil rewards. In One and Diff, the winner has 30 seconds to pick before the strongest cards are selected automatically.
 - **Rematch** · Return to the same room with the same code, rules and scoreboard. Change decks or replace lost cards. Unfinished games do not trade cards. After a match, wait until both devices finish saving before leaving.

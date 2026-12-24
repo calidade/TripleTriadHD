@@ -10,7 +10,7 @@ Five cards, nine spaces and one last move that can turn the match around.</p>
 <p align="center">
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Android.apk"><img src="docs/botones/android-en.svg" width="260" alt="Android APK · 39.6 MB"></a>
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Windows-x64.exe"><img src="docs/botones/windows-en.svg" width="260" alt="Windows x64 installer · 78.2 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa"><img src="docs/botones/ios-en.svg" width="260" alt="iPhone and iPad IPA · Beta 1 · 39.5 MB · Signing required"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa"><img src="docs/botones/ios-en.svg" width="260" alt="iPhone and iPad IPA · 39.5 MB · Signing required"></a>
 </p>
 
 <p align="center"><a href="docs/manuales/Manual-Android.pdf">Android manual</a> · <a href="docs/manuales/Manual-Windows.pdf">Windows manual</a> · <a href="docs/manuales/Manual-iOS.pdf">iOS manual</a> · <a href="https://github.com/calidade/TripleTriadHD/releases">All releases</a><br>English starts on page 4 of each PDF.</p>
@@ -46,7 +46,7 @@ Change languages during a match from **Pause → Settings** or **Menu → Settin
 | --- | --- | --- |
 | [Android](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Android.apk) | Android 8+ and an up-to-date Android System WebView | Open the APK in Files. Check the source before [allowing installation](https://support.google.com/android/answer/9457058?hl=en). Choose **Update** to keep your data. |
 | [Windows](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Windows-x64.exe) | 64-bit Windows, Edge or Chrome and a free port 8080 | Stop the old server. Run the EXE, open the desktop shortcut and leave the server window open. The installer includes Node.js. |
-| [iPhone and iPad · Beta 1](docs/ios.en.md) | iOS or iPadOS 16+ and personal signing | Sign the [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) for your device. Free Apple accounts need [renewal every 7 days](https://developer.apple.com/help/account/basics/about-your-developer-account). Physical device testing is pending. |
+| [iPhone and iPad](docs/ios.en.md) | iOS or iPadOS 16+ and personal signing | Sign the [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) for your device. Free Apple accounts need [renewal every 7 days](https://developer.apple.com/help/account/basics/about-your-developer-account). Stable since 1.2.4. Installation and gameplay confirmed. |
 
 Download the installer for your platform. GitHub’s automatic *Source code* archives contain the repository documentation. While the repository is private, sign in with an authorized account to download.
 
@@ -128,7 +128,7 @@ On Windows open **Local Versus**. Between phones, one player chooses **Create ro
 
 **Two Android devices** · Pair in system Settings first. Choose **Local Versus → Bluetooth** on both. Allow Nearby devices if prompted. One player creates the Bluetooth room. The other chooses the paired phone and enters the code.
 
-**An iPhone or iPad is playing** · The Apple device hosts. Another Apple device can search directly. For Android 12+ install the [BLE guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Android.apk). For Windows open the [guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Windows.html) in Chrome or Edge with Bluetooth LE. [Full instructions](docs/ios.en.md#bluetooth-le). This path is experimental.
+**An iPhone or iPad is playing** · The Apple device hosts. Another Apple device can search directly. For Android 12+ install the [BLE guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk). For Windows open the [guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html) in Chrome or Edge with Bluetooth LE. [Full instructions](docs/ios.en.md#bluetooth-le). This path is experimental.
 
 ### Tailscale
 
@@ -179,4 +179,4 @@ This erases your Story cards, decks, gil, milestones, statistics and history. Yo
 
 **Square Enix did not develop, publish, sponsor or endorse this project.** Final Fantasy VIII, its characters, artwork, music and trademarks belong to their respective owners. Access to these files does not grant redistribution rights over third-party assets.
 
-[Español](README.md) · [Stable release](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [iOS beta and add-ons](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4-ios-beta.1) · [Launch poster](docs/capturas/lanzamiento-122.png)
+[Español](README.md) · [Stable release](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [iOS and add-ons](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [Launch poster](docs/capturas/lanzamiento-122.png)

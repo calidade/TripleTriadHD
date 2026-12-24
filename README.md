@@ -1,7 +1,7 @@
 <p align="center"><strong>Español</strong>　·　<a href="README.en.md"><strong>English</strong></a>　·　<a href="#idioma">Cambiar el idioma</a></p>
 
 <p align="center">
-  <img src="docs/capturas/lanzamiento-122.png" width="100%" alt="Triple Triad HD · Squall, Rinoa e Ifrit anuncian la versión para Android, Windows e iOS beta, ahora también en inglés">
+  <img src="docs/capturas/lanzamiento-122.png" width="100%" alt="Triple Triad HD · Squall, Rinoa e Ifrit anuncian la versión para Android, Windows e iOS, ahora también en inglés">
 </p>
 
 <p align="center"><strong>Triple Triad HD · 1.2.4</strong><br>
@@ -10,7 +10,7 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 <p align="center">
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Android.apk"><img src="docs/botones/android.svg" width="260" alt="Descargar APK para Android · 39,6 MB"></a>
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Windows-x64.exe"><img src="docs/botones/windows.svg" width="260" alt="Descargar instalador para Windows x64 · 78,2 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa"><img src="docs/botones/ios.svg" width="260" alt="Descargar IPA para iPhone y iPad · Beta 1 · 39,5 MB · Requiere firma"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa"><img src="docs/botones/ios.svg" width="260" alt="Descargar IPA para iPhone y iPad · 39,5 MB · Requiere firma"></a>
 </p>
 
 <p align="center">
@@ -21,19 +21,19 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4-ios-beta.1">Pre-release de iOS y iPadOS · 1.2.4 Beta 1</a></strong> · Incluye la corrección del cierre al iniciar y los complementos Bluetooth LE bilingües.<br>
+  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4">iOS y iPadOS · 1.2.4 estable</a></strong> · Incluye la corrección del cierre al iniciar y los complementos Bluetooth LE bilingües.<br>
   Con una cuenta gratuita de Apple hay que renovar la firma cada <strong>7 días</strong>.<br>
   <a href="docs/ios.md">Cómo instalar y renovar</a> · <a href="https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md">Compartir una prueba o proponer otra forma de instalación</a>
 </p>
 
 > [!TIP]
-> **¿Vas a jugar por Bluetooth contra un iPhone o iPad?** El dispositivo Apple crea la sala. El rival usa el [complemento para Android 12+ (APK)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Android.apk) o el [complemento para Windows (HTML)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Windows.html). [Ver los pasos con capturas](docs/ios.md#bluetooth-con-iphone-o-ipad). Para wifi o Tailscale basta con el juego habitual.
+> **¿Vas a jugar por Bluetooth contra un iPhone o iPad?** El dispositivo Apple crea la sala. El rival usa el [complemento para Android 12+ (APK)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk) o el [complemento para Windows (HTML)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html). [Ver los pasos con capturas](docs/ios.md#bluetooth-con-iphone-o-ipad). Para wifi o Tailscale basta con el juego habitual.
 
 Juego de cartas en español e inglés inspirado en el minijuego de **Final Fantasy VIII**. Puedes practicar con las 110 cartas, empezar una colección desde cero en Historia o retar a otra persona desde el móvil o el PC. Los modos individuales funcionan sin conexión.
 
 **Proyecto fan de @Calidade_ESP** · Uso personal y sin ánimo de lucro · Sin vinculación con Square Enix.
 
-[Instalación](#instalación) · [Beta de iOS](#ios-y-ipados) · [Primera partida](#primera-partida) · [Reglas](#reglas) · [Historia](#historia) · [Versus](#versus) · [Guardado](#guardado) · [Ayuda](#ayuda)
+[Instalación](#instalación) · [iOS](#ios-y-ipados) · [Primera partida](#primera-partida) · [Reglas](#reglas) · [Historia](#historia) · [Versus](#versus) · [Guardado](#guardado) · [Ayuda](#ayuda)
 
 ## Novedades de la 1.2.4
 
@@ -59,7 +59,7 @@ En GitHub elige el archivo en **Assets** y descárgalo manualmente. El juego no 
 - Busca cualquiera de las 110 cartas por su nombre en ambos idiomas. Por ejemplo, **Rubí** y **Carbuncle** encuentran la misma carta.
 - Se traducen las reglas, Historia, las recomendaciones de Mog, los mensajes de conexión y los complementos. Tus mazos personalizados conservan sus nombres.
 
-[Ver todos los cambios](CAMBIOS.md) · [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [iPhone y iPad · Beta 1](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4-ios-beta.1)
+[Ver todos los cambios](CAMBIOS.md) · [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [iPhone y iPad](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4)
 
 ## Instalación
 
@@ -67,11 +67,11 @@ En GitHub elige el archivo en **Assets** y descárgalo manualmente. El juego no 
 | --- | --- | --- |
 | **Android** | Android 8 o posterior y Android System WebView actualizado | Juego completo, música, efectos, lector QR y servidor para dos móviles. |
 | **Windows** | Windows x64, navegador actualizado como Edge o Chrome y el puerto local `8080` disponible | Asistente, lanzador y servidor local con Node.js incluido. |
-| **[iPhone y iPad · Beta 1](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | IPA 1.2.4 para pruebas. Instalación, arranque y funcionamiento pendientes de validar en un dispositivo Apple. |
+| **[iPhone y iPad](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | IPA estable desde la 1.2.4. Instalación y juego comprobados. |
 
-Elige **APK** para Android, **EXE** para Windows o **IPA** para probar la beta de iOS. Los archivos *Source code* contienen la documentación del repositorio. Si ves un error 404 mientras el repositorio sea privado, inicia sesión con una cuenta autorizada.
+Elige **APK** para Android, **EXE** para Windows o **IPA** para iOS. Los archivos *Source code* contienen la documentación del repositorio. Si ves un error 404 mientras el repositorio sea privado, inicia sesión con una cuenta autorizada.
 
-Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt), de [la beta de iOS](docs/SHA256SUMS-iOS.txt) y de [los complementos Bluetooth](docs/SHA256SUMS-Bluetooth.txt).
+Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt), de [iOS](docs/SHA256SUMS-iOS.txt) y de [los complementos Bluetooth](docs/SHA256SUMS-Bluetooth.txt).
 
 ### Android
 
@@ -104,9 +104,9 @@ Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](
 
 ### iOS y iPadOS
 
-**[Triple Triad HD 1.2.4 · Beta 1](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4-ios-beta.1)** está disponible para pruebas fuera de la App Store. Se corrigió un fallo que provocaba el cierre de la aplicación al abrir la ventana del juego. Aún falta probar este IPA en un iPhone o iPad físico.
+**[Triple Triad HD 1.2.4 para iPhone y iPad](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4)** ha superado las pruebas de juego y se distribuye como versión estable fuera de la App Store.
 
-1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Triple-Triad-HD-1.2.4-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
+1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
 2. Con una [cuenta gratuita de Apple](https://developer.apple.com/help/account/basics/about-your-developer-account) el perfil caduca a los **7 días**. Renueva con la misma cuenta y el mismo identificador de aplicación. Desinstalar puede borrar tu partida.
 3. Si consigues jugar, encuentras un error o conoces otra forma de instalar el juego, [cuéntalo en GitHub Issues](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md). Indica el modelo, la versión del sistema y los pasos que has probado.
 
@@ -194,7 +194,7 @@ Si pierdes una carta, se retira de todos los mazos que la usaban. Cubre los huec
 
 ## Versus
 
-Para jugar con un iPhone o iPad, consulta [Versus en la beta de iOS](docs/ios.md#versus). La conexión con dispositivos Apple está en pruebas.
+Para jugar con un iPhone o iPad, consulta [Versus en iOS](docs/ios.md#versus).
 
 **Dos jugadores, dos pantallas.** El anfitrión elige las reglas. Cuando aparezcáis en línea, preparad vuestras manos y pulsad **Estoy listo** en ambos dispositivos. Cada jugador ve sus cartas en azul y las del rival en rosa. Al terminar podéis pedir una revancha.
 
@@ -202,7 +202,7 @@ Para jugar con un iPhone o iPad, consulta [Versus en la beta de iOS](docs/ios.md
 | --- | --- | --- |
 | [Red local](#red-local) | PC y móvil, dos PC o dos Android en la misma red | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
 | [Bluetooth clásico](#bluetooth) | Dos Android vinculados y cercanos con la APK habitual | Cualquiera de los dos móviles. |
-| [Bluetooth LE · Beta](docs/ios.md#bluetooth-con-iphone-o-ipad) | iPhone o iPad con otro equipo Apple, Android 12+ o Windows con Bluetooth LE | El iPhone o iPad. Para unirse desde Android o Windows hace falta el complemento. |
+| [Bluetooth LE](docs/ios.md#bluetooth-con-iphone-o-ipad) | iPhone o iPad con otro equipo Apple, Android 12+ o Windows con Bluetooth LE | El iPhone o iPad. Para unirse desde Android o Windows hace falta el complemento. |
 | [Tailscale](#tailscale) | Dos dispositivos con Internet, conectados a la misma red Tailscale (tailnet) y con acceso mutuo | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
 
 ### Red local
@@ -219,10 +219,10 @@ Las salas locales utilizan HTTP. Jugad en una red privada de confianza y compart
 
 ### Bluetooth
 
-**Con un iPhone o iPad · Pre-release**
+**Con un iPhone o iPad**
 
-1. En la beta de iOS, abre **Versus local → Bluetooth · Sin wifi → Crear sala Bluetooth**. Mantén la aplicación abierta.
-2. En Android 12 o posterior, instala la [APK de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Android.apk) y abre **TTHD · iOS BLE → Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. En Windows, descarga el [HTML de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4-ios-beta.1/Invitado-Bluetooth-Windows.html), ábrelo con Chrome o Edge en un PC con Bluetooth LE y elige **Versus local → Buscar salas**.
+1. En iOS, abre **Versus local → Bluetooth · Sin wifi → Crear sala Bluetooth**. Mantén la aplicación abierta.
+2. En Android 12 o posterior, instala la [APK de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk) y abre **TTHD · iOS BLE → Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. En Windows, descarga el [HTML de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html), ábrelo con Chrome o Edge en un PC con Bluetooth LE y elige **Versus local → Buscar salas**.
 3. Selecciona la sala del rival, introduce el código de seis cifras que muestra el dispositivo Apple y pulsa **Unirse a la sala**. Elegid vuestros mazos y pulsad **Estoy listo** en ambas pantallas.
 
 [Guía ilustrada y solución de problemas](docs/ios.md#bluetooth-con-iphone-o-ipad) · [Comunicar el resultado](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
@@ -263,7 +263,7 @@ Historia guarda los cambios confirmados automáticamente. También puedes pulsar
 
 - **En Windows**, usa el mismo navegador y perfil y entra desde el acceso directo. La partida está asociada a `http://127.0.0.1:8080/`. El archivo HTML independiente y otros navegadores tienen sus propios datos.
 - **En Android**, actualiza la aplicación sin desinstalarla ni borrar sus datos. La actualización conserva las compras, la colección y los mazos.
-- **En iPhone y iPad**, el guardado nativo está pendiente de validación. Evita desinstalar la beta cuando renueves la firma.
+- **En iPhone y iPad**, exporta una copia antes de renovar la firma y conserva la aplicación instalada.
 - **En todas las plataformas**, el progreso es local. Evita la navegación privada y el borrado de datos si quieres conservarlo.
 
 ### ¿Puedo trasladar mi partida a otro dispositivo?
@@ -285,7 +285,7 @@ Recoge primero el botín pendiente. Entra en **Historia → Configuración → R
 
 ## Ayuda
 
-**¿Estás probando la beta de iOS?** Consulta la [guía de firma y renovación](docs/ios.md#renovar-la-firma) o [abre una incidencia sobre iOS](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md).
+**¿Estás usando iOS?** Consulta la [guía de firma y renovación](docs/ios.md#renovar-la-firma) o [abre una incidencia sobre iOS](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md).
 
 <details>
 <summary><strong>Windows indica que el puerto 8080 está ocupado o no abre el juego</strong></summary>
@@ -338,4 +338,4 @@ Comprueba que la dirección y el puerto son los que muestra la sala, que ambos j
 
 El acceso al repositorio no concede derechos de redistribución sobre los recursos de terceros.
 
-<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4">Android y Windows</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4-ios-beta.1">Pre-release de iOS</a> · <a href="docs/ios.md#bluetooth-con-iphone-o-ipad">Complementos Bluetooth</a> · <a href="#versus">Preparar un duelo</a></p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4">Android y Windows</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4">iOS estable</a> · <a href="docs/ios.md#bluetooth-con-iphone-o-ipad">Complementos Bluetooth</a> · <a href="#versus">Preparar un duelo</a></p>

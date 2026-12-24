@@ -4,6 +4,8 @@
 
 ## Novedades de la 1.2.4
 
+- iOS e iPadOS pasan a versión estable tras superar las pruebas de juego. El IPA y los complementos Bluetooth se distribuyen junto a Android y Windows. La firma personal sigue siendo necesaria.
+
 - **Partidas portátiles** · Exporta e importa tu progreso desde Ajustes.
 - **Versus** · El anfitrión puede elegir Una, Diferencia, Directa o Todas. Ambos usan mazos de Historia y el invitado vuelve a aceptar si cambian las reglas. Las ganancias y pérdidas son permanentes, sin duplicados ni giles. En Una y Diferencia tienes 30 segundos para elegir antes de que se asignen las cartas más potentes.
 - **Revancha** · Conserva sala, código, reglas y marcador. Cambia de mazo o repón las cartas perdidas. Si la partida queda sin terminar, no hay intercambio. Al finalizar, espera a que ambos dispositivos guarden antes de salir.

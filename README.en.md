@@ -13,6 +13,11 @@ Five cards, nine spaces and one last move that can turn the match around.</p>
   <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa"><img src="docs/botones/ios-en.svg" width="260" alt="iPhone and iPad IPA · 39.5 MB · Signing required"></a>
 </p>
 
+<p align="center">
+  <a href="https://paypal.me/ESPCalidade"><img src="docs/botones/paypal-en.svg" width="350" alt="Support development · PayPal · ESPCalidade"></a><br>
+  <em>If Triple Triad HD has given you a few good matches, a donation helps me keep building the next update.</em>
+</p>
+
 <p align="center"><a href="docs/manuales/Manual-Android.pdf">Android manual</a> · <a href="docs/manuales/Manual-Windows.pdf">Windows manual</a> · <a href="docs/manuales/Manual-iOS.pdf">iOS manual</a> · <a href="https://github.com/calidade/TripleTriadHD/releases">All releases</a><br>English starts on page 4 of each PDF.</p>
 
 An independent, noncommercial fan project by **@Calidade_ESP** inspired by the card game in *Final Fantasy VIII*. Play offline against the CPU, collect cards in Story or challenge a friend on another device.

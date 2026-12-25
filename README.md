@@ -14,6 +14,11 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
 </p>
 
 <p align="center">
+  <a href="https://paypal.me/ESPCalidade"><img src="docs/botones/paypal.svg" width="350" alt="Apoya el desarrollo · PayPal · ESPCalidade"></a><br>
+  <em>Si Triple Triad HD te ha regalado buenos ratos, tu donación me ayuda a seguir preparando la próxima actualización.</em>
+</p>
+
+<p align="center">
   <a href="docs/manuales/Manual-Android.pdf">Manual de Android</a> ·
   <a href="docs/manuales/Manual-Windows.pdf">Manual de Windows</a> ·
   <a href="docs/manuales/Manual-iOS.pdf">Manual de iOS</a> ·

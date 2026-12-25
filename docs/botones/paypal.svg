@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="70" viewBox="0 0 380 70" role="img" aria-labelledby="title">
+  <title id="title">Apoya el desarrollo · PayPal</title>
+  <defs>
+    <linearGradient id="t" x1="0" x2="1" y1="0" y2="0.5">
+      <stop stop-color="#102945"/><stop offset="1" stop-color="#071527"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#D7A653"/><stop offset=".48" stop-color="#FFE7A0"/><stop offset="1" stop-color="#E9B961"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 1H368L379 12V58L368 69H12L1 58V12Z" fill="url(#t)" stroke="url(#g)" stroke-width="2"/>
+  <path d="M14 5H366L375 14V56L366 65H14L5 56V14Z" fill="none" stroke="#E4BC72" stroke-opacity=".28"/>
+  <g stroke="#ffe098" stroke-width="1.8" fill="#102945">
+  <rect x="25" y="18" width="24" height="33" rx="3" transform="rotate(-16 37 35)"/>
+  <rect x="33" y="18" width="24" height="33" rx="3" transform="rotate(8 45 35)"/>
+  </g>
+  <path fill="url(#g)" d="M45 42L38 34C34 28 42 25 45 30C49 25 56 29 52 35Z"/>
+  <path d="M76 15V55M303 15V55" stroke="#E6C97B" opacity=".35"/>
+  <g font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+  <text x="190" y="32" fill="#fff5df" font-size="19">Apoya el desarrollo</text>
+  <text x="190" y="51" fill="#ffda86" font-size="13">paypal.me/ESPCalidade</text>
+  <text x="339" y="40" fill="#ffe098" font-size="15" font-style="italic">PayPal</text>
+  </g></svg>

@@ -1,2 +1,4 @@
+# 1.2.4 - Archivo histórico / Archived add-ons
+# 1.2.5+ - Bluetooth LE integrado / Built-in Bluetooth LE - SHA256SUMS.txt
 56bc887a86cd6b26dd05728f20777a89ce31a9fd982dd686bed6099a63448592  Invitado-Bluetooth-Android.apk
 b175edbdda7022538982d519b721e4f60b55570f5b921bee4a095efa5815c5c9  Invitado-Bluetooth-Windows.html

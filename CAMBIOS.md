@@ -2,6 +2,20 @@
 
 [English](CHANGELOG.md) · [Inicio](README.md)
 
+## Novedades de la 1.2.5
+
+- **Bluetooth LE integrado.** Antes, jugar con iPhone desde Android o Windows requería un complemento con su propia partida. Ahora puedes usar la misma colección y los mismos mazos sin cambiar de aplicación. Se mantienen el QR, la dirección manual, Tailscale y el Bluetooth clásico entre Android.
+- **Con un iPhone o iPad**, el dispositivo Apple crea la sala Bluetooth. En Android 12+, Windows con Chrome o Edge, o Steam Deck, abre **Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. Elige la sala e introduce las seis cifras. En iOS sigue siendo necesaria la firma personal.
+- **Steam Deck.** El lanzador de Windows fallaba al iniciar el servidor con Proton. Extrae el ZIP en modo Escritorio y ejecuta **Jugar.sh** desde la carpeta completa. Usa un navegador y el servidor Linux incluido. Funciona con el puerto 8080 ocupado. Pruebas en Linux virtualizado y con Bluetooth simulado. Falta la comprobación en una Deck física y con un iPhone real.
+- **Historia.** Estadísticas solo muestra resultados posibles, desde 6–4 hasta 9–1. Se conserva el historial y el premio de 100 giles por ganar 9–1.
+
+### Antes de actualizar
+
+1. Abre **Ajustes → Exportar partida** en la versión antigua. Si usabas **TTHD · iOS BLE** o el **HTML de invitado**, exporta también desde ese complemento antes de quitarlo. Guarda los archivos JSON por separado.
+2. Actualiza la aplicación principal sin desinstalar. En Windows conserva el navegador y el perfil. En iOS firma con la misma cuenta e identificador.
+3. Para trasladar otro progreso, usa **Ajustes → Importar partida**, revisa el resumen y confirma. **La importación sustituye los datos y no combina partidas.**
+4. Comprueba las cartas, los giles y los mazos de Historia antes de retirar el complemento antiguo. Guarda ambas copias.
+
 ## Novedades de la 1.2.4
 
 - iOS e iPadOS pasan a versión estable tras superar las pruebas de juego. El IPA y los complementos Bluetooth se distribuyen junto a Android y Windows. La firma personal sigue siendo necesaria.
@@ -15,7 +29,7 @@
 
 [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3) · [iOS y complementos Bluetooth LE](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1)
 
-- Se ha corregido un error detectado por el usuario de pruebas en el hito «Dominio absoluto». Se ha eliminado porque exigía ganar 10–0, un marcador imposible con las reglas del tablero. Los **13 hitos** restantes se pueden completar sin reiniciar la aventura. Se conservan las cartas, los mazos y los giles.
+- Se ha corregido un error detectado por el usuario de pruebas en el hito «Dominio absoluto». Se ha eliminado porque pedía un marcador imposible con las reglas del tablero. Los **13 hitos** restantes se pueden completar sin reiniciar la aventura. Se conservan las cartas, los mazos y los giles.
 - El menú avisa cuando GitHub publica una versión más reciente para tu plataforma. En **Ajustes → Buscar actualizaciones** puedes consultar la versión instalada y abrir la publicación para descargar el archivo manualmente.
 - Se han actualizado las capturas, los manuales bilingües y los dos complementos de Bluetooth LE.
 
@@ -54,11 +68,11 @@ Las puntuaciones, los elementos, los intercambios, las recompensas y las partida
 ### Compatibilidad al actualizar
 
 - **Android y Windows x64**. Actualiza Android sobre la instalación que tienes. En Windows, sigue usando el mismo perfil del navegador. Consulta las [instrucciones de instalación](README.md#instalación).
-- **iOS y iPadOS · Beta 2**. El IPA requería firma personal. Esta versión incluyó los dos complementos de Bluetooth LE actualizados para Android y Windows. [Guía de la beta actual](docs/ios.md).
+- **iOS y iPadOS · Beta 2**. El IPA requería firma personal. Esta versión incluyó los dos complementos de Bluetooth LE actualizados para Android y Windows. [Guía actual de iOS](docs/ios.md).
 
 ### Comprobaciones
 
-Se compararon las 110 cartas en Chrome y WebKit, con ambos fondos y en los modos HD y clásico. Pasaron las 43 pruebas automáticas de juego. Se verificaron también una partida con invitación por QR, la reconexión y la revancha. Las pruebas de iOS y Bluetooth LE se hicieron en entornos simulados. Falta validar la beta en un iPhone o iPad físico.
+Se compararon las 110 cartas en Chrome y WebKit, con ambos fondos y en los modos HD y clásico. Pasaron las 43 pruebas automáticas de juego. Se verificaron también una partida con invitación por QR, la reconexión y la revancha. Las pruebas de iOS y Bluetooth LE se hicieron en entornos simulados. La validación física llegó con la 1.2.4.
 
 Si ves otro cambio de color, [abre una incidencia](https://github.com/calidade/TripleTriadHD/issues/new) con el nombre de la carta, el dispositivo, el modo gráfico y, si puedes, una imagen antes y otra después de la captura.
 

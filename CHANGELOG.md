@@ -2,6 +2,20 @@
 
 [Español](CAMBIOS.md) · [Home](README.en.md)
 
+## What’s new in 1.2.5
+
+- **Built-in Bluetooth LE.** Playing with an iPhone previously required a separate guest app or browser file with its own save. Now you can play with your usual collection and decks. QR, manual address, Tailscale and classic Android-to-Android Bluetooth remain available.
+- **Playing with an iPhone or iPad.** Host the Bluetooth room on the Apple device. On Android 12+, Windows with Chrome or Edge, or Steam Deck, choose **Local Versus → Join iOS · Bluetooth LE → Find rooms**. Select the room and enter its six digits. Personal signing is still required on iOS.
+- **Steam Deck.** The Windows server failed to start under Proton. Extract the Linux ZIP in Desktop Mode and run **Jugar.sh** from the full folder. It uses a browser and the included Linux server. Tested on virtual Linux with port 8080 busy and simulated Bluetooth. Physical Deck and iPhone pairing remains unverified.
+- **Story.** Statistics now shows only possible wins, from 6–4 to 9–1. Your history and the 100 gil reward for a 9–1 win stay intact.
+
+### Before updating
+
+1. In the old version choose **Settings → Export save**. If you played in **TTHD · iOS BLE** or the **guest HTML**, export there as well before removing it. Keep the JSON files separate.
+2. Update the main app in place. Keep your browser and profile on Windows. Use the same Apple account and app identifier on iOS.
+3. To transfer progress use **Settings → Import save**, check the summary and confirm. **Imports replace the current save. Saves do not merge.**
+4. Check your Story cards, gil and decks before removing the old add-on. Keep both backups.
+
 ## What’s new in 1.2.4
 
 - iOS and iPadOS are stable following successful gameplay tests. The same IPA and Bluetooth add-ons are now distributed alongside Android and Windows. Personal signing is still required.
@@ -15,7 +29,7 @@
 
 [Android and Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3) · [iOS and Bluetooth LE guests](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.3-ios-beta.1)
 
-- A tester reported an error in the “Total domination” milestone. We removed it because it required a 10–0 win, which is impossible on the standard board. You can earn all **13 remaining milestones** without resetting Story. Your cards, decks and gil carry over.
+- A tester reported an error in the “Total domination” milestone. We removed it because it required an impossible result on the standard board. You can earn all **13 remaining milestones** without resetting Story. Your cards, decks and gil carry over.
 - The menu now flags newer GitHub releases for your platform. Use **Settings → Check for updates** to check your installed version and open the release page for a manual download.
 - Updated screenshots, bilingual manuals and both Bluetooth LE add-ons.
 

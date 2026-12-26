@@ -2,14 +2,14 @@
 
 # Triple Triad HD para iPhone y iPad
 
-**Versión 1.2.4**　|　iOS o iPadOS 16 en adelante　|　39,5 MB
+**Versión 1.2.5**　|　iOS o iPadOS 16 en adelante　|　39,5 MB
 
-[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Complementos Bluetooth](#bluetooth-con-iphone-o-ipad) · [Archivos de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
+[Descargar el IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-iOS.ipa) · [Manual ilustrado en PDF](manuales/Manual-iOS.pdf) · [Bluetooth integrado](#bluetooth-con-iphone-o-ipad) · [Archivos de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.5) · [Informar de una prueba](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
 
 > [!IMPORTANT]
 > **Antes de actualizar**, exporta una copia y firma la nueva versión con tu misma cuenta e identificador. No desinstales la aplicación si quieres conservar el progreso.
 >
-> Desde la 1.2.4, iOS es estable. El IPA que superó las pruebas se conserva sin cambios. Si Ajustes muestra β1, es la etiqueta interna del mismo archivo. No necesitas reinstalarlo.
+> iOS es estable desde la 1.2.4. La 1.2.5 comparte versión con Android, Windows y Steam Deck. Ya puedes ver el número de versión sin la antigua etiqueta de pruebas.
 
 **Español e inglés** · Puedes cambiar entre español e inglés en **Ajustes → Idioma**. La selección se aplica al instante en el juego. Cada participante puede utilizar un idioma distinto. Los avisos de permisos de iOS siguen el idioma del sistema. [Ver cambios](../CAMBIOS.md).
 
@@ -21,7 +21,7 @@ En GitHub elige el archivo en **Assets** y descárgalo manualmente. El juego no 
 
 El IPA contiene el juego y sus recursos. Se distribuye fuera de la App Store y **necesita una firma personal**. La descarga por sí sola no instala la aplicación.
 
-1. Descarga el [IPA de iOS](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) en el PC. El nombre es `Triple-Triad-HD-1.2.4-iOS.ipa`. Si GitHub muestra un error 404, comprueba que has iniciado sesión con una cuenta que tenga acceso al repositorio.
+1. Descarga el [IPA de iOS](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-iOS.ipa) en el PC.
 2. Descarga [Sideloadly](https://sideloadly.io/) desde su sitio oficial. Es una herramienta de terceros. Revisa allí los requisitos de iTunes e iCloud para Windows.
 3. Conecta el iPhone o iPad al PC por USB y desbloquéalo. Si aparece el aviso de confianza, comprueba que reconoces el equipo.
 4. Abre Sideloadly, selecciona tu dispositivo y arrastra el IPA a la ventana. Usa tu propia cuenta de Apple y pulsa **Start** para firmar e instalar.
@@ -34,10 +34,10 @@ El IPA contiene el juego y sus recursos. Se distribuye fuera de la App Store y *
 En PowerShell, desde la carpeta de la descarga, ejecuta la siguiente orden antes de firmar el archivo.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-iOS.ipa'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.5-iOS.ipa'
 ```
 
-La huella SHA-256 del IPA antes de firmarlo es `119160a7effccea9cd46b153e355bfb6c8b5120f8e08a6e2de171f3eed3e72ec`. Compara el resultado con [las huellas de esta versión](SHA256SUMS-iOS.txt). El IPA cambia al firmarlo. Si la huella de la descarga original difiere, detente y vuelve a descargarla desde esta versión.
+La huella SHA-256 del IPA antes de firmarlo es `8081d5dcde5e1354c69cb78cc594218bf0639efaaec496e1fe961da70449228b`. Compara el resultado con [las huellas de esta versión](SHA256SUMS.txt). El IPA cambia al firmarlo. Si la huella de la descarga original difiere, detente y vuelve a descargarla desde esta versión.
 
 </details>
 
@@ -68,23 +68,24 @@ Si una conexión falla, indica los dispositivos y el tipo de red en el reporte.
 
 | Conexión | Cómo probarla |
 | --- | --- |
-| **Red local** | Conecta los dos equipos a la misma red de confianza y permite el acceso a la red local. Entre móviles, crea la sala en uno y usa **Escanear QR** o **Escribir dirección y código** en el otro. Si juega un PC, crea la sala en Windows. |
+| **Red local** | Conecta los dos equipos a la misma red de confianza y permite el acceso a la red local. Entre móviles, crea la sala en uno y usa **Escanear QR** o **Escribir dirección y código** en el otro. En Windows o Steam Deck, crea la sala allí. |
 | **Tailscale** | Conecta ambos equipos a la misma red privada de [Tailscale](https://tailscale.com/download) antes de abrir el juego. Entra en **Versus local → A distancia · Tailscale**. Comparte en privado la dirección, el puerto y las seis cifras con tu rival. |
 | **Bluetooth LE** | Entre dos dispositivos Apple, el primero elige **Bluetooth · Sin wifi → Crear sala Bluetooth**. El otro pulsa **Buscar salas** y escribe las seis cifras. Mantened la app abierta y los equipos cerca. |
 
-Para wifi y Tailscale usa la [versión estable de Android o Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4). Los dos complementos de la [versión estable de iOS](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) sirven para jugar **por Bluetooth LE** contra un iPhone o iPad cercano.
+Para wifi, Tailscale y Bluetooth usa la misma [aplicación de cada plataforma](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.5). [Cómo trasladar tu partida](../README.md#antes-de-actualizar).
 
 ## Bluetooth con iPhone o iPad
 
-**El iPhone o iPad crea la sala.** El rival descarga solo el archivo de su plataforma. Para este duelo no hace falta compartir wifi, usar Tailscale ni escanear un QR.
+**El iPhone o iPad crea la sala.** Activa Bluetooth en los dos equipos. Para este duelo no hace falta compartir wifi, usar Tailscale ni escanear un QR.
 
 | Equipo | Descarga | Qué abrir |
 | --- | --- | --- |
-| iPhone o iPad con sistema 16 o posterior | [iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
-| Android 12 o posterior con Bluetooth LE | [Invitado para Android · APK · 39,6 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk) | **TTHD · iOS BLE** |
-| Windows con Bluetooth LE | [Invitado para Windows · HTML · 52,9 MB](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html) | El archivo descargado con Chrome o Edge |
+| iPhone o iPad con sistema 16 o posterior | [iOS · IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-iOS.ipa) | Triple Triad HD, tras [firmar e instalar](#instalar-desde-windows) |
+| Android 12 o posterior con Bluetooth LE | [Android · APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-Android.apk) | Juego principal con permiso de Dispositivos cercanos |
+| Windows con Bluetooth LE | [Windows · EXE](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-Windows-x64.exe) | Acceso directo del juego y Chrome o Edge |
+| Steam Deck | [Linux · ZIP](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-SteamDeck.zip) | Jugar.sh en modo Escritorio con Bluetooth activo |
 
-[Comprobar las huellas SHA-256 de los dos complementos](SHA256SUMS-Bluetooth.txt).
+[Huellas SHA-256 de todas las descargas](SHA256SUMS.txt)
 
 ### 1. Crea la sala en el iPhone o iPad
 
@@ -94,25 +95,17 @@ Dile a tu rival el **nombre de la sala** y el **código de seis cifras**. El nom
 
 ### 2. Únete desde el equipo rival
 
-**Desde Android**
-
-1. Instala `Invitado-Bluetooth-Android.apk`. Aparece como **TTHD · iOS BLE** y guarda sus datos aparte. Puedes conservar la APK habitual y tu partida.
-2. En esa aplicación entra en **Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. Si Android lo pide, concede acceso a **Dispositivos cercanos**.
-3. Selecciona el nombre de la sala del iPhone o iPad. La opción **Bluetooth · Sin wifi** del menú de Android corresponde a partidas entre dos Android.
-
-**Desde Windows**
-
-1. Guarda `Invitado-Bluetooth-Windows.html` en el PC. Abre ese archivo local con **Google Chrome** o **Microsoft Edge**. El complemento funciona por separado del instalador de Windows.
-2. Elige **Versus local → Buscar salas**. El navegador mostrará un selector de dispositivos Bluetooth.
-3. Selecciona el nombre de la sala y confirma en el selector. Vuelve al juego para introducir el código.
+1. En Android 12+, Windows o Steam Deck, abre **Versus local → Unirme a iOS · Bluetooth LE → Buscar salas** en el juego principal.
+2. En Android permite el acceso a **Dispositivos cercanos**. En Windows abre la dirección local desde el lanzador en Chrome o Edge y selecciona la sala en el cuadro del navegador. En Deck activa Bluetooth en el sistema antes de buscar.
+3. Selecciona la sala que te indique el anfitrión. La opción **Bluetooth · Sin wifi** de Android se usa entre dos Android.
 
 **Desde otro iPhone o iPad**, usa la misma versión en ambos. El invitado elige **Versus local → Bluetooth · Sin wifi → Buscar salas** y selecciona la sala del anfitrión.
 
 | iPhone o iPad | Invitado Android | Invitado Windows |
 | :---: | :---: | :---: |
-| ![Menú Bluetooth del anfitrión con el botón Crear sala Bluetooth](capturas/ios-ble-crear.png) | ![Menú Android con la opción Unirme a iOS · Bluetooth LE](capturas/ios-ble-android.png) | ![Sala de ejemplo en Windows con el campo para las seis cifras](capturas/ios-ble-windows.png) |
+| ![Menú Bluetooth del anfitrión](capturas/ios-ble-crear.png) | ![Menú de Android con Unirme a iOS](capturas/ios-ble-android.png) | ![Buscar salas en el juego de Windows](capturas/ios-ble-windows.png) |
 
-*Capturas de laboratorio con Bluetooth simulado. El nombre de sala que aparece en Windows es un ejemplo.*
+*Capturas del entorno de pruebas. Cada sala genera su propio código.*
 
 ### 3. Empieza la partida
 
@@ -120,21 +113,21 @@ El invitado escribe el **código de seis cifras** del anfitrión y pulsa **Unirs
 
 ### Si la sala no aparece
 
-- **Android**. Si falta **Unirme a iOS · Bluetooth LE**, comprueba que abriste **TTHD · iOS BLE** y revisa el permiso de dispositivos cercanos.
-- **Windows**. Si ves el QR del servidor, abre el archivo HTML de invitado. Si el navegador no ofrece ningún dispositivo, comprueba el adaptador Bluetooth LE y vuelve a pulsar **Buscar salas**.
+- **Android**. Si falta la opción, comprueba que usas Android 12 o superior y la APK principal 1.2.5. Revisa el permiso de Dispositivos cercanos.
+- **Windows o Steam Deck**. Si ya estás en una sala con QR, sal de ella y entra de nuevo en Versus para elegir Bluetooth LE. Si el equipo no admite esta conexión, usa la red local o Tailscale.
 - **En ambos**. Mantén abierta la sala en el iPhone o iPad. Si la vuelves a crear, busca el nuevo nombre y usa el código nuevo.
 - **Si el fallo continúa**, [abre un reporte de iOS](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md). Indica los dos dispositivos, las versiones de sistema, el navegador si usaste Windows y el paso en que se detuvo la conexión. Omite códigos de sala y datos personales.
 
 ## Qué se ha probado
 
-En la 1.2.4 se ha comprobado el contenido del IPA, la estructura del ejecutable ARM64 y la interfaz en WebKit con los servicios nativos simulados. Las pruebas de laboratorio del proyecto se resumen a continuación.
+En la 1.2.5 se ha comprobado el contenido del IPA, la estructura del ejecutable ARM64 y la interfaz en WebKit con los servicios nativos simulados. Las pruebas de laboratorio del proyecto se resumen a continuación.
 
 | Entorno | Resultado y límites |
 | --- | --- |
 | WebKit en formato teléfono y tableta | Se probaron Historia, Bazar, premios y mazos. Se simuló el guardado nativo. |
 | Red de laboratorio | Se completaron duelos, reconexiones y revanchas. Se ensayó Tailscale con dos nodos de prueba. |
-| Bluetooth simulado | Con cada complemento se completaron nueve turnos sincronizados y se probó la revancha. Falta verificar la conexión Bluetooth real con iPhone o iPad. |
-| Dispositivo Apple | Instalación, arranque y juego confirmados para la 1.2.4. |
+| Bluetooth de laboratorio | Se completaron nueve turnos y una revancha con los clientes integrados. En Android hubo además una partida con dos emuladores. En Linux se probó el diálogo con BlueZ simulado. Falta la comprobación física con iPhone y Steam Deck. |
+| Dispositivo Apple | Instalación, arranque y juego confirmados con la 1.2.4. La versión 1.2.5 se ha probado en el entorno de desarrollo. |
 
 ## Compartir una prueba o un método alternativo
 

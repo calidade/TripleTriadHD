@@ -1,16 +1,18 @@
 <p align="center"><a href="README.md"><strong>Español</strong></a>　·　<strong>English</strong>　·　<a href="#switch-to-english">Switch to English</a></p>
 
 <p align="center">
-  <img src="docs/capturas/home-en.jpg" width="100%" alt="Triple Triad HD in English, with Squall beside the main menu">
+  <img src="docs/capturas/lanzamiento-125.png" width="100%" alt="Triple Triad HD · Ya disponible / Now available · Android · Windows · iOS · Steam Deck">
 </p>
 
-<p align="center"><strong>Triple Triad HD · 1.2.4</strong><br>
+<p align="center"><strong>Triple Triad HD · 1.2.5</strong><br>
 Five cards, nine spaces and one last move that can turn the match around.</p>
 
 <p align="center">
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Android.apk"><img src="docs/botones/android-en.svg" width="260" alt="Android APK · 39.6 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Windows-x64.exe"><img src="docs/botones/windows-en.svg" width="260" alt="Windows x64 installer · 78.2 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa"><img src="docs/botones/ios-en.svg" width="260" alt="iPhone and iPad IPA · 39.5 MB · Signing required"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-Android.apk"><img src="docs/botones/android-en.svg" width="23%" alt="Download Android · APK · 39.6 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-Windows-x64.exe"><img src="docs/botones/windows-en.svg" width="23%" alt="Download Windows x64 · EXE · 78.2 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-iOS.ipa"><img src="docs/botones/ios-en.svg" width="23%" alt="Download iOS · IPA · 39.5 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-SteamDeck.zip"><img src="docs/botones/deck-en.svg" width="23%" alt="Download Steam Deck · ZIP · 87.1 MB"></a>
+
 </p>
 
 <p align="center">
@@ -18,18 +20,28 @@ Five cards, nine spaces and one last move that can turn the match around.</p>
   <em>If Triple Triad HD has given you a few good matches, a donation helps me keep building the next update.</em>
 </p>
 
-<p align="center"><a href="docs/manuales/Manual-Android.pdf">Android manual</a> · <a href="docs/manuales/Manual-Windows.pdf">Windows manual</a> · <a href="docs/manuales/Manual-iOS.pdf">iOS manual</a> · <a href="https://github.com/calidade/TripleTriadHD/releases">All releases</a><br>English starts on page 4 of each PDF.</p>
+<p align="center"><a href="docs/manuales/Manual-Android.pdf">Android manual</a> · <a href="docs/manuales/Manual-Windows.pdf">Windows manual</a> · <a href="docs/manuales/Manual-iOS.pdf">iOS manual</a> · <a href="docs/manuales/Manual-SteamDeck.pdf">Steam Deck manual</a> · <a href="https://github.com/calidade/TripleTriadHD/releases">All releases</a><br>English starts on page 5 of each PDF.</p>
+
+> [!TIP]
+> **Bluetooth with iPhone or iPad is built in.** On the Apple device, select **Local Versus → Bluetooth → Create Bluetooth room**. On Android 12+, Windows or Steam Deck, select **Local Versus → Join iOS · Bluetooth LE → Find rooms**. Choose the room and enter the six-digit code. [Illustrated guide](docs/ios.en.md#bluetooth-le).
 
 An independent, noncommercial fan project by **@Calidade_ESP** inspired by the card game in *Final Fantasy VIII*. Play offline against the CPU, collect cards in Story or challenge a friend on another device.
 
-[Installation](#installation) · [First match](#first-match) · [Rules](#rules) · [Story](#story) · [Versus](#versus) · [Saves](#saves) · [Troubleshooting](#troubleshooting) · [Changelog](CHANGELOG.md)
+[Save transfer](#before-updating) · [Installation](#installation) · [Steam Deck](#steam-deck) · [First match](#first-match) · [Rules](#rules) · [Story](#story) · [Versus](#versus) · [Saves](#saves) · [Troubleshooting](#troubleshooting) · [Changelog](CHANGELOG.md)
 
-## What’s new in 1.2.4
+## What’s new in 1.2.5
 
-- **Portable saves** · Export and import your progress in Settings.
-- **Versus** · The host can enable One, Diff, Direct or All. Both players use Story decks and the guest must accept again after rule changes. Trades permanently affect both collections. No duplicates or gil rewards. In One and Diff, the winner has 30 seconds to pick before the strongest cards are selected automatically.
-- **Rematch** · Return to the same room with the same code, rules and scoreboard. Change decks or replace lost cards. Unfinished games do not trade cards. After a match, wait until both devices finish saving before leaving.
-- **Music** · Blue Fields plays in menus. Shuffle or Boogie continues after losses and draws. The Winner plays once on victory, then Boogie returns if the board is still open. Audio recovery after screen lock has been revised.
+- **Built-in Bluetooth LE.** Playing with an iPhone previously required a separate guest app or browser file with its own save. Now you can play with your usual collection and decks. QR, manual address, Tailscale and classic Android-to-Android Bluetooth remain available.
+- **Playing with an iPhone or iPad.** Host the Bluetooth room on the Apple device. On Android 12+, Windows with Chrome or Edge, or Steam Deck, choose **Local Versus → Join iOS · Bluetooth LE → Find rooms**. Select the room and enter its six digits. Personal signing is still required on iOS.
+- **Steam Deck.** The Windows server failed to start under Proton. Extract the Linux ZIP in Desktop Mode and run **Jugar.sh** from the full folder. It uses a browser and the included Linux server. Tested on virtual Linux with port 8080 busy and simulated Bluetooth. Physical Deck and iPhone pairing remains unverified.
+- **Story.** Statistics now shows only possible wins, from 6–4 to 9–1. Your history and the 100 gil reward for a 9–1 win stay intact.
+
+### Before updating
+
+1. In the old version choose **Settings → Export save**. If you played in **TTHD · iOS BLE** or the **guest HTML**, also open the original 1.2.4 add-on and export its save before removing it. Use the same browser, profile and file location for the HTML. Keep the JSON files separate.
+2. Update the main app in place. Keep your browser and profile on Windows. Use the same Apple account and app identifier on iOS.
+3. To transfer progress use **Settings → Import save**, check the summary and confirm. **Imports replace the current save. Saves do not merge.**
+4. Check your Story cards, gil and decks before removing the old add-on. Keep both backups.
 
 **Updates from 1.2.3 onward** · When you open the menu, the game compares your version with public GitHub releases. Select **Update available** to open the release for your platform, or choose **Settings → Check for updates**. If you’re up to date, you’ll see “No updates available.” If the check fails, you can retry and keep playing offline.
 
@@ -49,11 +61,12 @@ Change languages during a match from **Pause → Settings** or **Menu → Settin
 
 | Platform | Requirements | Getting started |
 | --- | --- | --- |
-| [Android](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Android.apk) | Android 8+ and an up-to-date Android System WebView | Open the APK in Files. Check the source before [allowing installation](https://support.google.com/android/answer/9457058?hl=en). Choose **Update** to keep your data. |
-| [Windows](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Windows-x64.exe) | 64-bit Windows, Edge or Chrome and a free port 8080 | Stop the old server. Run the EXE, open the desktop shortcut and leave the server window open. The installer includes Node.js. |
-| [iPhone and iPad](docs/ios.en.md) | iOS or iPadOS 16+ and personal signing | Sign the [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) for your device. Free Apple accounts need [renewal every 7 days](https://developer.apple.com/help/account/basics/about-your-developer-account). Stable since 1.2.4. Installation and gameplay confirmed. |
+| [Android](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-Android.apk) | Android 8+ and an up-to-date Android System WebView | Open the APK in Files. Check the source before [allowing installation](https://support.google.com/android/answer/9457058?hl=en). Choose **Update** to keep your data. |
+| [Windows](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-Windows-x64.exe) | 64-bit Windows, Edge or Chrome and a free port 8080 | Stop the old server. Run the EXE, open the desktop shortcut and leave the server window open. The installer includes Node.js. |
+| [iPhone and iPad](docs/ios.en.md) | iOS or iPadOS 16+ and personal signing | Sign the [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-iOS.ipa) for your device. Free accounts require [renewal every 7 days](https://developer.apple.com/help/account/basics/about-your-developer-account). |
+| [Steam Deck](#steam-deck) | SteamOS Desktop Mode and a browser | Linux x86-64 ZIP with the server included. |
 
-Download the installer for your platform. GitHub’s automatic *Source code* archives contain the repository documentation. While the repository is private, sign in with an authorized account to download.
+Download the installer or Steam Deck ZIP for your platform. GitHub’s automatic *Source code* archives contain the repository documentation.
 
 > [!IMPORTANT]
 > **Windows protected your PC or unknown publisher?** This installer has no publisher signature. [Microsoft Defender SmartScreen](https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/) can flag unfamiliar downloads. Check the source and hash first. Keep security protections enabled. Stop if your antivirus identifies a specific threat or the hash differs.
@@ -64,13 +77,24 @@ Download the installer for your platform. GitHub’s automatic *Source code* arc
 Open PowerShell in the download folder and run the command for your file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-Windows-x64.exe'
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-Android.apk'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.5-Windows-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.5-Android.apk'
 ```
 
-Compare the hash against [Android and Windows](docs/SHA256SUMS.txt), [iOS](docs/SHA256SUMS-iOS.txt) or the [Bluetooth add-ons](docs/SHA256SUMS-Bluetooth.txt). Check the original IPA before signing it.
+Check the [SHA-256 hashes for all downloads](docs/SHA256SUMS.txt). Verify the IPA before signing it.
 
 </details>
+
+### Steam Deck
+
+1. In **Desktop Mode**, install Chrome or Firefox from Discover if needed. Extract the entire [Steam Deck ZIP](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-SteamDeck.zip) into your home folder.
+2. In Dolphin open `Jugar.sh` **Properties → Permissions**, allow execution and choose **Run**. You can also run `bash Jugar.sh` in that folder and visit the printed address if the browser does not open.
+3. Use touch or the trackpad as a mouse. To add it as a non-Steam game select `Jugar.sh` and leave Proton disabled. Close the tab to finish. The server stops after three minutes without contact.
+4. Keep the same browser and profile after updating. The usual local port is `18925`. If the address changes, return to the original address to export your save.
+
+[Steam Deck manual](docs/manuales/Manual-SteamDeck.pdf) · Startup tested on virtual Linux with port 8080 busy. Interface tested at 1280 × 800. Bluetooth was simulated. SteamOS and pairing with iPhone on a physical Deck still need testing.
+
+![Local Versus on the Steam Deck build](docs/capturas/deck-en.jpg)
 
 ## First match
 
@@ -125,7 +149,7 @@ Each player selects a hand and taps **I’m ready**. Player 1 sets the rules. Fr
 
 ### Wi-Fi or Ethernet
 
-On Windows open **Local Versus**. Between phones, one player chooses **Create room**. The other player scans the QR code or enters the address, port and six-digit code. Keep both apps and the host server open. A disconnected seat is reserved for two minutes.
+On Windows or Steam Deck open **Local Versus → Create room · Wi-Fi or Tailscale**. Between phones, one player chooses **Create room**. Scan the QR or enter the address, port and six digits on the other device. Keep the host running.
 
 ![Windows room with a sample QR code](docs/capturas/sala.jpg)
 
@@ -133,7 +157,7 @@ On Windows open **Local Versus**. Between phones, one player chooses **Create ro
 
 **Two Android devices** · Pair in system Settings first. Choose **Local Versus → Bluetooth** on both. Allow Nearby devices if prompted. One player creates the Bluetooth room. The other chooses the paired phone and enters the code.
 
-**An iPhone or iPad is playing** · The Apple device hosts. Another Apple device can search directly. For Android 12+ install the [BLE guest APK](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk). For Windows open the [guest HTML](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html) in Chrome or Edge with Bluetooth LE. [Full instructions](docs/ios.en.md#bluetooth-le). This path is experimental.
+**Playing with iPhone or iPad** · Host on the Apple device. On Android 12+, Windows or Steam Deck, select **Local Versus → Join iOS · Bluetooth LE → Find rooms**. Use Chrome or Edge on Windows. Another iPhone or iPad can search in Bluetooth. [Full instructions](docs/ios.en.md#bluetooth-le).
 
 ### Tailscale
 
@@ -146,7 +170,7 @@ Install [Tailscale](https://tailscale.com/download) on every participating devic
 
 Connect Tailscale before opening the game. Check that the host and guest are on the same tailnet and that their devices can communicate using their Tailscale IP addresses.
 
-1. With Windows, host on the PC and select its Tailscale address in the room. Between phones choose **Remote play → Create Tailscale room**.
+1. On Windows or Steam Deck choose **Local Versus → Create room · Wi-Fi or Tailscale** and select the Tailscale address in the room. Between phones choose **Remote play → Create Tailscale room**.
 2. Privately share the host’s 100.x IPv4 address, port and six digits.
 3. The other player selects **Join with address and code**. Do not share invitations publicly. No router port forwarding is required.
 
@@ -160,7 +184,7 @@ On Windows keep the same browser and profile at `http://127.0.0.1:8080/`. A stan
 
 Yes. Open **Settings → Export save** from the main menu. Transfer the JSON file to your other device. Back up the destination first, then choose **Import save**, check the summary and confirm. Import replaces progress without merging it. Invalid files are rejected.
 
-Android, Windows and iOS share the same save format for cards, gil, decks, stats, history, milestones and Story progress. Transfers are manual. The BLE add-ons have separate storage.
+All four platforms share the same save format for cards, gil, decks, stats, history, milestones and Story progress. [How to transfer your old add-on save](#before-updating).
 
 <details>
 <summary>Reset Story permanently</summary>
@@ -184,4 +208,4 @@ This erases your Story cards, decks, gil, milestones, statistics and history. Yo
 
 **Square Enix did not develop, publish, sponsor or endorse this project.** Final Fantasy VIII, its characters, artwork, music and trademarks belong to their respective owners. Access to these files does not grant redistribution rights over third-party assets.
 
-[Español](README.md) · [Stable release](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [iOS and add-ons](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [Launch poster](docs/capturas/lanzamiento-122.png)
+[Español](README.md) · [Downloads 1.2.5](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.5) · [Steam Deck](#steam-deck) · [Bluetooth with iOS](docs/ios.en.md#bluetooth-le) · [Launch poster](docs/capturas/lanzamiento-125.png)

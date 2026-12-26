@@ -1,16 +1,18 @@
 <p align="center"><strong>Español</strong>　·　<a href="README.en.md"><strong>English</strong></a>　·　<a href="#idioma">Cambiar el idioma</a></p>
 
 <p align="center">
-  <img src="docs/capturas/lanzamiento-122.png" width="100%" alt="Triple Triad HD · Squall, Rinoa e Ifrit anuncian la versión para Android, Windows e iOS, ahora también en inglés">
+  <img src="docs/capturas/lanzamiento-125.png" width="100%" alt="Triple Triad HD · Ya disponible / Now available · Android · Windows · iOS · Steam Deck">
 </p>
 
-<p align="center"><strong>Triple Triad HD · 1.2.4</strong><br>
+<p align="center"><strong>Triple Triad HD · 1.2.5</strong><br>
 Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la vuelta a la partida.</p>
 
 <p align="center">
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Android.apk"><img src="docs/botones/android.svg" width="260" alt="Descargar APK para Android · 39,6 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-Windows-x64.exe"><img src="docs/botones/windows.svg" width="260" alt="Descargar instalador para Windows x64 · 78,2 MB"></a>
-  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa"><img src="docs/botones/ios.svg" width="260" alt="Descargar IPA para iPhone y iPad · 39,5 MB · Requiere firma"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-Android.apk"><img src="docs/botones/android.svg" width="23%" alt="Descargar Android · APK · 39,6 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-Windows-x64.exe"><img src="docs/botones/windows.svg" width="23%" alt="Descargar Windows x64 · EXE · 78,2 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-iOS.ipa"><img src="docs/botones/ios.svg" width="23%" alt="Descargar iOS · IPA · 39,5 MB"></a>
+  <a href="https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-SteamDeck.zip"><img src="docs/botones/deck.svg" width="23%" alt="Descargar Steam Deck · ZIP · 87,1 MB"></a>
+
 </p>
 
 <p align="center">
@@ -22,30 +24,38 @@ Cinco cartas en la mano, nueve casillas y una última jugada que puede darle la 
   <a href="docs/manuales/Manual-Android.pdf">Manual de Android</a> ·
   <a href="docs/manuales/Manual-Windows.pdf">Manual de Windows</a> ·
   <a href="docs/manuales/Manual-iOS.pdf">Manual de iOS</a> ·
+  <a href="docs/manuales/Manual-SteamDeck.pdf">Manual de Steam Deck</a> ·
   <a href="https://github.com/calidade/TripleTriadHD/releases">Todas las descargas</a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4">iOS y iPadOS · 1.2.4 estable</a></strong> · Incluye la corrección del cierre al iniciar y los complementos Bluetooth LE bilingües.<br>
+  <strong>iPhone y iPad</strong> · El IPA se instala con firma personal.<br>
   Con una cuenta gratuita de Apple hay que renovar la firma cada <strong>7 días</strong>.<br>
   <a href="docs/ios.md">Cómo instalar y renovar</a> · <a href="https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md">Compartir una prueba o proponer otra forma de instalación</a>
 </p>
 
 > [!TIP]
-> **¿Vas a jugar por Bluetooth contra un iPhone o iPad?** El dispositivo Apple crea la sala. El rival usa el [complemento para Android 12+ (APK)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk) o el [complemento para Windows (HTML)](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html). [Ver los pasos con capturas](docs/ios.md#bluetooth-con-iphone-o-ipad). Para wifi o Tailscale basta con el juego habitual.
+> **Bluetooth con iPhone o iPad ya viene integrado.** En el dispositivo Apple, abre **Versus local → Bluetooth → Crear sala Bluetooth**. En Android 12+, Windows o Steam Deck, elige **Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. Selecciona la sala y escribe el código de seis cifras. [Guía con capturas](docs/ios.md#bluetooth-con-iphone-o-ipad).
 
 Juego de cartas en español e inglés inspirado en el minijuego de **Final Fantasy VIII**. Puedes practicar con las 110 cartas, empezar una colección desde cero en Historia o retar a otra persona desde el móvil o el PC. Los modos individuales funcionan sin conexión.
 
 **Proyecto fan de @Calidade_ESP** · Uso personal y sin ánimo de lucro · Sin vinculación con Square Enix.
 
-[Instalación](#instalación) · [iOS](#ios-y-ipados) · [Primera partida](#primera-partida) · [Reglas](#reglas) · [Historia](#historia) · [Versus](#versus) · [Guardado](#guardado) · [Ayuda](#ayuda)
+[Descargas y guardado](#antes-de-actualizar) · [Instalación](#instalación) · [Steam Deck](#steam-deck) · [iOS](#ios-y-ipados) · [Primera partida](#primera-partida) · [Reglas](#reglas) · [Historia](#historia) · [Versus](#versus) · [Guardado](#guardado) · [Ayuda](#ayuda)
 
-## Novedades de la 1.2.4
+## Novedades de la 1.2.5
 
-- **Partidas portátiles** · Exporta e importa tu progreso desde Ajustes.
-- **Versus** · El anfitrión puede elegir Una, Diferencia, Directa o Todas. Ambos usan mazos de Historia y el invitado vuelve a aceptar si cambian las reglas. Las ganancias y pérdidas son permanentes, sin duplicados ni giles. En Una y Diferencia tienes 30 segundos para elegir antes de que se asignen las cartas más potentes.
-- **Revancha** · Conserva sala, código, reglas y marcador. Cambia de mazo o repón las cartas perdidas. Si la partida queda sin terminar, no hay intercambio. Al finalizar, espera a que ambos dispositivos guarden antes de salir.
-- **Música** · Blue Fields en menús y Shuffle or Boogie en el tablero, incluso tras perder o empatar. The Winner suena una vez al ganar y luego vuelve Boogie si sigues en el tablero. Se ha revisado la recuperación del audio tras el bloqueo.
+- **Bluetooth LE integrado.** Antes, jugar con iPhone desde Android o Windows requería un complemento con su propia partida. Ahora puedes usar la misma colección y los mismos mazos sin cambiar de aplicación. Se mantienen el QR, la dirección manual, Tailscale y el Bluetooth clásico entre Android.
+- **Con un iPhone o iPad**, el dispositivo Apple crea la sala Bluetooth. En Android 12+, Windows con Chrome o Edge, o Steam Deck, abre **Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. Elige la sala e introduce las seis cifras. En iOS sigue siendo necesaria la firma personal.
+- **Steam Deck.** El lanzador de Windows fallaba al iniciar el servidor con Proton. Extrae el ZIP en modo Escritorio y ejecuta **Jugar.sh** desde la carpeta completa. Usa un navegador y el servidor Linux incluido. Funciona con el puerto 8080 ocupado. Pruebas en Linux virtualizado y con Bluetooth simulado. Falta la comprobación en una Deck física y con un iPhone real.
+- **Historia.** Estadísticas solo muestra resultados posibles, desde 6–4 hasta 9–1. Se conserva el historial y el premio de 100 giles por ganar 9–1.
+
+### Antes de actualizar
+
+1. Abre **Ajustes → Exportar partida** en la versión antigua. Si usabas **TTHD · iOS BLE** o el **HTML de invitado**, abre también el complemento original de la 1.2.4 y exporta su partida antes de quitarlo. Para el HTML usa el navegador, el perfil y la ubicación del archivo originales. Guarda los archivos JSON por separado.
+2. Actualiza la aplicación principal sin desinstalar. En Windows conserva el navegador y el perfil. En iOS firma con la misma cuenta e identificador.
+3. Para trasladar otro progreso, usa **Ajustes → Importar partida**, revisa el resumen y confirma. **La importación sustituye los datos y no combina partidas.**
+4. Comprueba las cartas, los giles y los mazos de Historia antes de retirar el complemento antiguo. Guarda ambas copias.
 
 **Actualizaciones desde la 1.2.3** · Al abrir el menú, el juego compara tu versión con las publicaciones públicas de GitHub. Si hay una más reciente para tu plataforma, pulsa **Actualización disponible**. También puedes ir a **Ajustes → Buscar actualizaciones**. Si estás al día, verás «No hay actualizaciones disponibles». Si falla la consulta, puedes volver a intentarlo y seguir jugando sin conexión.
 
@@ -62,9 +72,9 @@ En GitHub elige el archivo en **Assets** y descárgalo manualmente. El juego no 
 - El cambio es inmediato. Conservas la carta seleccionada, el tablero y el turno. Abrir el menú en Versus no detiene la partida.
 - Cada jugador puede usar su propio idioma. Se recuerda en el dispositivo o perfil del navegador.
 - Busca cualquiera de las 110 cartas por su nombre en ambos idiomas. Por ejemplo, **Rubí** y **Carbuncle** encuentran la misma carta.
-- Se traducen las reglas, Historia, las recomendaciones de Mog, los mensajes de conexión y los complementos. Tus mazos personalizados conservan sus nombres.
+- Los menús, las reglas, Historia, las recomendaciones de Mog y los avisos de conexión cambian de idioma. Tus mazos conservan sus nombres.
 
-[Ver todos los cambios](CAMBIOS.md) · [Android y Windows](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4) · [iPhone y iPad](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4)
+[Ver todos los cambios](CAMBIOS.md) · [Descargas 1.2.5](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.5)
 
 ## Instalación
 
@@ -72,11 +82,12 @@ En GitHub elige el archivo en **Assets** y descárgalo manualmente. El juego no 
 | --- | --- | --- |
 | **Android** | Android 8 o posterior y Android System WebView actualizado | Juego completo, música, efectos, lector QR y servidor para dos móviles. |
 | **Windows** | Windows x64, navegador actualizado como Edge o Chrome y el puerto local `8080` disponible | Asistente, lanzador y servidor local con Node.js incluido. |
-| **[iPhone y iPad](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | IPA estable desde la 1.2.4. Instalación y juego comprobados. |
+| **[iPhone y iPad](docs/ios.md)** | iOS o iPadOS 16 o posterior y firma personal | Instala el IPA con tu cuenta de Apple. |
+| **[Steam Deck](#steam-deck)** | SteamOS en modo Escritorio y un navegador | ZIP para Linux x86-64 con servidor incluido. |
 
-Elige **APK** para Android, **EXE** para Windows o **IPA** para iOS. Los archivos *Source code* contienen la documentación del repositorio. Si ves un error 404 mientras el repositorio sea privado, inicia sesión con una cuenta autorizada.
+Elige **APK** para Android, **EXE** para Windows, **IPA** para iOS o **ZIP de Steam Deck** para Linux. Los archivos automáticos *Source code* solo contienen la documentación del repositorio.
 
-Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt), de [iOS](docs/SHA256SUMS-iOS.txt) y de [los complementos Bluetooth](docs/SHA256SUMS-Bluetooth.txt).
+[Comprueba la huella SHA-256 de tu descarga](docs/SHA256SUMS.txt). En iOS hazlo antes de firmar.
 
 ### Android
 
@@ -91,7 +102,7 @@ Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt)
 3. Si cierras la pestaña, pulsa **Abrir el juego**. Cuando termines, pulsa **Cerrar servidor**. No hace falta instalar Node.js aparte.
 
 > [!IMPORTANT]
-> **¿Windows muestra «Windows protegió su PC» o «Editor desconocido»?** El instalador 1.2.4 carece de firma digital de editor. [Microsoft Defender SmartScreen](https://learn.microsoft.com/es-es/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/) puede avisar si una descarga tiene poca reputación. Comprueba el origen y la huella del archivo antes de decidir si continúas. Mantén activas las protecciones. Si el antivirus detecta una amenaza concreta o la huella difiere, detén la instalación.
+> **¿Windows muestra «Windows protegió su PC» o «Editor desconocido»?** El instalador 1.2.5 carece de firma digital de editor. [Microsoft Defender SmartScreen](https://learn.microsoft.com/es-es/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/) puede avisar si una descarga tiene poca reputación. Comprueba el origen y la huella del archivo antes de decidir si continúas. Mantén activas las protecciones. Si el antivirus detecta una amenaza concreta o la huella difiere, detén la instalación.
 
 <details>
 <summary><strong>Cómo comprobar el instalador con PowerShell</strong></summary>
@@ -99,8 +110,8 @@ Puedes comprobar las huellas SHA-256 de [Android y Windows](docs/SHA256SUMS.txt)
 Abre PowerShell en la carpeta de la descarga y ejecuta la línea correspondiente al archivo que quieras comprobar.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-Windows-x64.exe'
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.4-Android.apk'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.5-Windows-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Triple-Triad-HD-1.2.5-Android.apk'
 ```
 
 Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](docs/SHA256SUMS.txt). Mayúsculas y minúsculas son equivalentes. La coincidencia confirma que tienes los mismos bytes que la copia de referencia. [Ayuda de Get-FileHash](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-7.5).
@@ -109,11 +120,22 @@ Compara la columna **Hash** con la línea del mismo archivo en [SHA256SUMS.txt](
 
 ### iOS y iPadOS
 
-**[Triple Triad HD 1.2.4 para iPhone y iPad](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4)** ha superado las pruebas de juego y se distribuye como versión estable fuera de la App Store.
+**[Triple Triad HD para iPhone y iPad](https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.5)** se distribuye con el resto de plataformas. La instalación fuera de la App Store sigue necesitando firma.
 
-1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Triple-Triad-HD-1.2.4-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
+1. Descarga el [IPA](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-iOS.ipa) y sigue la [guía de instalación desde Windows](docs/ios.md). Necesitas firmar el archivo para tu dispositivo.
 2. Con una [cuenta gratuita de Apple](https://developer.apple.com/help/account/basics/about-your-developer-account) el perfil caduca a los **7 días**. Renueva con la misma cuenta y el mismo identificador de aplicación. Desinstalar puede borrar tu partida.
 3. Si consigues jugar, encuentras un error o conoces otra forma de instalar el juego, [cuéntalo en GitHub Issues](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md). Indica el modelo, la versión del sistema y los pasos que has probado.
+
+### Steam Deck
+
+1. En **modo Escritorio**, instala Chrome o Firefox desde Discover si hace falta y descarga el [ZIP para Steam Deck](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.5/Triple-Triad-HD-1.2.5-SteamDeck.zip). Extrae la carpeta completa en tu carpeta personal.
+2. En Dolphin, abre **Propiedades → Permisos** de `Jugar.sh`, permite su ejecución y elige **Ejecutar**. También puedes abrir una terminal en la carpeta y escribir `bash Jugar.sh`. Si el navegador no se abre, visita la dirección que aparece en la terminal.
+3. Juega con la pantalla táctil o el panel táctil como ratón. Si lo añades a Steam como juego externo, selecciona `Jugar.sh` y deja Proton desactivado. Cierra la pestaña al terminar. El servidor se detiene después de tres minutos sin contacto.
+4. Para actualizar, conserva el navegador y el perfil. El puerto local habitual es `18925`. Si la dirección cambia, vuelve a la anterior para exportar tu partida.
+
+[Manual de Steam Deck](docs/manuales/Manual-SteamDeck.pdf) · Pruebas de arranque en Linux virtualizado con el puerto 8080 ocupado, interfaz a 1280 × 800 y Bluetooth simulado. Falta comprobar SteamOS y el enlace con un iPhone en una Deck física.
+
+![Versus local en el paquete de Steam Deck](docs/capturas/deck-es.jpg)
 
 ## Primera partida
 
@@ -205,9 +227,9 @@ Para jugar con un iPhone o iPad, consulta [Versus en iOS](docs/ios.md#versus).
 
 | Conexión | Dispositivos | Quién crea la sala |
 | --- | --- | --- |
-| [Red local](#red-local) | PC y móvil, dos PC o dos Android en la misma red | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
+| [Red local](#red-local) | Android, iOS, Windows o Steam Deck en el mismo router | Windows o Steam Deck si participan. Entre móviles, cualquiera de los dos. |
 | [Bluetooth clásico](#bluetooth) | Dos Android vinculados y cercanos con la APK habitual | Cualquiera de los dos móviles. |
-| [Bluetooth LE](docs/ios.md#bluetooth-con-iphone-o-ipad) | iPhone o iPad con otro equipo Apple, Android 12+ o Windows con Bluetooth LE | El iPhone o iPad. Para unirse desde Android o Windows hace falta el complemento. |
+| [Bluetooth LE](docs/ios.md#bluetooth-con-iphone-o-ipad) | iPhone o iPad con otro dispositivo Apple, Android 12+, Windows o Steam Deck con Bluetooth LE | El iPhone o iPad crea la sala. El rival se une desde el juego. |
 | [Tailscale](#tailscale) | Dos dispositivos con Internet, conectados a la misma red Tailscale (tailnet) y con acceso mutuo | Si hay un PC, uno de los PC. Entre móviles, cualquiera de los dos. |
 
 ### Red local
@@ -216,7 +238,7 @@ Para jugar con un iPhone o iPad, consulta [Versus en iOS](docs/ios.md#versus).
 | :---: | :---: |
 | **Sala de Windows** · El QR de la imagen es de ejemplo. | **Dos Android** · Cada jugador ve su mano en azul. |
 
-**Desde el PC.** Conecta ambos equipos al mismo router. El ordenador puede ir por cable. Abre **Versus local** desde el juego instalado. El invitado puede escanear el QR con la cámara del móvil para jugar en el navegador o elegir **Escanear QR** en la APK. También puede abrir la dirección de la sala e introducir las seis cifras.
+**Desde Windows o Steam Deck.** Conecta ambos equipos al mismo router. Abre **Versus local → Crear sala · Wi-Fi o Tailscale** desde el juego. El invitado escanea el QR con el móvil o escribe la dirección, el puerto y las seis cifras.
 
 **Entre dos Android.** En el primero, entra en **Versus local → Crear sala**. En el segundo, usa **Escanear QR** dentro del juego o **Escribir dirección y código**. Mantened la aplicación abierta en ambos móviles.
 
@@ -227,7 +249,7 @@ Las salas locales utilizan HTTP. Jugad en una red privada de confianza y compart
 **Con un iPhone o iPad**
 
 1. En iOS, abre **Versus local → Bluetooth · Sin wifi → Crear sala Bluetooth**. Mantén la aplicación abierta.
-2. En Android 12 o posterior, instala la [APK de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Android.apk) y abre **TTHD · iOS BLE → Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. En Windows, descarga el [HTML de invitado](https://github.com/calidade/TripleTriadHD/releases/download/v1.2.4/Invitado-Bluetooth-Windows.html), ábrelo con Chrome o Edge en un PC con Bluetooth LE y elige **Versus local → Buscar salas**.
+2. En Android 12+, Windows o Steam Deck, abre **Versus local → Unirme a iOS · Bluetooth LE → Buscar salas**. En Windows usa el servidor local con Chrome o Edge. En otro iPhone o iPad elige **Bluetooth → Buscar salas**.
 3. Selecciona la sala del rival, introduce el código de seis cifras que muestra el dispositivo Apple y pulsa **Unirse a la sala**. Elegid vuestros mazos y pulsad **Estoy listo** en ambas pantallas.
 
 [Guía ilustrada y solución de problemas](docs/ios.md#bluetooth-con-iphone-o-ipad) · [Comunicar el resultado](https://github.com/calidade/TripleTriadHD/issues/new?template=ios-beta.md)
@@ -253,7 +275,7 @@ Para jugar desde redes distintas, [instalad Tailscale](https://tailscale.com/dow
 Antes de crear una sala, comprobad que el anfitrión y el invitado aparecen en la misma red y que sus dispositivos pueden comunicarse mediante su dirección IP de Tailscale.
 
 1. **Conectad Tailscale antes de abrir el juego.** Comprobad que los dos dispositivos aparecen conectados a la misma tailnet.
-2. **Si el anfitrión usa Windows**, abrid **Versus local** y seleccionad **Tailscale** junto al QR. La dirección del juego empieza por `100.`. **Entre dos Android**, el primero abre [Versus local → A distancia · Tailscale](docs/capturas/tailscale.png) y pulsa **Crear sala por Tailscale**.
+2. **En Windows o Steam Deck**, pulsa **Versus local → Crear sala · Wi-Fi o Tailscale** y elige la dirección Tailscale de la sala. En un móvil, usa **A distancia · Tailscale → Crear sala**.
 3. **El anfitrión comparte en privado** la dirección con el puerto y las seis cifras de la sala.
 4. **El invitado en Android** pulsa **A distancia · Tailscale → Unirme con dirección y código**. Si la sala se creó en un PC, el invitado también puede abrir la dirección en su navegador y escribir el código.
 
@@ -275,7 +297,7 @@ Historia guarda los cambios confirmados automáticamente. También puedes pulsar
 
 Sí. En el menú principal abre **Ajustes → Exportar partida** y traslada el archivo JSON. Guarda antes una copia del progreso del dispositivo de destino. Pulsa **Importar partida**, revisa el resumen y confirma. La importación sustituye los datos sin fusionarlos. Si el archivo no supera la validación, se conserva tu partida.
 
-Android, Windows e iOS comparten el formato de cartas, giles, mazos, estadísticas, historiales, hitos y progreso de Historia. El traslado es manual. Los complementos BLE tienen su propio almacenamiento.
+Las cuatro plataformas comparten el formato de cartas, giles, mazos, estadísticas, historiales, hitos y progreso de Historia. [Cómo recuperar la partida del complemento antiguo](#antes-de-actualizar).
 
 **Para salir de un duelo**, elige **Pausa → Abandonar partida → Salir**. En Historia, abandonar no concede giles ni intercambia cartas.
 
@@ -313,16 +335,16 @@ Si cambiaste de red, cierra el servidor y abre el juego de nuevo. Si el anfitri�
 <details>
 <summary><strong>Android muestra «Página web no disponible» o no permite actualizar</strong></summary>
 
-Si el error menciona `appassets.androidplatform.net/index.html`, instala la APK 1.2.4 sobre la versión antigua y comprueba que Android System WebView está actualizado. El juego incluye los recursos para jugar sin conexión. Si Android rechaza la actualización, comprueba el origen y la versión de la APK antes de borrar nada. Desinstalar puede eliminar tu aventura.
+Si el error menciona `appassets.androidplatform.net/index.html`, instala la APK 1.2.5 sobre la versión antigua y comprueba que Android System WebView está actualizado. El juego incluye los recursos para jugar sin conexión. Si Android rechaza la actualización, comprueba el origen y la versión de la APK antes de borrar nada. Desinstalar puede eliminar tu aventura.
 
 </details>
 
 <details>
 <summary><strong>Falta el botón Bluetooth o está desactivado</strong></summary>
 
-**Si el rival usa un iPhone o iPad**, descarga el [complemento Bluetooth LE](docs/ios.md#bluetooth-con-iphone-o-ipad) de tu plataforma. En Windows, abre el HTML descargado y entra en **Versus local**. En Android busca la app **TTHD · iOS BLE**.
+**Con iPhone o iPad**, usa el juego actualizado. En Android necesitas Android 12 o superior para unirte por Bluetooth LE. En Windows abre la dirección local del lanzador en Chrome o Edge. En Deck activa Bluetooth antes de buscar. [Pasos y permisos](docs/ios.md#bluetooth-con-iphone-o-ipad).
 
-**Entre dos Android**, abre la aplicación habitual en ambos móviles. Comprueba que ambos móviles tienen la versión 1.2.4 y Bluetooth activo. Revisa **Ajustes → Aplicaciones → Triple Triad HD → Permisos → Dispositivos cercanos** si tu versión de Android lo solicita. Al volver al juego se actualiza el estado. Si falta el rival, verifica la vinculación y pulsa **Actualizar**.
+**Entre dos Android**, abre la aplicación habitual en ambos móviles. Comprueba que ambos móviles tienen la versión 1.2.5 y Bluetooth activo. Revisa **Ajustes → Aplicaciones → Triple Triad HD → Permisos → Dispositivos cercanos** si tu versión de Android lo solicita. Al volver al juego se actualiza el estado. Si falta el rival, verifica la vinculación y pulsa **Actualizar**.
 
 </details>
 
@@ -343,4 +365,4 @@ Comprueba que la dirección y el puerto son los que muestra la sala, que ambos j
 
 El acceso al repositorio no concede derechos de redistribución sobre los recursos de terceros.
 
-<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4">Android y Windows</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.4">iOS estable</a> · <a href="docs/ios.md#bluetooth-con-iphone-o-ipad">Complementos Bluetooth</a> · <a href="#versus">Preparar un duelo</a></p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="https://github.com/calidade/TripleTriadHD/releases/tag/v1.2.5">Descargas 1.2.5</a> · <a href="docs/ios.md#bluetooth-con-iphone-o-ipad">Bluetooth con iOS</a> · <a href="#steam-deck">Steam Deck</a> · <a href="#versus">Preparar un duelo</a></p>
